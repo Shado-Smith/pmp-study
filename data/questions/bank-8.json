@@ -1,0 +1,1599 @@
+{
+ "domain": "Business Environment",
+ "concepts": [
+  {
+   "obj": "3.4",
+   "title": "Remove impediments and manage issues",
+   "points": [
+    "An **impediment** (blocker) is anything that slows or stops the team. An **issue** is a problem happening now; a **risk** may happen in the future.",
+    "Record issues in the **issue log** with an owner, priority, and target date. Review it often and close items with their resolution.",
+    "**Assess the impact first**, then act. Work first on the blocker that hurts value and goals the most.",
+    "In agile, the PM or Scrum Master is a **servant leader** who removes blockers fast so the team can keep working.",
+    "**PMI mindset:** talk to the person directly and solve it at the lowest level; **escalate** only when it is outside your authority."
+   ],
+   "example": "A tester waits for database access. The PM calls the IT manager that day, gets access, and logs the issue and its fix.",
+   "terms": [
+    [
+     "Issue log",
+     "List of current issues with owners, actions, and status"
+    ],
+    [
+     "Impediment",
+     "Anything that blocks or slows team progress"
+    ],
+    [
+     "Escalation path",
+     "Agreed route to raise issues above the PM's authority"
+    ],
+    [
+     "RCA",
+     "Root cause analysis: finding why a problem happens"
+    ]
+   ]
+  },
+  {
+   "obj": "3.6",
+   "title": "Continuous improvement",
+   "points": [
+    "Improve **during the whole project**, not only at the end. Many small steps add up (**kaizen**).",
+    "Agile teams hold a **retrospective** each iteration to inspect how they work and pick the most helpful changes.",
+    "Predictive teams capture **lessons learned** at each phase and update **organizational process assets (OPAs)**.",
+    "Treat changes as experiments: **Plan-Do-Check-Act (PDCA)**. Measure the result before making a change standard.",
+    "**PMI mindset:** the team owns its improvements; the PM facilitates and removes barriers."
+   ],
+   "example": "After a retrospective, the team limits work in progress to three items. Two sprints later cycle time is 20% lower, so they keep the rule.",
+   "terms": [
+    [
+     "PDCA",
+     "Plan-Do-Check-Act improvement cycle"
+    ],
+    [
+     "Kaizen",
+     "Small, ongoing improvements by the people doing the work"
+    ],
+    [
+     "OPA",
+     "Organizational process assets: templates, processes, lessons"
+    ],
+    [
+     "Retrospective",
+     "Team meeting to improve how it works"
+    ]
+   ]
+  },
+  {
+   "obj": "3.7",
+   "title": "Support organizational change",
+   "points": [
+    "Projects change how people work. Value comes when people **adopt** the outputs, so plan for adoption, not only delivery.",
+    "**Assess the culture** and **change readiness** first. Find who is affected and how.",
+    "Use clear communication, **training**, and **change champions**. Listen to concerns; resistance is normal.",
+    "Changes inside the organization (reorganization, new sponsor, merger) can affect the project: **assess the impact and adjust**.",
+    "**PMI mindset:** understand resistance before you act, and be honest with people about the change."
+   ],
+   "example": "Before a new CRM goes live, a readiness survey shows sales staff fear losing contacts. The PM adds a data migration demo and peer champions.",
+   "terms": [
+    [
+     "Change readiness",
+     "How prepared people are to accept a change"
+    ],
+    [
+     "Change champion",
+     "Respected peer who supports and explains the change"
+    ],
+    [
+     "Transition plan",
+     "Plan to move users from the current to the future state"
+    ],
+    [
+     "ADKAR",
+     "Awareness, Desire, Knowledge, Ability, Reinforcement"
+    ]
+   ]
+  },
+  {
+   "obj": "3.8",
+   "title": "Evaluate external business environment changes",
+   "points": [
+    "Watch the outside world: laws, technology, markets, economy, geopolitics. A **PESTLE** scan helps.",
+    "When something changes, **assess the impact** on scope, schedule, cost, risk, and the **business case**.",
+    "Then **recommend options**. Predictive: use **change control**. Agile: the **product owner** reorders the backlog.",
+    "Review the environment **regularly**, not once. Update the **risk register** for new threats and opportunities.",
+    "**PMI mindset:** analyze and inform; do not ignore the change, and do not act before approval."
+   ],
+   "example": "A new privacy law starts in six months. The PM assesses which features are affected, and the product owner moves compliance stories up the backlog.",
+   "terms": [
+    [
+     "PESTLE",
+     "Political, Economic, Social, Technological, Legal, Environmental"
+    ],
+    [
+     "EEF",
+     "Enterprise environmental factors: conditions outside the team's control"
+    ],
+    [
+     "Business case",
+     "Document that shows why the project is worth doing"
+    ],
+    [
+     "SWOT",
+     "Strengths, Weaknesses, Opportunities, Threats"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "3.4-p01",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "At the daily standup, a developer says she has been blocked for three days. She is waiting for access to a test environment that the IT operations group controls. What should the project manager do?",
+   "options": [
+    "Add the access problem to the next retrospective agenda",
+    "Ask the IT operations lead today to fix the access",
+    "Escalate the blocker to the project sponsor right away",
+    "Ask the developer to keep following up with IT on her own"
+   ],
+   "answer": 1,
+   "why": [
+    "Waiting for the retrospective leaves the developer blocked for more days.",
+    "A servant leader removes blockers fast. Going straight to the person who can fix it is the quickest way to unblock her.",
+    "Escalating to the sponsor is too early. The PM has not tried to solve it directly yet.",
+    "This leaves her alone with the blocker. Removing impediments is the PM's job."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-p02",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "In a predictive project, a vendor tells the project manager that a key component will arrive two weeks late. The component is needed for a major milestone. What should the project manager do FIRST?",
+   "options": [
+    "Log the issue and analyze its impact on the schedule",
+    "Submit a change request to extend the schedule baseline",
+    "Tell the sponsor that the milestone will be missed",
+    "Apply the late-delivery penalty in the contract"
+   ],
+   "answer": 0,
+   "why": [
+    "Assess before you act. The impact analysis shows if there is float or if a change or recovery action is needed.",
+    "A change request may be needed later, but only after the impact is known.",
+    "There may be float or a recovery option. Reporting a missed milestone before analysis may be wrong.",
+    "A penalty does not fix the delay, and contract action comes after analysis."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-p03",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "What is the main difference between a risk and an issue?",
+   "options": [
+    "An issue always costs more than a risk",
+    "A risk is owned by the sponsor; an issue by the team",
+    "Issues are tracked only in agile projects",
+    "An issue is happening now; a risk may or may not happen"
+   ],
+   "answer": 3,
+   "why": [
+    "Cost is not the difference. Some risks are bigger than some issues.",
+    "Owners are chosen case by case for both. This is not a rule.",
+    "All approaches track issues, for example in an issue log.",
+    "A risk is an uncertain future event. An issue is a current condition that needs action now."
+   ],
+   "source": {
+    "title": "PMI Lexicon: issue",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.4-p04",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "In a hybrid project, the team board shows four open impediments. The project manager can work on only one today. Which one should the project manager address first?",
+   "options": [
+    "The one reported by the most senior person on the team",
+    "The oldest impediment on the board",
+    "The one with the greatest impact on value and goals",
+    "The one that is quickest to clear"
+   ],
+   "answer": 2,
+   "why": [
+    "Seniority does not set priority. Impact does.",
+    "An old blocker may be minor. Impact matters more than age.",
+    "Impediments are prioritized by how much they hurt delivery and project objectives.",
+    "A quick win can wait if another blocker is stopping important work."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-p05",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "According to the Scrum Guide, who is accountable for causing the removal of impediments to the Scrum Team's progress?",
+   "options": [
+    "The Scrum Master",
+    "The Product Owner",
+    "The Developers",
+    "The project sponsor"
+   ],
+   "answer": 0,
+   "why": [
+    "The Scrum Guide says the Scrum Master serves the team by causing the removal of impediments.",
+    "The Product Owner is accountable for the Product Backlog and value, not team impediments.",
+    "Developers self-manage and solve many problems, but this accountability belongs to the Scrum Master.",
+    "Scrum has no sponsor role. A sponsor may help, but is not accountable for this."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Scrum Master",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.4-p06",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "A project manager reviews the issue log. An issue owned by a team member has been open for three weeks with no progress. What should the project manager do FIRST?",
+   "options": [
+    "Reassign the issue to a more experienced team member",
+    "Escalate the issue to the owner's functional manager",
+    "Ask the owner about the status and any barriers",
+    "Close the issue and record it as a lesson learned"
+   ],
+   "answer": 2,
+   "why": [
+    "Reassigning before you know the cause may not help and can hurt trust.",
+    "Escalation comes only after a direct talk does not work.",
+    "Talk to the person directly first. The owner may be blocked and need help.",
+    "The issue is not solved. Closing it hides an open problem."
+   ],
+   "source": {
+    "title": "PMI Lexicon: issue log",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.4-p07",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "A construction project is waiting for a permit from a government agency. The project manager has used all personal contacts, but the delay continues. The agency will only respond to an executive request. What should the project manager do NEXT?",
+   "options": [
+    "Keep waiting and check with the agency every week",
+    "Start the permit-dependent work to protect the schedule",
+    "Remove the permit-dependent work from the scope",
+    "Escalate to the sponsor using the agreed escalation path"
+   ],
+   "answer": 3,
+   "why": [
+    "Waiting lets the delay grow when there is still a way to act.",
+    "Working without a required permit breaks the law and compliance rules.",
+    "Removing scope needs change control and does not solve the permit problem.",
+    "The PM has done what is within their authority. Now the issue needs higher authority, so escalate as governance says."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-p08",
+   "obj": "3.4",
+   "set": "practice",
+   "q": "On a Kanban board, work items are piling up in the 'Waiting for review' column, and cycle time is rising. What should the team do?",
+   "options": [
+    "Start more new items so developers stay busy",
+    "Find the bottleneck and help clear it",
+    "Remove the review step from the workflow",
+    "Ask the product owner to reorder the backlog"
+   ],
+   "answer": 1,
+   "why": [
+    "More work in progress makes the queue and the cycle time worse.",
+    "Kanban makes flow visible. The team should find where work is stuck and swarm to clear it.",
+    "Removing review may hurt quality. First find out why review is slow.",
+    "Backlog order does not fix a queue in the middle of the workflow."
+   ],
+   "source": {
+    "title": "Kanban Guide: flow and WIP",
+    "url": "https://kanbanguides.org/english/"
+   }
+  },
+  {
+   "id": "3.4-v01",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "During a sprint, a developer mentions that a third-party API keeps timing out, but he has a quick workaround. Several other stories depend on the same API. What should the project manager do?",
+   "options": [
+    "Accept the workaround because the developer is handling it",
+    "Cancel the sprint until the API vendor fixes the problem",
+    "Make it visible and work on a lasting fix with the team",
+    "Add a risk entry and review it at the next sprint planning"
+   ],
+   "answer": 2,
+   "why": [
+    "A quiet workaround can hide an issue that will block other stories.",
+    "This is too extreme, and only the Product Owner can cancel a sprint.",
+    "Impediments should be visible so the team can act. A lasting fix protects all the dependent stories.",
+    "The problem is already happening, so it is an issue, not a risk. Waiting is too slow."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-v02",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "A project manager learns that a functional manager will move a key expert to another project next week. This will delay tasks on the critical path. What should the project manager do FIRST?",
+   "options": [
+    "Ask the sponsor to cancel the expert's reassignment",
+    "Discuss the impact with the functional manager",
+    "Update the schedule baseline to show the delay",
+    "Hire a contractor to replace the expert"
+   ],
+   "answer": 1,
+   "why": [
+    "Going to the sponsor first skips the direct conversation.",
+    "In a matrix setting the functional manager controls the resource. A direct talk may solve it, for example with a shared schedule.",
+    "The baseline changes only through change control, and the delay may be avoidable.",
+    "Hiring costs time and money. First try to solve it with the manager."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-v03",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "Which project document records current problems, their owners, the actions taken, and target dates?",
+   "options": [
+    "Issue log",
+    "Risk register",
+    "Lessons learned register",
+    "Change log"
+   ],
+   "answer": 0,
+   "why": [
+    "The issue log tracks current issues, who owns them, and when they should be solved.",
+    "The risk register tracks uncertain future events, not current problems.",
+    "This register records knowledge for the future, not open problems.",
+    "The change log tracks change requests and their status."
+   ],
+   "source": {
+    "title": "PMI Lexicon: issue log",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.4-v04",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "In several retrospectives, the team reports the same impediment: builds fail because a shared test server is unstable. Each time, someone restarts the server. What is the BEST action?",
+   "options": [
+    "Assign one developer to restart the server each morning",
+    "Stop discussing it because a workaround exists",
+    "Ask the sponsor to buy a new server right away",
+    "Facilitate a root cause analysis and fix the real cause"
+   ],
+   "answer": 3,
+   "why": [
+    "A daily restart treats the symptom, not the cause.",
+    "Ignoring a known problem keeps the waste in the process.",
+    "Buying a server is action without analysis. The cause may be something else.",
+    "A repeating impediment needs root cause analysis so it stops coming back."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-v05",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "In a hybrid project, the procurement work is blocked. A legal stakeholder has not approved a contract template, and the project manager's emails get no reply. What should the project manager do NEXT?",
+   "options": [
+    "Send the contract to the vendor without legal approval",
+    "Meet the legal stakeholder to understand the delay",
+    "Escalate to the legal stakeholder's director",
+    "Move the procurement tasks to a later iteration"
+   ],
+   "answer": 1,
+   "why": [
+    "Skipping legal approval breaks governance and compliance.",
+    "When email fails, the next step is a direct conversation. It may show a simple cause.",
+    "Escalation before a direct talk is too early.",
+    "Moving the work delays value and does not remove the blocker."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.4-v06",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "In a predictive project, an issue with a defective part is resolved when the supplier replaces the part. What should the project manager do with the issue log entry?",
+   "options": [
+    "Delete it so the log shows only open items",
+    "Leave it open until the project closes",
+    "Move it to the risk register for further tracking",
+    "Close it with the resolution and note any lessons"
+   ],
+   "answer": 3,
+   "why": [
+    "Deleting removes history that is useful for audits and lessons learned.",
+    "A resolved issue left open gives a false picture of status.",
+    "The risk register is for future uncertain events, not solved issues.",
+    "Closing the issue with its resolution keeps a record and helps future work."
+   ],
+   "source": {
+    "title": "PMI Lexicon: issue log",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.4-v07",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "During the Daily Scrum, two developers argue for ten minutes about how to solve a technical blocker while the others wait. What should the Scrum Master do?",
+   "options": [
+    "Decide the technical solution for them",
+    "Let the discussion go on until the blocker is solved",
+    "Suggest they solve it right after the Daily Scrum",
+    "Add the blocker to the Product Backlog"
+   ],
+   "answer": 2,
+   "why": [
+    "Developers own technical decisions. The Scrum Master should not decide for them.",
+    "This wastes everyone's time and breaks the 15-minute timebox.",
+    "The Daily Scrum is a short event. Detailed problem solving happens after it, with only the people needed.",
+    "A blocker is not a Product Backlog item. It needs action now."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Daily Scrum",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.4-v08",
+   "obj": "3.4",
+   "set": "vault",
+   "q": "A project manager finds out that a team member was blocked for two days. She did not raise it because she did not want to bother anyone. What should the project manager do?",
+   "options": [
+    "Set a team norm to raise blockers early and safely",
+    "Tell her that hiding problems from the team is unprofessional",
+    "Check her task status personally every hour",
+    "Report the delay to her functional manager"
+   ],
+   "answer": 0,
+   "why": [
+    "A servant leader builds psychological safety so people raise impediments early.",
+    "Blame makes people even less likely to speak up.",
+    "Micromanaging hurts trust and self-management.",
+    "Reporting her is a punishment and does not fix the team's way of working."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 4",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-p01",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "At the end of a Sprint Retrospective, the team has a list of ten improvement ideas. What should the team do?",
+   "options": [
+    "Try all ten ideas at the same time in the next sprint",
+    "Send the full list to management for approval",
+    "Act on the one or two most helpful ideas next sprint",
+    "Save the list and review it at project closure"
+   ],
+   "answer": 2,
+   "why": [
+    "Too many changes at once are hard to do and hard to measure.",
+    "The team owns how it works. It does not need management approval for this.",
+    "The team chooses the most helpful changes and acts on them soon. Small, focused steps are more likely to succeed.",
+    "Waiting until closure gives no benefit to this project."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Sprint Retrospective",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.6-p02",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "A predictive project has just finished phase 1. There were several problems in communication with a supplier. When should the project manager collect these lessons learned?",
+   "options": [
+    "At project closure, with all other lessons",
+    "After the supplier sends a written report",
+    "Only if the same problem happens again",
+    "Now, at the end of the phase"
+   ],
+   "answer": 3,
+   "why": [
+    "Waiting until closure loses details and gives no help to the next phases.",
+    "The supplier's view helps, but the team must capture its own lessons now.",
+    "Waiting for the problem to return wastes the chance to prevent it.",
+    "Lessons should be captured during the project, so later phases can use them."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-p03",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "In the Plan-Do-Check-Act (PDCA) cycle, what happens in the 'Check' step?",
+   "options": [
+    "Results are compared with the expected results",
+    "The change is rolled out across the organization",
+    "The team chooses which problem to work on",
+    "The change is tried on a small scale"
+   ],
+   "answer": 0,
+   "why": [
+    "In 'Check' you measure what happened and compare it with what you expected.",
+    "Rolling out a proven change is the 'Act' step.",
+    "Choosing the problem and planning is the 'Plan' step.",
+    "Trying the change on a small scale is the 'Do' step."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-p04",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "In a hybrid project, the project manager notices that retrospectives have become short and repetitive. No action items have been completed in two months. What should the project manager do?",
+   "options": [
+    "Cancel retrospectives until the team has new ideas",
+    "Refresh the format and follow up on actions",
+    "Run the retrospectives and choose the actions alone",
+    "Ask the product owner to lead the retrospectives"
+   ],
+   "answer": 1,
+   "why": [
+    "Cancelling removes the team's main inspect-and-adapt event.",
+    "The facilitator keeps retrospectives useful and makes sure agreed actions are followed up.",
+    "The team owns its improvements. The PM should not choose for them.",
+    "Changing who leads does not fix the missing follow-up on actions."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-p05",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "At project closure, the project manager finds that the organization's estimating template has underestimated testing effort on three projects. The template is owned by the PMO. What should the project manager do?",
+   "options": [
+    "Change the template directly for the next project",
+    "Note the problem only in the final project report",
+    "Add extra testing time to their own future estimates",
+    "Recommend a template update through the PMO's process"
+   ],
+   "answer": 3,
+   "why": [
+    "The PM does not own the template. Changing it alone skips the agreed process.",
+    "A note in a report may never be acted on.",
+    "A personal fix helps one PM, not the whole organization.",
+    "Lessons should improve organizational process assets. The PMO owns the template, so propose the change through its process."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-p06",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "According to the Scrum Guide, what is the purpose of the Sprint Retrospective?",
+   "options": [
+    "To show the Increment to stakeholders for feedback",
+    "To plan ways to increase quality and effectiveness",
+    "To reorder the Product Backlog for the next Sprint",
+    "To inspect progress toward the Sprint Goal each day"
+   ],
+   "answer": 1,
+   "why": [
+    "This describes the Sprint Review.",
+    "The Scrum Guide says the retrospective is for planning ways to increase quality and effectiveness.",
+    "Ordering the Product Backlog is the Product Owner's job, not the retrospective's purpose.",
+    "This describes the Daily Scrum."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Sprint Retrospective",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.6-p07",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "A team's velocity has dropped for three sprints in a row. A manager asks the project manager to fix it. What should the project manager do FIRST?",
+   "options": [
+    "Work with the team to find the cause of the drop",
+    "Set a higher velocity target for the next sprint",
+    "Add overtime until velocity recovers",
+    "Compare the velocity with another team's velocity"
+   ],
+   "answer": 0,
+   "why": [
+    "Analyze before acting, and involve the team. The cause may be blockers, unclear stories, or other work.",
+    "Targets can push the team to inflate estimates instead of improving.",
+    "Overtime is not sustainable and skips analysis of the cause.",
+    "Velocity is team-specific. Comparing teams is not meaningful."
+   ],
+   "source": {
+    "title": "Agile Alliance Glossary: velocity",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "3.6-p08",
+   "obj": "3.6",
+   "set": "practice",
+   "q": "A project manager is starting a new data center move. The organization keeps lessons learned from earlier moves. When should the project manager use them?",
+   "options": [
+    "At closure, to compare final results",
+    "When a problem occurs during execution",
+    "At the start, while planning the project",
+    "Only when the sponsor asks for a review"
+   ],
+   "answer": 2,
+   "why": [
+    "At closure it is too late to prevent the old problems.",
+    "Waiting for a problem misses the chance to avoid it.",
+    "Using past lessons early improves estimates, plans, and risk responses.",
+    "The PM should use lessons on their own initiative."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-v01",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "In a retrospective, the team agreed to try pair programming for one sprint to reduce defects. The sprint has now ended. What should happen NEXT?",
+   "options": [
+    "Make pair programming a rule for all teams",
+    "Check the defect data to see if it worked",
+    "Stop pair programming because the sprint is over",
+    "Ask the manager to decide whether to keep it"
+   ],
+   "answer": 1,
+   "why": [
+    "Scaling to all teams before checking the result is too early.",
+    "Improvements are experiments. Check the result with data before you keep, change, or drop it.",
+    "Stopping without looking at the result wastes the experiment.",
+    "The team owns how it works and should decide based on evidence."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-v02",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "In a predictive project, change requests take an average of 15 days to approve, so team members sit idle. The change control board agrees the process is too slow. What should the project manager do?",
+   "options": [
+    "Analyze the approval steps and propose a leaner process",
+    "Skip the board for changes the PM thinks are urgent",
+    "Approve small changes alone without telling anyone",
+    "Accept the delay because the process is already set"
+   ],
+   "answer": 0,
+   "why": [
+    "Continuous improvement also applies to project processes. Analysis finds the waste, and the board agrees the new process before use.",
+    "Skipping the board breaks change control.",
+    "Approving without defined authority breaks governance.",
+    "Accepting known waste goes against continuous improvement."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-v03",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "Which statement BEST describes kaizen?",
+   "options": [
+    "A one-time redesign of a whole process by outside experts",
+    "A formal audit of a project's compliance",
+    "A way to estimate stories in relative points",
+    "Small, ongoing improvements by the people doing the work"
+   ],
+   "answer": 3,
+   "why": [
+    "Kaizen is ongoing and small, not a one-time big redesign.",
+    "An audit checks compliance. It is not the same as kaizen.",
+    "This describes story points, not kaizen.",
+    "Kaizen means continuous, small improvements, usually made by the team that does the work."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-v04",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "A team works across several time zones. In retrospectives, a few members always stay quiet, and the project manager wants everyone's input. What is the BEST approach?",
+   "options": [
+    "Ask the quiet members by name to speak first",
+    "Let the most active members speak for everyone",
+    "Collect written or anonymous input first",
+    "Avoid topics that might feel uncomfortable"
+   ],
+   "answer": 2,
+   "why": [
+    "Putting people on the spot can make them less comfortable.",
+    "This loses the views of the quiet members.",
+    "Written or anonymous input gives quiet people a safe way to share ideas.",
+    "Avoiding hard topics stops the team from improving."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-v05",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "A project is in its final phase. The lessons learned register has 40 entries, but people in the organization rarely use such registers. What should the project manager do to make the lessons useful?",
+   "options": [
+    "Share key lessons with the PMO in a reusable form",
+    "Archive the register with the project files",
+    "Email the full register to every employee",
+    "Keep the register only for the PM's own future projects"
+   ],
+   "answer": 0,
+   "why": [
+    "Knowledge is useful only when it is shared and turned into organizational process assets.",
+    "Archiving alone is why nobody uses the lessons today.",
+    "A long, untargeted email is unlikely to be read or used.",
+    "Keeping lessons private does not help the organization improve."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-v06",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "A Kanban team changed its workflow to improve flow. Which measure BEST shows whether the change worked?",
+   "options": [
+    "Story points committed",
+    "Hours logged per person",
+    "Cycle time",
+    "Size of the backlog"
+   ],
+   "answer": 2,
+   "why": [
+    "Commitment shows a plan, not how work flows.",
+    "Hours worked measure effort, not flow.",
+    "Cycle time shows how long items take to finish. Lower cycle time means better flow.",
+    "Backlog size shows waiting demand, not flow through the system."
+   ],
+   "source": {
+    "title": "Kanban Guide: cycle time",
+    "url": "https://kanbanguides.org/english/"
+   }
+  },
+  {
+   "id": "3.6-v07",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "Which of the following is NOT a recommended practice for continuous improvement?",
+   "options": [
+    "Holding retrospectives at regular intervals",
+    "Waiting until project closure to discuss problems",
+    "Testing improvements as small experiments",
+    "Updating process assets with lessons learned"
+   ],
+   "answer": 1,
+   "why": [
+    "Regular retrospectives are a core improvement practice.",
+    "This is the NOT practice. Improvement should happen throughout the project, not only at the end.",
+    "Small experiments are a recommended way to improve.",
+    "Updating process assets spreads improvements to the organization."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.6-v08",
+   "obj": "3.6",
+   "set": "vault",
+   "q": "In a manufacturing project, data show that 80% of defects come from two of ten causes. Which approach is BEST?",
+   "options": [
+    "Work on all ten causes with equal effort",
+    "Add more staff to final inspection",
+    "Wait for customers to report defects",
+    "Focus improvement on the two main causes first"
+   ],
+   "answer": 3,
+   "why": [
+    "Equal effort spends time on causes with little effect.",
+    "More inspection finds defects but does not prevent them.",
+    "Waiting for customers is reactive and hurts quality and trust.",
+    "This is the Pareto principle: fixing the few main causes gives the biggest result."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 6",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p01",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "A predictive project is installing a new ERP system that will change how warehouse staff work. Many staff are resisting the change. What should the project manager do FIRST?",
+   "options": [
+    "Ask the sponsor to order staff to use the system",
+    "Add more training sessions to the plan",
+    "Delay go-live until the resistance ends",
+    "Meet the staff to understand why they resist"
+   ],
+   "answer": 3,
+   "why": [
+    "Forcing use without listening often increases resistance.",
+    "Training may help, but the cause of resistance is not known yet.",
+    "Delaying without analysis costs value and may not help.",
+    "Understand resistance before acting. The real reasons show which response will work."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p02",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "A hybrid project will deliver a new expense approval process to the finance department. Which activity BEST helps the organization realize the benefits?",
+   "options": [
+    "Deliver the process on time and close the project",
+    "Plan training, support, and communication for users",
+    "Send one memo that announces the new process",
+    "Let each user choose whether to use the process"
+   ],
+   "answer": 1,
+   "why": [
+    "On-time delivery alone does not make people use the process.",
+    "Benefits come only when people adopt the new process. Planning for adoption supports that.",
+    "One memo is rarely enough for people to change how they work.",
+    "Optional use will likely mean low adoption and lost benefits."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p03",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "Midway through an agile project, the company announces a reorganization. The product owner will move to another department next month. What should the project manager do?",
+   "options": [
+    "Continue as planned because the team is not changing",
+    "Take over the product owner role from now on",
+    "Assess the impact and discuss options with stakeholders",
+    "Pause all work until the new structure is final"
+   ],
+   "answer": 2,
+   "why": [
+    "Losing the product owner affects backlog decisions, so it cannot be ignored.",
+    "The product owner needs business authority. The PM should not just take the role.",
+    "Organizational changes can affect the project. Assess the impact first, then agree on actions.",
+    "Pausing without analysis stops value delivery."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p04",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "What is a change readiness assessment used for?",
+   "options": [
+    "Judging how prepared people are to accept a change",
+    "Checking that a change request has all approvals",
+    "Testing that the product is ready for release",
+    "Measuring team velocity before a release"
+   ],
+   "answer": 0,
+   "why": [
+    "It shows how ready the people and the organization are, so the PM can plan support.",
+    "This describes change control, not readiness for organizational change.",
+    "This describes release or acceptance testing.",
+    "Velocity measures delivery pace, not readiness for change."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p05",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "A project manager will run an agile pilot in a company with a strong command-and-control culture. What is the BEST first step?",
+   "options": [
+    "Require all teams to adopt Scrum next month",
+    "Assess the culture and find supportive leaders",
+    "Keep managers out of the pilot to avoid any push-back",
+    "Copy the practices of a successful startup"
+   ],
+   "answer": 1,
+   "why": [
+    "A forced change across all teams ignores culture and readiness.",
+    "Assess the culture first. Leader support helps a change fit and last.",
+    "Leaving managers out raises resistance later.",
+    "Practices that work elsewhere may not fit this culture."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p06",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "During the pilot of a new HR system, a group of users is very positive about it. The full rollout starts next month. How should the project manager BEST use this group?",
+   "options": [
+    "Ask them to write the official user manual",
+    "Give them extra system access as a reward",
+    "Thank them and continue with the rollout plan",
+    "Invite them to act as change champions for peers"
+   ],
+   "answer": 3,
+   "why": [
+    "Writing the manual is not the best use of their influence on peers.",
+    "Extra access is a security risk and does not help adoption.",
+    "This misses a strong chance to support adoption.",
+    "Peers who believe in the change are trusted. Champions help others adopt it."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p07",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "After a release, usage data show that only 30% of sales reps use a new mobile app feature. The product owner asks the project manager for help. What is the BEST action?",
+   "options": [
+    "Make use of the feature mandatory through a policy",
+    "Mark the feature as done because it was delivered",
+    "Collect user feedback to learn what blocks adoption",
+    "Start building the next planned feature"
+   ],
+   "answer": 2,
+   "why": [
+    "A mandate without knowing the cause may increase resistance.",
+    "Delivery is not value. Value comes when people use it.",
+    "Find out why people are not using it. Feedback guides the next changes.",
+    "Moving on ignores a clear sign of low value."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-p08",
+   "obj": "3.7",
+   "set": "practice",
+   "q": "A new automated system will remove some manual tasks. Employees are worried about losing their jobs and ask the project manager about it. What should the project manager do?",
+   "options": [
+    "Work with HR and leaders on clear, honest messages",
+    "Avoid the topic until the system goes live",
+    "Tell employees that no jobs will be affected",
+    "Leave it to the managers as a non-project topic"
+   ],
+   "answer": 0,
+   "why": [
+    "Honesty is a core PMI value. HR and leaders own job decisions, so the PM works with them.",
+    "Silence creates rumors and more resistance.",
+    "The PM does not know this is true. Promising it may be dishonest.",
+    "The project causes this change, so the PM should help manage it."
+   ],
+   "source": {
+    "title": "PMI Code of Ethics: Honesty",
+    "url": "https://www.pmi.org/about/ethics/code"
+   }
+  },
+  {
+   "id": "3.7-v01",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "After a merger, an agile team is told it must use the new parent company's delivery framework within three months. What should the project manager do FIRST?",
+   "options": [
+    "Assess how the new framework affects the project",
+    "Switch the team to the new framework next sprint",
+    "Ask the sponsor for an exception for this team only",
+    "Keep the current approach until someone checks"
+   ],
+   "answer": 0,
+   "why": [
+    "Assess the impact of an organizational change before acting on it.",
+    "Switching without analysis can disrupt delivery.",
+    "Asking for an exception before knowing the impact is too early.",
+    "Ignoring a required change will cause problems later."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-v02",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "Training for a new system is planned for next month. Business managers say their staff cannot attend because it is peak season. What should the project manager do?",
+   "options": [
+    "Cancel the training and send users the manual",
+    "Report the managers to the sponsor",
+    "Agree a training plan that fits peak season",
+    "Keep the date and record who does not attend"
+   ],
+   "answer": 2,
+   "why": [
+    "Self-study alone often leads to poor adoption.",
+    "Escalating before trying to agree is too early.",
+    "Work with the people affected. Training that fits their reality supports adoption.",
+    "This ignores a real constraint and will lead to low attendance."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-v03",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "Why should a project manager evaluate the organizational culture before introducing a change?",
+   "options": [
+    "It is required to finish the project charter",
+    "Culture affects how people accept and adopt change",
+    "It tells the team which estimating method to use",
+    "It replaces the need for stakeholder analysis"
+   ],
+   "answer": 1,
+   "why": [
+    "The charter does not require a culture assessment.",
+    "Culture shapes how people react to change, so it guides how to plan the transition.",
+    "Estimating methods are not chosen by culture assessment.",
+    "Culture assessment adds to stakeholder analysis; it does not replace it."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-v04",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "In a hybrid project, an operations manager openly criticizes the new process in meetings, and others are starting to agree. What should the project manager do?",
+   "options": [
+    "Remove the manager from project meetings",
+    "Ask the manager's boss to stop the public criticism",
+    "Ignore the comments and focus on supporters",
+    "Talk privately with the manager about the concerns"
+   ],
+   "answer": 3,
+   "why": [
+    "Excluding a stakeholder increases resistance.",
+    "Escalating before a direct talk is too early.",
+    "Ignoring the comments lets resistance spread.",
+    "Talk to the person directly first. The concerns may be valid and can improve the solution."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-v05",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "An agile team is replacing a legacy system used by 500 staff. Which rollout approach will MOST likely reduce resistance and support adoption?",
+   "options": [
+    "Move all users at once on a single date",
+    "Run both systems side by side with no end date",
+    "Release in small increments with user feedback",
+    "Release only after every feature is finished"
+   ],
+   "answer": 2,
+   "why": [
+    "A single big switch gives users little time to adjust and raises risk.",
+    "No end date means people never fully adopt the new system.",
+    "Small releases let users learn step by step, and their feedback improves the product.",
+    "Waiting for all features delays value and feedback."
+   ],
+   "source": {
+    "title": "Agile Manifesto principles",
+    "url": "https://agilemanifesto.org/principles.html"
+   }
+  },
+  {
+   "id": "3.7-v06",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "In a predictive project, the sponsor leaves the company. The new sponsor has different business priorities. What should the project manager do FIRST?",
+   "options": [
+    "Meet the new sponsor to review the business case",
+    "Continue with the current plan without changes",
+    "Submit change requests to match new priorities",
+    "Ask the team to stop work until the meeting"
+   ],
+   "answer": 0,
+   "why": [
+    "A new sponsor is an organizational change. First align on the business case and priorities.",
+    "The plan may no longer match the sponsor's goals.",
+    "The PM does not know the new priorities yet, so changes are too early.",
+    "Stopping work without a reason wastes time and money."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-v07",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "Which statement BEST describes the project manager's role in organizational change?",
+   "options": [
+    "Deliver outputs and leave adoption to operations",
+    "Make the change decisions for business leaders",
+    "Make sure nobody's daily work has to change",
+    "Help people move from current to future state"
+   ],
+   "answer": 3,
+   "why": [
+    "Value comes from adoption, so the PM should support it.",
+    "Business leaders own business decisions. The PM supports them.",
+    "Projects often must change daily work. The goal is to manage it well.",
+    "The PM supports the transition so the change is adopted and the value is realized."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.7-v08",
+   "obj": "3.7",
+   "set": "vault",
+   "q": "A survey shows employees understand why a change is needed and want it, but they do not know how to do the new tasks. Using the ADKAR model, what is missing and what should the project manager do?",
+   "options": [
+    "Awareness; send more messages about the reasons",
+    "Knowledge; provide training and job aids",
+    "Desire; offer rewards for using the new process",
+    "Reinforcement; celebrate early wins"
+   ],
+   "answer": 1,
+   "why": [
+    "They already understand why, so awareness is not missing.",
+    "Awareness and desire are present. The gap is knowledge, which training fills.",
+    "They already want the change, so desire is not missing.",
+    "Reinforcement comes after people can do the new tasks."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-p01",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "In a predictive project, the government announces a new regulation that will change product labeling rules. What should the project manager do FIRST?",
+   "options": [
+    "Analyze the regulation's impact on scope and plan",
+    "Submit a change request to add the new labels",
+    "Continue as planned until the new law takes effect",
+    "Ask the sponsor to stop the project"
+   ],
+   "answer": 0,
+   "why": [
+    "Assess the impact first. Then the PM can recommend changes through change control.",
+    "A change request comes after the impact is known.",
+    "Ignoring a known change will cause rework later.",
+    "Stopping the project is extreme and comes before any analysis."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-p02",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "A competitor releases a feature that customers are now asking for. In an agile project, who decides whether to reprioritize the backlog?",
+   "options": [
+    "The project manager, to protect the release date",
+    "The developers, based on technical interest",
+    "The product owner, with input from stakeholders",
+    "The sponsor, through a formal change request"
+   ],
+   "answer": 2,
+   "why": [
+    "The PM supports the decision but does not own backlog order.",
+    "Developers advise on effort, but do not own backlog priority.",
+    "The product owner is accountable for ordering the backlog to maximize value.",
+    "Agile backlogs change through the product owner, not a formal change request."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.8-p03",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "What does a PESTLE analysis help a project manager do?",
+   "options": [
+    "Find the critical path of the schedule",
+    "Scan external factors that may affect the project",
+    "Rank the team's internal skills and gaps",
+    "Calculate the project's net present value"
+   ],
+   "answer": 1,
+   "why": [
+    "Critical path comes from schedule network analysis.",
+    "PESTLE looks at Political, Economic, Social, Technological, Legal, and Environmental factors outside the project.",
+    "Team skills are an internal factor, not a PESTLE topic.",
+    "NPV is a financial calculation, not an environment scan."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-p04",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "In a hybrid project, a supplier's country adds new export tariffs. Component costs will rise by more than the remaining contingency reserve. What should the project manager do?",
+   "options": [
+    "Cover the extra cost from the contingency reserve",
+    "Switch to another supplier right away",
+    "Wait to see if the tariffs are removed",
+    "Assess the impact and give the sponsor options"
+   ],
+   "answer": 3,
+   "why": [
+    "The reserve is not large enough, so this cannot solve the problem.",
+    "Switching without analysis may add cost, delay, and contract issues.",
+    "Waiting lets the budget problem grow.",
+    "The impact is beyond the PM's reserve. Assess it and give the sponsor clear options to decide."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-p05",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "An agile team's product uses a cloud service that the provider will stop supporting in nine months. What should the team do?",
+   "options": [
+    "Ignore it because nine months is beyond this release",
+    "Stop all feature work and migrate right now",
+    "Assess the impact and raise it with the product owner",
+    "Have the PM put the migration at the top of the backlog"
+   ],
+   "answer": 2,
+   "why": [
+    "Ignoring it can leave too little time for the move.",
+    "Stopping all work is too much before analysis.",
+    "The team assesses the impact, and the product owner orders the migration work in the backlog.",
+    "The product owner, not the PM, orders the backlog."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-p06",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "How often should a project manager review the external business environment for changes?",
+   "options": [
+    "Regularly throughout the project",
+    "Only during project initiation",
+    "Only when the sponsor requests it",
+    "Only at the formal phase gates"
+   ],
+   "answer": 0,
+   "why": [
+    "The environment can change at any time, so it must be reviewed continuously.",
+    "Changes after initiation would be missed.",
+    "The PM should monitor on their own initiative.",
+    "Changes between gates could be missed for months."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-p07",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "During an economic downturn, the organization's sales fall sharply. The project's business case assumed strong demand. What should the project manager do?",
+   "options": [
+    "Speed up delivery to finish before budgets are cut",
+    "Review the business case with the sponsor",
+    "Keep working because the business case was approved",
+    "Cut scope right away to reduce costs"
+   ],
+   "answer": 1,
+   "why": [
+    "Rushing may deliver something that no longer has value.",
+    "If key assumptions change, the sponsor must confirm the project still makes sense.",
+    "Approval does not keep the business case valid when facts change.",
+    "Cutting scope without analysis and approval skips proper control."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-p08",
+   "obj": "3.8",
+   "set": "practice",
+   "q": "A new accessibility standard will be mandatory for public websites next year. An agile team builds a public website. What is the BEST way to handle this?",
+   "options": [
+    "Plan a separate compliance project after the release",
+    "Fix accessibility problems only when users complain",
+    "Wait for the regulator to publish test tools",
+    "Add backlog items and update the definition of done"
+   ],
+   "answer": 3,
+   "why": [
+    "Waiting builds more non-compliant work and more rework.",
+    "Reacting to complaints risks breaking the law.",
+    "Waiting wastes time; the standard is already known.",
+    "Backlog items cover the fixes, and the definition of done makes new work comply too."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Definition of Done",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.8-v01",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "In a predictive project, a new technology appears that could cut production costs by 20%. Using it would require redesign work. What should the project manager do?",
+   "options": [
+    "Switch to the new technology right away",
+    "Reject the idea because the design is already baselined",
+    "Record the technology in the lessons learned",
+    "Evaluate it and raise a change request if worthwhile"
+   ],
+   "answer": 3,
+   "why": [
+    "Changing without analysis and approval skips change control.",
+    "A baseline can change through change control when it adds value.",
+    "This loses a possible benefit for the current project.",
+    "Analyze the opportunity first. A baselined design changes only through change control."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-v02",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "During a sprint, market research shows that customer needs have shifted. The change does not make the current Sprint Goal obsolete. What should happen?",
+   "options": [
+    "The team cancels the sprint to replan right away",
+    "The product owner reorders the backlog for later sprints",
+    "The Scrum Master rewrites the Sprint Goal mid-sprint",
+    "The PM submits a formal change request to a board"
+   ],
+   "answer": 1,
+   "why": [
+    "Cancelling is only for a Sprint Goal that becomes obsolete.",
+    "The Product Owner adapts the Product Backlog to new information; the current Sprint Goal still stands.",
+    "The Sprint Goal does not change during the sprint, and the Scrum Master does not own it.",
+    "Agile teams adapt the backlog through the product owner, not a change board."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Product Backlog",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.8-v03",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "Which of these is an example of a change in the external business environment?",
+   "options": [
+    "A team member moving to another project",
+    "A rise in the team's defect rate",
+    "A new data protection law in a key market",
+    "A change to the team's working agreement"
+   ],
+   "answer": 2,
+   "why": [
+    "Staff moves are an internal change.",
+    "Defect rate is an internal quality measure.",
+    "Laws come from outside the organization, so this is an external change.",
+    "The working agreement is internal to the team."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-v04",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "A project buys equipment in a foreign currency. The exchange rate has moved sharply. This risk was identified earlier, and a response is in the plan. What should the project manager do?",
+   "options": [
+    "Carry out the planned risk response and monitor it",
+    "Ask the sponsor for extra funding at once",
+    "Cancel the equipment purchase",
+    "Start a new risk analysis from the beginning"
+   ],
+   "answer": 0,
+   "why": [
+    "The risk has occurred, and a response already exists. Implement it and watch the result.",
+    "The planned response may already cover the impact.",
+    "Cancelling may stop the project from meeting its goals.",
+    "A response is already planned; starting over wastes time."
+   ],
+   "source": {
+    "title": "PMI Lexicon: risk response",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.8-v05",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "A project manager reads in industry news that a major customer plans to adopt a new industry standard next year. The project scope is based on the old standard. What should the project manager do FIRST?",
+   "options": [
+    "Change the design to meet the new standard",
+    "Ignore the news until it is officially announced",
+    "Tell the team that the scope will change",
+    "Confirm the news and assess the scope impact"
+   ],
+   "answer": 3,
+   "why": [
+    "Changing design without confirmation and change control is too early.",
+    "Ignoring it may cause major rework later.",
+    "The scope change is not confirmed or approved yet.",
+    "Check that the news is true, then assess the impact before recommending changes."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-v06",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "An agile team works on a product with a multi-year roadmap. How can the team BEST make sure external changes are noticed early?",
+   "options": [
+    "Freeze the product roadmap for the full year",
+    "Review market and regulatory trends regularly",
+    "Rely on the sponsor to report any changes",
+    "Check external factors only before each major release"
+   ],
+   "answer": 1,
+   "why": [
+    "A frozen roadmap cannot respond to change.",
+    "Regular reviews find changes early, while the backlog can still adapt.",
+    "The team should not depend on one person to watch for change.",
+    "Changes between releases could be missed for months."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.8-v07",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "An external change creates a new uncertain threat to a predictive project. Which document should the project manager update?",
+   "options": [
+    "Risk register",
+    "Issue log",
+    "Team charter",
+    "Requirements traceability matrix"
+   ],
+   "answer": 0,
+   "why": [
+    "A new uncertain threat is a risk, so it goes in the risk register.",
+    "The issue log is for problems that are already happening.",
+    "The team charter covers team values and agreements.",
+    "This matrix links requirements to deliverables, not risks."
+   ],
+   "source": {
+    "title": "PMI Lexicon: risk register",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.8-v08",
+   "obj": "3.8",
+   "set": "vault",
+   "q": "A conflict in another region disrupts shipping routes used by an overseas supplier. The project manager has assessed the impact: deliveries next quarter will likely be late. What should the project manager do NEXT?",
+   "options": [
+    "Tell the team to wait until shipping is normal",
+    "Cancel the supplier's contract right away",
+    "Recommend options such as a second supplier",
+    "Move the late work to a later release without review"
+   ],
+   "answer": 2,
+   "why": [
+    "Waiting with no plan lets the delay hit the project.",
+    "Cancelling may cause legal and cost problems and is not analyzed.",
+    "After assessing the impact, the PM recommends options so the right people can decide.",
+    "Moving work without review skips stakeholder and product owner decisions."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1595 @@
+{
+ "domain": "People and Business Environment",
+ "concepts": [
+  {
+   "obj": "1.7",
+   "title": "Help ensure knowledge transfer",
+   "points": [
+    "Knowledge is **explicit** (easy to write down: documents, procedures) or **tacit** (in people's heads: experience, judgment).",
+    "Share tacit knowledge person to person: **pairing**, **job shadowing**, workshops, **communities of practice**. Store explicit knowledge in wikis and repositories.",
+    "Capture **lessons learned** during the whole project, not only at the end. Agile teams do it in every **retrospective**.",
+    "Plan the **handover** to operations, the customer, or the internal team early: training, documents, support time.",
+    "PMI mindset: knowledge transfer is **continuous**. The PM builds a **safe, trusting** space where people share mistakes and ideas."
+   ],
+   "example": "Before a senior developer leaves, the PM plans two weeks of pair programming and a recorded walkthrough, so the team keeps her know-how.",
+   "terms": [
+    [
+     "Tacit knowledge",
+     "Know-how from experience; hard to write down"
+    ],
+    [
+     "Explicit knowledge",
+     "Knowledge that can be written, coded, or stored"
+    ],
+    [
+     "Lessons learned register",
+     "Document that records what worked and what did not"
+    ],
+    [
+     "CoP",
+     "Community of practice: a group that shares knowledge on one topic"
+    ]
+   ]
+  },
+  {
+   "obj": "1.8",
+   "title": "Plan and manage communication",
+   "points": [
+    "Start with a **communication needs analysis**: who needs what information, when, how, and in what format.",
+    "Methods: **interactive** (meetings, calls; best for complex or sensitive topics), **push** (emails, reports), **pull** (websites, wikis; best for large audiences).",
+    "**Communication channels** = n(n-1)/2, where n is the number of people.",
+    "Agile teams prefer **face-to-face** talk and **information radiators** (task boards, burndown charts).",
+    "PMI mindset: confirm the message is **understood**, ask for **feedback**, and update the **communications management plan** when needs change."
+   ],
+   "example": "A team of 6 people has 6 x 5 / 2 = 15 channels. Add 4 people and it has 10 x 9 / 2 = 45 channels.",
+   "terms": [
+    [
+     "Push",
+     "Sent to specific people (email, report)"
+    ],
+    [
+     "Pull",
+     "People get it when they want (website, wiki)"
+    ],
+    [
+     "Interactive",
+     "Two-way, real time (meeting, call)"
+    ],
+    [
+     "Information radiator",
+     "Visible display of team progress"
+    ]
+   ]
+  },
+  {
+   "obj": "3.1",
+   "title": "Define and establish project governance",
+   "points": [
+    "**Project governance** is the framework of roles, rules, and decision rights that guides the project. It must fit the **organizational governance**.",
+    "Define **escalation paths** and **thresholds** early: what the PM can decide alone, and what goes to the sponsor or **steering committee**.",
+    "Predictive projects often use **phase gates** (go/no-go reviews). Agile governance is lighter: regular reviews of working product; the **product owner** decides priority.",
+    "A **PMO** may give standards, templates, and oversight. Tailor them with approval.",
+    "PMI mindset: act **within your authority**; escalate only what is above your threshold, using the agreed path."
+   ],
+   "example": "The charter says the PM may approve changes up to $10,000; larger changes go to the change control board.",
+   "terms": [
+    [
+     "PMO",
+     "Project management office"
+    ],
+    [
+     "CCB",
+     "Change control board"
+    ],
+    [
+     "Phase gate",
+     "Review at the end of a phase to decide go or no-go"
+    ],
+    [
+     "Threshold",
+     "Limit that triggers escalation"
+    ]
+   ]
+  },
+  {
+   "obj": "3.2",
+   "title": "Plan and manage project compliance",
+   "points": [
+    "First **confirm compliance requirements**: laws, regulations, industry standards, safety, security, privacy, and internal policies.",
+    "Classify them, find **threats to compliance**, and treat them like **risks** with owners and responses.",
+    "Build compliance into the work: add it to **acceptance criteria** and the **Definition of Done (DoD)**, not only at the end.",
+    "Measure compliance with **audits**, checklists, and reviews. Analyze the **consequences of noncompliance** (fines, delays, harm).",
+    "PMI mindset: **never ignore** a legal or safety rule to save time or money. Report honestly."
+   ],
+   "example": "A health app team adds 'patient data is encrypted and access is logged' to its Definition of Done, so every story meets privacy rules.",
+   "terms": [
+    [
+     "DoD",
+     "Definition of Done: shared quality standard for each increment"
+    ],
+    [
+     "Audit",
+     "Independent check that work follows rules"
+    ],
+    [
+     "Regulation",
+     "Rule from a government authority"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "1.7-p01",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "A key engineer on a predictive construction project will retire in two months. She knows the client's special building codes very well, but little of it is written down. What should the project manager do FIRST?",
+   "options": [
+    "Ask her to write a full manual of everything she knows",
+    "Request a replacement engineer from the functional manager",
+    "Identify her critical knowledge and plan its transfer",
+    "Add her retirement to the risk register and accept the risk"
+   ],
+   "answer": 2,
+   "why": [
+    "A manual cannot hold all tacit knowledge, and this acts before analyzing what is critical.",
+    "A replacement does not get her knowledge. Transfer must still be planned.",
+    "Right. First find which knowledge is critical, then choose methods (pairing, shadowing, documents) to transfer it.",
+    "Accepting the risk ignores a problem the PM can reduce with time still left."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-p02",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "On an agile team, only one developer understands the payment module. When he is on vacation, work on that module stops. What is the BEST way to reduce this problem?",
+   "options": [
+    "Use pair programming so others learn the payment module",
+    "Ask him to describe the module in a detailed wiki page",
+    "Assign all payment stories to him so they finish faster",
+    "Ask the product owner to remove payment stories for now"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Pairing spreads tacit know-how to other team members and removes the single point of failure.",
+    "A wiki helps with explicit facts, but it does not build real skill like working together does.",
+    "This makes the team depend on him even more.",
+    "This avoids the problem and delays value the product owner needs."
+   ],
+   "source": {
+    "title": "Agile Alliance Glossary: pair programming",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "1.7-p03",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "Which of these is an example of tacit knowledge?",
+   "options": [
+    "An expert's feel for which client requests are urgent",
+    "A signed contract stored in the company's document system",
+    "A checklist of server installation steps",
+    "The project schedule saved in the scheduling tool"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Tacit knowledge comes from experience and judgment. It is hard to write down.",
+    "A contract is written down, so it is explicit knowledge.",
+    "A checklist is written down, so it is explicit knowledge.",
+    "A saved schedule is a document, so it is explicit knowledge."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-p04",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "A hybrid project holds a retrospective every two weeks. The PMO asks the project manager when lessons learned will be collected. What should the project manager answer?",
+   "options": [
+    "Only at the final closure meeting of the project",
+    "Only at the phase gates, when the PMO auditor asks for them",
+    "Only if the project fails to meet its goals",
+    "Throughout the project, including in each retrospective"
+   ],
+   "answer": 3,
+   "why": [
+    "Waiting for closure loses details and gives no benefit to the current project.",
+    "Lessons learned belong to the whole team, all the time, not only to an auditor at gates.",
+    "Successful projects also produce useful lessons learned.",
+    "Right. Lessons learned are captured all through the project, so they can help now and not only in future projects."
+   ],
+   "source": {
+    "title": "PMI Lexicon: lessons learned register",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.7-p05",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "A project is about to hand over a new billing system to the operations team. Operations staff say they do not know how to fix common errors. What should the project manager do?",
+   "options": [
+    "Close the project because the system meets the requirements",
+    "Tell operations to call the vendor help desk for any issue",
+    "Arrange training and support for operations before closure",
+    "Ask the sponsor to delay closure by three months"
+   ],
+   "answer": 2,
+   "why": [
+    "Meeting requirements is not enough if operations cannot use and support the system.",
+    "This pushes the problem away and does not transfer knowledge.",
+    "Right. A good transition includes knowledge transfer to the people who will run the product.",
+    "This escalates and delays before trying the simple fix: training."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-p06",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "A new member joins a Scrum team in the middle of the project. She is shy and does not ask questions in meetings. How can the project manager BEST help knowledge flow to her?",
+   "options": [
+    "Give her all the project documents to read on her own",
+    "Require her to ask one question in each Daily Scrum",
+    "Give her only simple tasks until she learns alone",
+    "Pair her with a senior member for her first stories"
+   ],
+   "answer": 3,
+   "why": [
+    "Documents help, but reading alone does not give her the team's know-how.",
+    "Forcing questions makes her feel less safe and is not servant leadership.",
+    "Learning alone is slow, and the team loses her full value.",
+    "Right. Pairing gives her a safe, one-to-one way to learn tacit knowledge fast."
+   ],
+   "source": {
+    "title": "Agile Alliance Glossary: pair programming",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "1.7-p07",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "What is the MAIN purpose of a community of practice?",
+   "options": [
+    "To approve changes to the project scope baseline",
+    "To assign tasks to team members across many projects",
+    "To audit projects for compliance with standards",
+    "To let people with a shared interest share knowledge"
+   ],
+   "answer": 3,
+   "why": [
+    "Scope changes are approved through change control, not by a community of practice.",
+    "Assigning work is done by managers or the team, not by a community of practice.",
+    "Audits are done by auditors or a PMO, not by a community of practice.",
+    "Right. A community of practice is a group that meets to share knowledge and skills on one topic."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-p08",
+   "obj": "1.7",
+   "set": "practice",
+   "q": "In retrospectives, team members do not talk about their mistakes because they fear being blamed. What should the project manager do?",
+   "options": [
+    "Build psychological safety by focusing on processes, not people",
+    "Stop retrospectives and collect lessons by an anonymous online survey",
+    "Report the team's silence to their functional managers",
+    "Write the lessons learned alone from the PM's own notes"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. People share knowledge only when they feel safe. Blame-free talk about the process builds that trust.",
+    "Stopping retrospectives removes a key learning event instead of fixing trust.",
+    "Reporting them adds fear and makes the problem worse.",
+    "The PM alone misses what the team knows."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-v01",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "A project manager is starting a new data center project. A similar project was finished last year in another region. How can the project manager BEST use that experience?",
+   "options": [
+    "Copy the earlier project's schedule and use it as the new baseline",
+    "Hire the earlier project's manager as a consultant",
+    "Wait for problems to appear, then call the earlier team",
+    "Review the earlier project's lessons learned in the repository"
+   ],
+   "answer": 3,
+   "why": [
+    "Each project is unique. Copying a baseline without analysis is not proper planning.",
+    "This is costly and not needed before checking the knowledge that already exists.",
+    "This is reactive. The knowledge should be used before problems happen.",
+    "Right. Organizational process assets, like past lessons learned, help avoid repeated mistakes from the start."
+   ],
+   "source": {
+    "title": "PMI Lexicon: lessons learned",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.7-v02",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "Developers on an agile team keep asking each other the same setup questions. The answers get lost in old chat messages. What is the BEST action?",
+   "options": [
+    "Ask the product owner to write a full setup guide",
+    "Have the team keep a shared wiki and update it as they learn",
+    "Ban questions in chat to protect focus time",
+    "Plan one sprint only for writing technical documents"
+   ],
+   "answer": 1,
+   "why": [
+    "Setup is technical work; the product owner owns the backlog, not the setup guide.",
+    "Right. A team-owned wiki stores explicit knowledge where everyone can find it, and it grows with the work.",
+    "Stopping questions blocks knowledge sharing.",
+    "A full sprint of documents delays value; small updates as they learn are enough."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-v03",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "Which method is MOST effective for transferring tacit knowledge?",
+   "options": [
+    "Job shadowing an experienced colleague",
+    "Reading the project management plan",
+    "Searching the lessons learned register",
+    "Reviewing the WBS dictionary"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Tacit knowledge moves best through people: watching and working with an expert.",
+    "The plan is explicit knowledge; it does not hold personal experience.",
+    "The register holds written (explicit) lessons, not hands-on skill.",
+    "The WBS (work breakdown structure) dictionary is a written document, so it is explicit."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-v04",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "During project closing, the project manager plans the final lessons learned session. Vendors and the customer also did important work on the project. Who should be invited?",
+   "options": [
+    "Only the core project team members, since they did the work",
+    "The team, vendors, customer, and other key stakeholders",
+    "Only the sponsor and the PMO",
+    "Only the team members who had problems"
+   ],
+   "answer": 1,
+   "why": [
+    "The team alone misses what vendors and the customer learned.",
+    "Right. Lessons learned are richer when all key internal and external stakeholders give their view.",
+    "Leaders were not close to most of the work and cannot give the full picture.",
+    "Lessons include what went well, not only problems."
+   ],
+   "source": {
+    "title": "PMI Lexicon: lessons learned",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.7-v05",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "In a hybrid project, an external vendor builds a module. The contract ends next month, and the company's own staff will maintain the module. What should the project manager do?",
+   "options": [
+    "Extend the vendor contract so they maintain it for good",
+    "Plan knowledge transfer from the vendor before the contract ends",
+    "Accept the module and fix problems when they appear",
+    "Ask staff to reverse engineer the code after the vendor leaves"
+   ],
+   "answer": 1,
+   "why": [
+    "This adds cost and ignores the decision that staff will maintain it.",
+    "Right. The handover must give the internal team the knowledge to support the module while the vendor is still there.",
+    "This is reactive and leaves staff without the needed knowledge.",
+    "This wastes effort; the experts are still available now."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-v06",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "In a retrospective, a team finds a better way to test its API. Another team in the same program does similar work. What should the project manager encourage?",
+   "options": [
+    "Share it with the other team, for example in a community of practice",
+    "Keep the practice inside the team as an advantage",
+    "Ask the PMO to make it mandatory for all teams now",
+    "Wait until project closure to add it to the final lessons learned register"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Sharing good practices across teams helps the whole organization learn.",
+    "Hiding knowledge from other teams in the same program hurts the program.",
+    "Forcing a practice on everyone at once skips letting teams adapt it.",
+    "Waiting delays the benefit; knowledge should be shared when it is useful."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.7-v07",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "Which project document records what went well and what should be improved, so current and future projects can use it?",
+   "options": [
+    "Lessons learned register",
+    "Issue log",
+    "Assumption log",
+    "Risk register"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The lessons learned register records challenges, causes, and good practices.",
+    "The issue log tracks current problems and their owners.",
+    "The assumption log tracks assumptions and constraints.",
+    "The risk register tracks uncertain future events and responses."
+   ],
+   "source": {
+    "title": "PMI Lexicon: lessons learned register",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.7-v08",
+   "obj": "1.7",
+   "set": "vault",
+   "q": "Halfway through a predictive project, the project manager sees the team repeat an estimating mistake from the first phase. What should the project manager do?",
+   "options": [
+    "Re-baseline the schedule to absorb the estimate errors",
+    "Replace the team members who made the estimates",
+    "Review the phase one lessons with the team and apply them",
+    "Escalate the estimating problem to the sponsor"
+   ],
+   "answer": 2,
+   "why": [
+    "Changing the baseline does not stop the mistake and needs change control.",
+    "This blames people instead of learning from the mistake.",
+    "Right. Lessons learned should be used during the project, so the same mistake is not repeated.",
+    "The PM can solve this inside the team; escalation is not needed."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-p01",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "A project team has 8 people, including the project manager. Four more people join the team. How many communication channels are added?",
+   "options": [
+    "66",
+    "28",
+    "48",
+    "38"
+   ],
+   "answer": 3,
+   "why": [
+    "66 is the total number of channels after the change, not the number added.",
+    "28 is the number of channels before the change.",
+    "48 does not come from the formula n(n-1)/2. The correct answer is 66 - 28 = 38.",
+    "Right. Before: 8 x 7 / 2 = 28. After: 12 x 11 / 2 = 66. Added: 66 - 28 = 38."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-p02",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "A new stakeholder from the legal department joins a predictive project. What should the project manager do FIRST about communication?",
+   "options": [
+    "Add her to the distribution list for all reports",
+    "Invite her to every weekly status meeting",
+    "Analyze her information needs and update the plan",
+    "Send her the full project management plan"
+   ],
+   "answer": 2,
+   "why": [
+    "Sending everything before knowing her needs can overload her.",
+    "She may not need every meeting; analyze her needs first.",
+    "Right. First learn what she needs, when, and how. Then update the communications management plan.",
+    "The full plan may not be what she needs; analysis comes first."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-p03",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "Stakeholders on an agile project often email developers to ask about progress. This interrupts the team. What should the project manager do?",
+   "options": [
+    "Ask developers to answer each stakeholder email within one hour",
+    "Make progress visible on an information radiator they can see",
+    "Tell stakeholders they may not contact the team",
+    "Write a detailed daily report for each stakeholder"
+   ],
+   "answer": 1,
+   "why": [
+    "This keeps the interruptions and lowers focus.",
+    "Right. An information radiator lets stakeholders pull progress at any time without interrupting developers.",
+    "Blocking stakeholders hurts engagement and transparency.",
+    "This creates a lot of extra work; a shared visible board is simpler."
+   ],
+   "source": {
+    "title": "Agile Alliance Glossary: information radiator",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "1.8-p04",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "Which communication method is BEST for a complex, sensitive message, such as a big change in project scope?",
+   "options": [
+    "Push communication, such as an email",
+    "Pull communication, such as an intranet page",
+    "Interactive communication, such as a meeting",
+    "A written memo posted on the project board"
+   ],
+   "answer": 2,
+   "why": [
+    "Email is one-way; people cannot react or ask questions right away.",
+    "Pull is for large audiences and general information, not sensitive news.",
+    "Right. Interactive communication allows questions, feedback, and checking understanding in real time.",
+    "A posted memo is one-way and may be misread."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-p05",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "Team members of a hybrid project work in three countries in different time zones. Some miss important decisions made in live calls. What is the BEST action?",
+   "options": [
+    "Record decisions in a shared space and rotate meeting times",
+    "Hold all meetings during the headquarters' normal business hours",
+    "Stop live calls and use only email for decisions",
+    "Ask remote members to accept the time difference"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A shared record lets everyone see decisions, and rotating times shares the burden fairly.",
+    "This keeps the same people missing decisions.",
+    "Email alone loses the benefits of real-time discussion.",
+    "This ignores the problem and hurts engagement."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-p06",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "After a status meeting, the project manager learns that a key supplier misunderstood a delivery date that was discussed. What should the project manager have done to prevent this?",
+   "options": [
+    "Spoken more slowly and loudly during the meeting",
+    "Confirmed understanding and sent written meeting minutes",
+    "Asked the sponsor to attend all supplier meetings",
+    "Sent the full schedule baseline to the supplier weekly"
+   ],
+   "answer": 1,
+   "why": [
+    "How you speak does not confirm the message was understood.",
+    "Right. Checking understanding and writing down key decisions closes the communication loop.",
+    "The sponsor's presence does not make the message clearer.",
+    "A large document does not confirm the key date was understood."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-p07",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "A product owner asks how the Scrum team will show the real progress of the product to stakeholders and get their feedback. Which event is BEST for this?",
+   "options": [
+    "Sprint Retrospective",
+    "Daily Scrum",
+    "Sprint Review",
+    "Sprint Planning"
+   ],
+   "answer": 2,
+   "why": [
+    "The retrospective is for the Scrum Team to improve how it works.",
+    "The Daily Scrum is for the Developers to plan the next 24 hours.",
+    "Right. In the Sprint Review, the team shows its work to key stakeholders and they discuss progress.",
+    "Sprint Planning sets the work for the sprint; it does not show results."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Sprint Review",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "1.8-p08",
+   "obj": "1.8",
+   "set": "practice",
+   "q": "An executive says the weekly 20-page status report is too long and he does not read it. What should the project manager do?",
+   "options": [
+    "Keep the report as it is because the plan requires it",
+    "Ask about his needs and change the report format",
+    "Stop sending any reports to the executive",
+    "Mark the key items in the long report in bold"
+   ],
+   "answer": 1,
+   "why": [
+    "The plan should change when stakeholder needs change.",
+    "Right. Communication must meet the stakeholder's needs. The PM adapts the format and updates the plan.",
+    "This leaves a key stakeholder without information.",
+    "The report is still too long; it does not meet his needs."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-v01",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "A project has 15 communication channels. How many people are on the project?",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "15"
+   ],
+   "answer": 2,
+   "why": [
+    "5 people give 5 x 4 / 2 = 10 channels.",
+    "7 people give 7 x 6 / 2 = 21 channels.",
+    "Right. n(n-1)/2 = 15, so n(n-1) = 30, and 6 x 5 = 30. There are 6 people.",
+    "15 is the number of channels, not people."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-v02",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "A predictive road project affects 300 people in the local community. What is the BEST way to share general project updates with them?",
+   "options": [
+    "Pull communication, such as a public project website",
+    "Interactive one-on-one meetings with each person",
+    "Push communication through personal phone calls to each person",
+    "Weekly workshops with all 300 people"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Pull communication works best for large audiences who look for information when they want it.",
+    "One-on-one meetings with 300 people are not practical for general updates.",
+    "Calling everyone personally takes too much effort for general news.",
+    "Weekly workshops for everyone are costly and not needed for general updates."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-v03",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "A distributed agile team communicates only by chat. Misunderstandings about user stories keep causing rework. What should the project manager suggest?",
+   "options": [
+    "Write longer and more detailed chat messages",
+    "Discuss stories in short video calls to talk directly",
+    "Ask the product owner to approve every chat message",
+    "Write a full requirements document before each sprint"
+   ],
+   "answer": 1,
+   "why": [
+    "Longer text still leaves room for misunderstanding.",
+    "Right. Agile values direct conversation. A video call is the closest thing to face-to-face for a distributed team.",
+    "This creates a bottleneck and does not improve understanding.",
+    "Heavy documents up front go against agile and slow the team."
+   ],
+   "source": {
+    "title": "Agile principles: face-to-face conversation",
+    "url": "https://agilemanifesto.org/principles.html"
+   }
+  },
+  {
+   "id": "1.8-v04",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "What is the MAIN purpose of the communications management plan?",
+   "options": [
+    "To list all project risks and their responses",
+    "To describe how, when, and by whom information is shared",
+    "To record all open issues and the decisions made about them",
+    "To define who approves changes to the baseline"
+   ],
+   "answer": 1,
+   "why": [
+    "This is the risk register.",
+    "Right. The communications management plan describes how project communication will be planned, done, and monitored.",
+    "This is the issue log or decision log.",
+    "This belongs in the change management plan."
+   ],
+   "source": {
+    "title": "PMI Lexicon: communications management plan",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.8-v05",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "A sponsor complains that she learned about a major delay from another executive, not from the project manager. What should the project manager do?",
+   "options": [
+    "Meet her to agree how and when she wants to get bad news",
+    "Explain that the delay was in the weekly report",
+    "Ask the other executive not to share project news",
+    "Copy the sponsor on every single project email from now on"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The PM should understand her needs and update the plan, so urgent news reaches her quickly and directly.",
+    "This defends the PM but does not fix the gap in communication.",
+    "This limits transparency instead of fixing the PM's own process.",
+    "Too much email buries important news; this does not meet her needs."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-v06",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "During the Daily Scrum, a developer starts a long technical discussion with one teammate. What should happen?",
+   "options": [
+    "They continue the discussion after the Daily Scrum",
+    "The Daily Scrum is extended until they finish",
+    "The project manager settles the technical issue now",
+    "The topic is moved to the next Sprint Retrospective"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The Daily Scrum is a 15-minute event. Detailed discussions happen right after it.",
+    "The Daily Scrum is time-boxed to 15 minutes.",
+    "Developers own technical decisions; the PM should not decide for them.",
+    "The retrospective is for process improvement, and waiting is too slow."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Daily Scrum",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "1.8-v07",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "A project manager sends monthly cost reports to a finance stakeholder. His questions show he does not understand earned value terms. What should the project manager do?",
+   "options": [
+    "Remove all earned value data from the report",
+    "Explain the terms and adapt the report to his level",
+    "Send the same report with a link to an EVM textbook",
+    "Ask the PMO to send him the reports instead"
+   ],
+   "answer": 1,
+   "why": [
+    "Removing the data loses useful performance information.",
+    "Right. Good communication makes sure the receiver understands. The PM adapts the message to the audience.",
+    "This does not help him understand the report quickly.",
+    "Changing the sender does not solve the understanding problem."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.8-v08",
+   "obj": "1.8",
+   "set": "vault",
+   "q": "Which of these is an example of push communication?",
+   "options": [
+    "A weekly status email to the steering committee",
+    "A project dashboard on the company intranet",
+    "A face-to-face meeting with the sponsor",
+    "A knowledge base users search when needed"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Push communication is sent to specific people, like an email or a memo.",
+    "A dashboard that people visit is pull communication.",
+    "A live meeting is interactive communication.",
+    "A searchable knowledge base is pull communication."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-p01",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "A project manager starts a project in a company with a strong PMO and formal approval rules. What should the project manager do FIRST to set up project governance?",
+   "options": [
+    "Design a new governance model from personal experience",
+    "Ask the team to vote on how decisions will be made",
+    "Review the company's governance framework and PMO rules",
+    "Start the work and add governance when problems appear"
+   ],
+   "answer": 2,
+   "why": [
+    "This ignores the existing organizational governance.",
+    "Governance decisions are not set by a team vote.",
+    "Right. Project governance must fit the organization's governance, so the PM first learns the existing rules.",
+    "Governance should be set early, not after problems happen."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-p02",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "A sponsor wants the project manager to decide the order of items in a Scrum team's Product Backlog. According to the Scrum Guide, who decides this order?",
+   "options": [
+    "The project manager",
+    "The sponsor",
+    "The Developers, by vote",
+    "The Product Owner"
+   ],
+   "answer": 3,
+   "why": [
+    "The PM does not own backlog order in Scrum.",
+    "The sponsor can give input, but the Product Owner makes the decision.",
+    "Developers own how to do the work, not the backlog order.",
+    "Right. The Product Owner is accountable for ordering the Product Backlog. Others can influence by convincing the Product Owner."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.1-p03",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "A change will raise the budget by 8%. The governance plan says the project manager can approve changes up to 5%, and larger ones go to the steering committee. What should the project manager do?",
+   "options": [
+    "Approve it because the overrun is quite small",
+    "Split it into two 4% changes and approve both",
+    "Analyze the impact and send it to the steering committee",
+    "Reject the change so the project stays inside the PM's authority"
+   ],
+   "answer": 2,
+   "why": [
+    "8% is above the 5% limit; the PM has no authority to approve it.",
+    "Splitting a change to avoid the rules is dishonest.",
+    "Right. The change is above the PM's threshold, so it follows the agreed escalation path with an impact analysis.",
+    "The PM should not reject a change outside his authority; the committee decides."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-p04",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "Which BEST describes the role of a steering committee?",
+   "options": [
+    "A team that writes the detailed project schedule",
+    "Users who test the product before its release",
+    "A team that plans and manages the developers' daily tasks",
+    "Senior leaders who give direction and make key decisions"
+   ],
+   "answer": 3,
+   "why": [
+    "The schedule is built by the PM and the team.",
+    "Testing is done by testers or users, not the governance body.",
+    "Daily tasks are managed by the team, not by senior leaders.",
+    "Right. A steering committee is a governance body that guides the project and decides on major issues."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-p05",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "A hybrid program has agile software teams and a predictive hardware stream. Executives want oversight but do not want to slow the teams down. What governance approach is BEST?",
+   "options": [
+    "Executives sign off on every single user story",
+    "No governance at all for the agile teams",
+    "Tailored governance: regular reviews of results with clear thresholds",
+    "Full phase gate reviews with formal sign-off at the end of each sprint"
+   ],
+   "answer": 2,
+   "why": [
+    "Signing every story slows the teams and overloads executives.",
+    "Agile teams still need governance; it is just lighter.",
+    "Right. Governance should be tailored: light, frequent checks of real results, with clear limits for escalation.",
+    "Heavy gates every sprint add delay and do not fit agile work."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-p06",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "Two functional managers disagree about who should approve test results. The governance documents do not say. What should the project manager do?",
+   "options": [
+    "Approve the test results himself to avoid delay",
+    "Let each manager approve the test results for his own team",
+    "Escalate the dispute directly to the CEO",
+    "Clarify the approval role with the sponsor and document it"
+   ],
+   "answer": 3,
+   "why": [
+    "The PM should not take a decision right that was never given to him.",
+    "Two approvers for the same result causes confusion.",
+    "The CEO is far above the right escalation level.",
+    "Right. Decision rights are part of governance. The sponsor helps set them, and the PM records them."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-p07",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "The organization has quality standards that every Scrum team must use as part of its Definition of Done. A team wants to change its Definition of Done. What should the team do?",
+   "options": [
+    "Keep the company standards as the minimum and add to them",
+    "Replace the company standards with the team's own new rules",
+    "Ask the PMO to drop the standards for this team",
+    "Ignore the standards because the team self-manages"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The Scrum Guide says that if the organization has standards for the Definition of Done, teams must follow them as a minimum.",
+    "Teams cannot replace organizational standards.",
+    "Asking to remove standards ignores governance that applies to all teams.",
+    "Self-management works inside organizational rules, not outside them."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Definition of Done",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.1-p08",
+   "obj": "3.1",
+   "set": "practice",
+   "q": "A risk response needs a decision above the project manager's authority. The sponsor is on vacation for two weeks, and the governance plan names a deputy. What should the project manager do?",
+   "options": [
+    "Wait two weeks until the sponsor comes back",
+    "Make the decision himself because the matter is urgent",
+    "Send the decision directly to the CEO",
+    "Escalate the decision to the deputy named in the plan"
+   ],
+   "answer": 3,
+   "why": [
+    "Waiting can let the risk happen.",
+    "This goes beyond the PM's authority.",
+    "This skips the agreed escalation path.",
+    "Right. The governance plan gives the escalation path. The deputy has the authority while the sponsor is away."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-v01",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "At the end of the design phase, a phase gate review shows the business case is no longer valid because a competitor launched first. What is the BEST outcome of the review?",
+   "options": [
+    "The project continues to the build phase as planned",
+    "The team works overtime to catch the competitor",
+    "The governance body decides to stop or redirect the project",
+    "The project manager edits the business case to show value"
+   ],
+   "answer": 2,
+   "why": [
+    "Continuing ignores the purpose of the gate.",
+    "Working harder does not fix an invalid business case.",
+    "Right. A phase gate is a go/no-go decision. If the business case fails, the project should be stopped or changed.",
+    "Changing the data to look good is dishonest."
+   ],
+   "source": {
+    "title": "PMI Lexicon: phase gate",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.1-v02",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "Which BEST describes project governance?",
+   "options": [
+    "The detailed list of tasks needed to finish the work",
+    "The tools that track the team's daily progress",
+    "The contract terms agreed with external suppliers",
+    "The framework and processes that guide project decisions"
+   ],
+   "answer": 3,
+   "why": [
+    "This describes the schedule or WBS (work breakdown structure).",
+    "These are tracking tools, not governance.",
+    "Contract terms are part of procurement, not the full governance.",
+    "Right. Governance is the framework of roles, rules, and processes for directing and controlling the project."
+   ],
+   "source": {
+    "title": "PMI Lexicon: project governance",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.1-v03",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "A sponsor asks a Scrum team for a detailed weekly status report. The team already holds a Sprint Review every two weeks. What should the project manager do?",
+   "options": [
+    "Ask the developers to write the detailed report each Friday",
+    "Tell the sponsor that agile teams do not report",
+    "Cancel Sprint Reviews and use weekly reports instead",
+    "Invite the sponsor to Sprint Reviews to see the increment"
+   ],
+   "answer": 3,
+   "why": [
+    "This adds work and gives less value than seeing the product.",
+    "Agile teams are transparent; they just report in a different way.",
+    "This removes a key Scrum event.",
+    "Right. Agile governance uses working results. The Sprint Review shows real progress and lets the sponsor give feedback."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Sprint Review",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.1-v04",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "A project manager joins a project with no clear escalation path. Team members take small issues straight to the sponsor. What should the project manager do?",
+   "options": [
+    "Ask the sponsor to stop answering team members",
+    "Handle every issue personally, whatever its size",
+    "Let team members escalate however they want",
+    "Define escalation paths and thresholds and share them"
+   ],
+   "answer": 3,
+   "why": [
+    "This does not tell people where issues should go.",
+    "The team can solve many issues itself; the PM is not the only decider.",
+    "This keeps the current problem.",
+    "Right. Clear paths and thresholds tell people who decides what, so issues go to the right level."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-v05",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "A PMO requires all projects to use its templates. The project manager believes one template does not fit a small project. What should the project manager do?",
+   "options": [
+    "Stop using the template without telling the PMO",
+    "Ask the PMO to approve tailoring the template",
+    "Use the template fully, even where it adds no value",
+    "Ask the sponsor to remove the PMO from the project"
+   ],
+   "answer": 1,
+   "why": [
+    "Ignoring rules without telling anyone breaks governance.",
+    "Right. Tailoring is good practice, but it should be agreed with the governance owner, here the PMO.",
+    "Work with no value is waste; tailoring is the better answer.",
+    "This attacks the governance structure instead of working with it."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-v06",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "Leaders want to know if an agile product delivers value. The scope is not fixed. Which governance practice fits BEST?",
+   "options": [
+    "Approve a fixed scope baseline before any work starts",
+    "Track only the percent of tasks completed",
+    "Review increments and value metrics at set intervals",
+    "Audit team hours against daily time sheets"
+   ],
+   "answer": 2,
+   "why": [
+    "A fixed scope baseline does not fit adaptive work.",
+    "Percent of tasks done does not show value.",
+    "Right. Agile governance checks real value often, through working increments and outcome metrics.",
+    "Hours worked do not show value delivered."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-v07",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "A project manager finds that a team lead approved a scope change that, by the governance plan, needed sponsor approval. What should the project manager do FIRST?",
+   "options": [
+    "Reverse the change at once without analysis",
+    "Report the team lead to the HR department",
+    "Approve the change after the fact to save time for everyone",
+    "Meet the team lead to learn what happened and its impact"
+   ],
+   "answer": 3,
+   "why": [
+    "Acting without analysis can cause more harm.",
+    "This escalates before talking to the person directly.",
+    "The PM also lacks this authority; it needs sponsor approval.",
+    "Right. First talk to the person and assess the facts. Then use the right governance path."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.1-v08",
+   "obj": "3.1",
+   "set": "vault",
+   "q": "Which role usually provides funding, supports the project, and is the escalation point above the project manager?",
+   "options": [
+    "Product owner",
+    "Project sponsor",
+    "PMO analyst",
+    "Functional manager"
+   ],
+   "answer": 1,
+   "why": [
+    "The product owner manages the backlog and product value, not funding.",
+    "Right. The sponsor provides resources and support and makes decisions above the PM's authority.",
+    "A PMO analyst supports standards and reporting.",
+    "A functional manager manages staff in a department."
+   ],
+   "source": {
+    "title": "PMI Lexicon: sponsor",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.2-p01",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "A project manager starts a project to build a factory in a new country. What should the project manager do FIRST about compliance?",
+   "options": [
+    "Use the compliance checklist from a home-country project",
+    "Hire a lawyer to handle fines that may occur",
+    "Identify the local laws, permits, and standards that apply",
+    "Wait for the local authority to inspect the site"
+   ],
+   "answer": 2,
+   "why": [
+    "Rules differ by country; an old checklist may miss local laws.",
+    "This plans for failure instead of preventing it.",
+    "Right. The first step is to confirm which compliance requirements apply in this setting.",
+    "This is reactive and can lead to costly rework."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-p02",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "An agile team builds a banking app that must meet data privacy rules. How can the team BEST make sure each increment complies?",
+   "options": [
+    "Run one compliance review just before final release",
+    "Include the privacy rules in the Definition of Done",
+    "Let each developer decide which rules apply",
+    "Ask the regulator to review each sprint's code"
+   ],
+   "answer": 1,
+   "why": [
+    "Finding problems at the end causes large rework.",
+    "Right. When compliance is part of the Definition of Done, every increment must meet it.",
+    "Rules must be applied the same way by everyone.",
+    "Regulators do not review sprint work; the team must build compliance in."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Definition of Done",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.2-p03",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "Late in a project, the team finds that a material does not meet a new safety regulation. Using it would save $50,000, and the client would likely not notice. What should the project manager do?",
+   "options": [
+    "Follow the law and request a change to a compliant material",
+    "Use the material because the client will not notice",
+    "Ask the client to sign a waiver for the new safety regulation",
+    "Delay the decision until after final acceptance"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Safety laws must be followed. The PM uses change control to replace the material.",
+    "This is dishonest and breaks the law.",
+    "A client cannot waive a legal safety rule.",
+    "Delaying hides the problem; it is not honest."
+   ],
+   "source": {
+    "title": "PMI Code of Ethics and Professional Conduct: honesty and responsibility",
+    "url": "https://www.pmi.org/about/ethics/code"
+   }
+  },
+  {
+   "id": "3.2-p04",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "Why should a project manager analyze the consequences of noncompliance?",
+   "options": [
+    "To find which rules can be ignored without any real punishment",
+    "To prove that compliance is only the sponsor's job",
+    "To decide how much effort and priority each requirement needs",
+    "To reduce the number of audits the project must pass"
+   ],
+   "answer": 2,
+   "why": [
+    "Required rules must be followed, not ignored.",
+    "Compliance is shared; the PM is responsible for managing it.",
+    "Right. Knowing the impact (fines, delays, harm) helps plan the right controls and focus.",
+    "The goal is to comply, not to avoid audits."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-p05",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "A new data protection law will take effect during a hybrid project. Some features already built may not comply. What should the project manager do FIRST?",
+   "options": [
+    "Stop all work until the law takes effect",
+    "Assess the impact of the law on the product and plan",
+    "Ask the team to rebuild all features right away",
+    "Ignore the law until the date it takes effect"
+   ],
+   "answer": 1,
+   "why": [
+    "Stopping everything is too much before analysis.",
+    "Right. Analyze first: find which features and plans are affected, then plan actions.",
+    "Rebuilding everything acts before knowing what is affected.",
+    "Waiting can cause noncompliance and costly late changes."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-p06",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "During a Sprint Review, the compliance officer says a feature does not meet a required accessibility standard. The product owner wants to release it anyway. What should the project manager do?",
+   "options": [
+    "Release it because the product owner owns the backlog",
+    "Escalate to the sponsor right away to block the release",
+    "Fix the feature himself over the weekend",
+    "Help the product owner understand the risk and the standard"
+   ],
+   "answer": 3,
+   "why": [
+    "Backlog ownership does not allow breaking required standards.",
+    "Escalating before talking to the product owner is too early.",
+    "The team owns the work; the PM should not fix it alone.",
+    "Right. The PM is a servant leader: he talks with the product owner first and makes the compliance risk clear."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-p07",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "An internal audit finds that a predictive project skipped two required quality inspections. What should the project manager do?",
+   "options": [
+    "Argue that the inspections were not useful for this project",
+    "Update the records to show the inspections were done",
+    "Find the cause, do the inspections, and fix the process",
+    "Wait for the final audit to see if it is found again"
+   ],
+   "answer": 2,
+   "why": [
+    "Required inspections must be done, even if the PM disagrees.",
+    "Changing records is fraud and breaks the Code of Ethics.",
+    "Right. The PM corrects the gap and fixes the cause so it does not happen again.",
+    "Waiting leaves the project out of compliance."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-p08",
+   "obj": "3.2",
+   "set": "practice",
+   "q": "A project manager wants to measure how well the project follows required standards. Which tool is BEST?",
+   "options": [
+    "A team-building workshop",
+    "A burnup chart of story points",
+    "A compliance audit with a checklist",
+    "A stakeholder engagement matrix"
+   ],
+   "answer": 2,
+   "why": [
+    "Team building improves teamwork, not compliance.",
+    "A burnup chart shows progress, not compliance.",
+    "Right. Audits and checklists check work against the rules and show any gaps.",
+    "This matrix shows stakeholder engagement levels, not compliance."
+   ],
+   "source": {
+    "title": "PMI Lexicon: quality audit",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.2-v01",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "A medical device project must get regulator approval for each design change. The agile software team wants to release updates every week. What is the BEST approach?",
+   "options": [
+    "Plan releases to include the regulator's approval steps",
+    "Release weekly and inform the regulator later",
+    "Stop agile work and use only a waterfall plan",
+    "Put all changes into one release at project end"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A hybrid approach keeps fast development but builds the required approvals into the release plan.",
+    "Releasing before approval breaks the regulation.",
+    "Agile can still work; it only needs to include the approvals.",
+    "One big release loses fast feedback and adds risk."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-v02",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "A project manager learns that the cheapest supplier uses child labor, which breaks the company's code of conduct. What should the project manager do?",
+   "options": [
+    "Report it according to policy and follow procurement rules",
+    "Keep the supplier because the savings are large",
+    "Ask the supplier to hide this until the project ends",
+    "Ignore it because the supplier is in another country"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The PM must follow company policy and the Code of Ethics, and report the violation.",
+    "Cost savings never justify breaking policy and ethics.",
+    "Hiding a violation is dishonest.",
+    "Company rules apply to suppliers in any country."
+   ],
+   "source": {
+    "title": "PMI Code of Ethics and Professional Conduct: honesty and responsibility",
+    "url": "https://www.pmi.org/about/ethics/code"
+   }
+  },
+  {
+   "id": "3.2-v03",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "Which of these is an example of a compliance requirement?",
+   "options": [
+    "A key stakeholder's wish for a blue user interface design",
+    "The team's choice of two-week sprints",
+    "A sponsor's request to finish one month early",
+    "A law that says customer data must stay in the country"
+   ],
+   "answer": 3,
+   "why": [
+    "This is a preference, not a legal or policy rule.",
+    "This is a team working agreement, not a compliance rule.",
+    "This is a schedule goal, not a compliance rule.",
+    "Right. A legal rule that the project must follow is a compliance requirement."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-v04",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "A Scrum team keeps finding security rule violations only at the end of each release. What should the project manager suggest?",
+   "options": [
+    "Hire an outside auditor to check only the final release candidate",
+    "Accept the violations as a normal agile risk",
+    "Add a two-month security phase before each release",
+    "Involve security experts early and test security every sprint"
+   ],
+   "answer": 3,
+   "why": [
+    "Checking only at the end is the current problem.",
+    "Violations of rules must not be accepted.",
+    "A long end phase delays value and still finds issues late.",
+    "Right. Building security checks into each sprint finds problems early, when they are cheap to fix."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-v05",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "A project manager finds that a requirement in the contract conflicts with a new local regulation. What should the project manager do FIRST?",
+   "options": [
+    "Follow the contract because it was signed first",
+    "Analyze the conflict with legal experts",
+    "Follow the regulation and tell the client later",
+    "Stop the project until the regulator decides"
+   ],
+   "answer": 1,
+   "why": [
+    "A contract does not override the law.",
+    "Right. Assess first with the right experts, then agree the action with the client through change control.",
+    "This may be the right rule, but acting without analysis and telling the client later is wrong.",
+    "Stopping everything is too much before analysis."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-v06",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "What is the BEST way to manage threats to compliance in a project?",
+   "options": [
+    "Act on them only after an external auditor has found them",
+    "Treat them as risks with owners and planned responses",
+    "Transfer all of them to the PMO",
+    "Record them only in the final lessons learned"
+   ],
+   "answer": 1,
+   "why": [
+    "This is reactive and may lead to fines.",
+    "Right. Compliance threats should be identified, owned, and handled like other risks.",
+    "The project is still responsible; the PMO cannot own every threat.",
+    "This is too late to protect the project."
+   ],
+   "source": {
+    "title": "PMI Lexicon: risk",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.2-v07",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "A hybrid project must meet ISO quality standards. The team is unsure how to show that its agile work meets them. What should the project manager do?",
+   "options": [
+    "Map the standards to team practices and keep the evidence",
+    "Tell auditors that agile teams do not need evidence",
+    "Switch the team to a fully predictive approach",
+    "Create the evidence documents after the audit starts"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Linking each standard to a practice, and keeping records, shows compliance without losing agility.",
+    "Agile teams must also show compliance.",
+    "Agile can meet standards; changing the whole approach is not needed.",
+    "Creating evidence late is unreliable and can be dishonest."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.2-v08",
+   "obj": "3.2",
+   "set": "vault",
+   "q": "A regulator plans an inspection next month. The project manager finds that some safety records are incomplete. What should the project manager do?",
+   "options": [
+    "Fill the missing records with the best estimated values",
+    "Correct the gaps honestly and disclose what is missing",
+    "Ask the regulator to cancel the inspection",
+    "Move the incomplete records into an archive"
+   ],
+   "answer": 1,
+   "why": [
+    "Inventing data is dishonest.",
+    "Right. Honest, transparent records are required. The PM fixes what can be fixed and reports what cannot.",
+    "This avoids the problem and harms trust.",
+    "Hiding records is dishonest and breaks compliance."
+   ],
+   "source": {
+    "title": "PMI Code of Ethics and Professional Conduct: honesty and responsibility",
+    "url": "https://www.pmi.org/about/ethics/code"
+   }
+  }
+ ]
+}

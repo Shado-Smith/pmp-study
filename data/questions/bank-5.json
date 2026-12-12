@@ -1,0 +1,1180 @@
+{
+ "domain": "People",
+ "concepts": [
+  {
+   "obj": "1.1",
+   "title": "Develop a common vision",
+   "points": [
+    "A **common vision** is a shared picture of why the project exists and what success looks like. Build it **with** stakeholders, not alone.",
+    "Start from the **project charter** and **business case**. In agile, the **product owner** owns the **Product Goal** and the vision.",
+    "Make the vision short and visible: a **vision statement**, **elevator pitch**, or **roadmap** on an information radiator.",
+    "Revisit the vision when things change (new strategy, new stakeholders, new team members).",
+    "**PMI mindset:** when people describe the goal differently, facilitate and align first. Analyze impact before changing goals."
+   ],
+   "example": "Sales and Marketing define success differently. The PM runs a workshop and both agree on three success criteria from the business case.",
+   "terms": [
+    [
+     "Charter",
+     "Document that authorizes the project and states high-level goals"
+    ],
+    [
+     "Product Goal",
+     "Long-term objective for the Scrum Team (Scrum Guide)"
+    ],
+    [
+     "Roadmap",
+     "High-level, time-based view of planned releases"
+    ]
+   ]
+  },
+  {
+   "obj": "1.2",
+   "title": "Manage conflicts",
+   "points": [
+    "First find the **source** and **stage** of the conflict. Personal attacks and taking sides mean it has escalated.",
+    "Five techniques: **collaborate/problem solve** (win-win, lasting), **compromise** (each gives something), **smooth/accommodate**, **force/direct** (win-lose, use in emergencies), **withdraw/avoid** (cool-off).",
+    "Prevent conflict with **ground rules**, a **team charter**, and clear roles.",
+    "**PMI mindset:** talk directly and privately with the people first. Escalate only when it is outside your authority (for example harassment or a contract dispute)."
+   ],
+   "example": "Two engineers argue about design. The PM meets both, finds the real concern is maintenance cost, and they agree a solution together.",
+   "terms": [
+    [
+     "TKI",
+     "Thomas-Kilmann conflict model with five modes"
+    ],
+    [
+     "Ground rules",
+     "Agreed expectations for team behavior"
+    ]
+   ]
+  },
+  {
+   "obj": "1.3",
+   "title": "Lead the project team",
+   "points": [
+    "The PM is a **servant leader**: remove impediments, coach, protect focus, and grow **self-management**.",
+    "Adapt the style to the person (**situational leadership**): directing for beginners, delegating for skilled and motivated people.",
+    "Teams move through **Tuckman** stages: forming, storming, norming, performing, adjourning. New members can send a team back.",
+    "Motivate with growth and challenge (**Herzberg**), team-based rewards, and **psychological safety**. Use **emotional intelligence** and inclusive facilitation.",
+    "**PMI mindset:** in a matrix, lead by **influence**, not by threats."
+   ],
+   "example": "A quiet team member never speaks in retros. The PM uses silent writing so every voice is heard.",
+   "terms": [
+    [
+     "EI",
+     "Emotional intelligence: understanding your own and others' emotions"
+    ],
+    [
+     "Servant leadership",
+     "Leading by serving the team's needs"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "1.1-p01",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "A project manager starts a new building project. The sponsor has signed the charter, but team members describe the project's purpose in very different ways. What should the project manager do FIRST?",
+   "options": [
+    "Start building the work breakdown structure (WBS) so the team can begin real work",
+    "Ask the sponsor to email the team a summary of why the project was approved",
+    "Review the charter's goals with the team and agree on a shared vision",
+    "Write a detailed communication plan before speaking to the team about the goal"
+   ],
+   "answer": 2,
+   "why": [
+    "The WBS is a good step, but not FIRST. Planning the work on top of different ideas of the goal causes rework.",
+    "A one-way email does not check understanding. The project manager should facilitate a discussion with the team.",
+    "The team must share one picture of the goal before detailed work starts. Reviewing the charter together builds that shared vision.",
+    "This delays the real problem. The team needs a shared vision now, not more documents first."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-p02",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "In Scrum, who is accountable for developing and clearly communicating the Product Goal?",
+   "options": [
+    "The Scrum Master",
+    "The Developers",
+    "The project sponsor",
+    "The Product Owner"
+   ],
+   "answer": 3,
+   "why": [
+    "The Scrum Master helps the team and the Product Owner, but does not own the Product Goal.",
+    "Developers own the Sprint Backlog and the plan for the Sprint, not the Product Goal.",
+    "The sponsor funds and supports the work, but Scrum gives the Product Goal to the Product Owner.",
+    "Correct. The Scrum Guide says the Product Owner is accountable for developing and explicitly communicating the Product Goal."
+   ],
+   "source": {
+    "title": "Scrum Guide 2020: Product Owner and Product Goal",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "1.1-p03",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "During a sprint review, stakeholders ask for several features that do not support the product vision. A developer asks the agile project manager how the team should respond. What is the BEST answer?",
+   "options": [
+    "Remind everyone of the vision and let the product owner judge the requests",
+    "Add the new features to the current sprint so the stakeholders stay happy",
+    "Reject the requests because they are outside the approved project scope",
+    "Escalate the requests to the sponsor and ask for a final decision on each one"
+   ],
+   "answer": 0,
+   "why": [
+    "The product owner owns backlog priority. Checking requests against the vision keeps the team focused on value.",
+    "This breaks the sprint plan and ignores the vision. New work goes to the product backlog first.",
+    "The project manager does not own backlog decisions in agile. The product owner decides.",
+    "This escalates too early. The product owner can handle backlog requests inside the team's normal process."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-p04",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "Marketing and Sales both sponsor a hybrid CRM project. Marketing says success means fast campaign tools. Sales says success means a complete customer database first. What should the project manager do BEST?",
+   "options": [
+    "Follow the Sales view because Sales provides the larger part of the project budget",
+    "Hold a workshop where both groups agree on shared success criteria",
+    "Split the work into two separate projects so each department gets its own result",
+    "Continue with the current plan and record the disagreement in the issue log"
+   ],
+   "answer": 1,
+   "why": [
+    "This decides without analysis or agreement. Marketing will not support a vision it never accepted.",
+    "A shared vision needs agreed success criteria. A facilitated workshop links both views to the business case.",
+    "This is a big change without analysis or approval. It also loses the shared business goal.",
+    "Logging the issue is fine, but ignoring the different views will cause conflict and rework later."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-p05",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "An agile team wants a short, simple way to explain the product vision so any stakeholder can understand it in under a minute. Which tool fits BEST?",
+   "options": [
+    "A burndown chart showing the remaining work",
+    "A product vision statement or elevator pitch",
+    "A RACI chart showing roles for each deliverable",
+    "A risk register listing threats and opportunities"
+   ],
+   "answer": 1,
+   "why": [
+    "A burndown chart shows progress, not the purpose of the product.",
+    "A short vision statement or elevator pitch explains who the product is for, what it does, and why it matters.",
+    "A RACI chart (Responsible, Accountable, Consulted, Informed) shows roles, not the vision.",
+    "A risk register tracks risks. It does not explain why the product exists."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-p06",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "Halfway through a predictive project, the company announces a new business strategy. The project's goals may no longer fit it. What should the project manager do FIRST?",
+   "options": [
+    "Update the vision statement and share the new direction with the team",
+    "Analyze how the new strategy affects the project's goals and business case",
+    "Submit a change request to cancel the project because it no longer fits",
+    "Continue the work as planned because the baseline was already approved"
+   ],
+   "answer": 1,
+   "why": [
+    "This acts without analysis or approval. The sponsor and change control must be involved.",
+    "PMI says assess before acting. The project manager must understand the impact before any change is proposed.",
+    "Cancelling may not be needed. The impact must be analyzed before a change request.",
+    "Ignoring a strategy change can deliver a product with no value. The baseline does not remove this risk."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-p07",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "A new developer joins an agile team in the middle of a release. She asks why the team builds features in the current order. What should the project manager do BEST?",
+   "options": [
+    "Tell her to follow the sprint backlog because the order was decided already",
+    "Ask the product owner to reorder the backlog so it is easier for her to follow",
+    "Walk her through the vision and roadmap and how the backlog supports them",
+    "Give her the full requirements document and ask her to read it before sprint planning"
+   ],
+   "answer": 2,
+   "why": [
+    "This gives no understanding of the goal. People work better when they know the why.",
+    "The backlog is ordered by value, not by what is easy for one new person.",
+    "Linking daily work to the vision and roadmap helps new members understand and support the common goal.",
+    "A long document is a slow, one-way method. It may not explain the vision or the current priorities."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-p08",
+   "obj": "1.1",
+   "set": "practice",
+   "q": "A hybrid project team works from three countries. In one-on-one talks, members say they do not see how their tasks connect to the project goal. What is the BEST action?",
+   "options": [
+    "Send the weekly status report to all members so they can see overall progress",
+    "Make the vision document required reading and ask each member to confirm by email",
+    "Ask the sponsor to move the team members to a single office location",
+    "Run a virtual session where the team co-creates the vision together"
+   ],
+   "answer": 3,
+   "why": [
+    "A status report shows progress, not purpose. It does not create shared understanding.",
+    "Reading and confirming does not build real understanding or commitment.",
+    "This is costly and outside the project manager's control. A virtual session can solve the problem.",
+    "When the team creates the vision together, members understand it and feel ownership of it."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-v01",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "At the start of a new mobile app, the product owner and the developers have different ideas about who the target customer is. What should the agile project manager do FIRST?",
+   "options": [
+    "Facilitate a visioning session so the product owner and team agree on target users",
+    "Start the first sprint and let the target customer become clear from feedback",
+    "Write the vision statement yourself and send it to the team for approval",
+    "Create a detailed requirements document to remove all confusion before work starts"
+   ],
+   "answer": 0,
+   "why": [
+    "A shared vision at the start prevents wasted sprints. The project manager facilitates; the product owner and team agree.",
+    "Feedback is valuable, but building without any shared view of the customer wastes effort.",
+    "The project manager should facilitate, not own the product vision. The product owner leads it with the team.",
+    "Heavy up-front documents do not fit agile, and they do not build shared understanding."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-v02",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "Which document formally authorizes a project and gives the high-level objectives that are the starting point for a common vision?",
+   "options": [
+    "Project management plan",
+    "Scope baseline",
+    "Stakeholder register",
+    "Project charter"
+   ],
+   "answer": 3,
+   "why": [
+    "The project management plan describes how the work is done. It comes after the charter.",
+    "The scope baseline is the approved detailed scope. It does not authorize the project.",
+    "The stakeholder register lists stakeholders and their details, not the project objectives.",
+    "The project charter authorizes the project and states its high-level objectives and purpose."
+   ],
+   "source": {
+    "title": "PMI Lexicon: project charter",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.1-v03",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "A sponsor's vision is to launch in the third quarter and raise sales leads by 20%. The team's roadmap shows only technical rebuilding until the fourth quarter. What is the BEST action?",
+   "options": [
+    "Accept the roadmap because the team is self-managing and owns its technical decisions",
+    "Tell the sponsor the date cannot be met and suggest moving the launch to next year",
+    "Meet with the product owner and team to realign the roadmap with the sponsor's goals",
+    "Add more developers to the team so the technical work finishes sooner"
+   ],
+   "answer": 2,
+   "why": [
+    "Self-management covers how the team works, not ignoring business goals.",
+    "This assumes the outcome without analysis. Other roadmap options may still meet the goal.",
+    "The roadmap must support the business objectives. The project manager helps the team and product owner realign it.",
+    "Adding people does not fix a roadmap that does not match the vision, and it may slow the team."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-v04",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "Stakeholders often ask an agile team, \"What are you building, and why?\" What is the BEST way to keep the vision clear for everyone?",
+   "options": [
+    "Email the project charter to all stakeholders once a month",
+    "Invite all stakeholders to the daily scrum so they can hear the plan",
+    "Keep the vision and roadmap visible and review them at key events",
+    "Write a detailed weekly report that explains each backlog item"
+   ],
+   "answer": 2,
+   "why": [
+    "A monthly email is passive and easy to ignore. It also does not show the current roadmap.",
+    "The daily scrum is for the developers to plan their day. It is not a stakeholder meeting.",
+    "Visible information (an information radiator) keeps the vision clear for all and costs little time.",
+    "Detailed reports take time and do not focus on the big picture and the why."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: information radiator",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "1.1-v05",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "At a phase gate review of a predictive project, a key stakeholder describes the expected outcome very differently from the approved charter. What should the project manager do FIRST?",
+   "options": [
+    "Meet the stakeholder to understand the view and compare it with the charter",
+    "Update the scope baseline so it matches what the stakeholder now expects",
+    "Ignore the difference because the charter has already been approved",
+    "Escalate to the sponsor and ask the sponsor to correct the stakeholder"
+   ],
+   "answer": 0,
+   "why": [
+    "Talk to the person directly and understand the gap first. Then decide what action is needed.",
+    "This changes the baseline without analysis or change control.",
+    "Ignoring a gap in the vision with a key stakeholder creates risk at delivery.",
+    "This escalates too early. The project manager should first talk with the stakeholder."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-v06",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "Which statement about a project vision matches PMI's view?",
+   "options": [
+    "The vision is set by the project manager in planning and then stays frozen",
+    "The vision is shared with stakeholders and revisited as conditions change",
+    "A vision matters only in agile projects, not in predictive projects",
+    "The vision is the same thing as the detailed project scope statement"
+   ],
+   "answer": 1,
+   "why": [
+    "A frozen vision can lose value when the business changes. It is also created with stakeholders, not alone.",
+    "The project manager keeps the vision current and shared throughout the project, not only at the start.",
+    "Every approach needs a common vision. Predictive projects use the charter and business case for it.",
+    "The scope statement describes deliverables in detail. The vision is the high-level purpose and outcome."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-v07",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "At a release planning meeting, a developer suggests skipping the vision review because \"everyone already knows it.\" Several new stakeholders joined since the last release. What should the project manager do?",
+   "options": [
+    "Skip the review to save time because the team already knows the vision",
+    "Ask the new stakeholders to read the vision documents after the meeting",
+    "Let the team vote on whether the vision review is still useful",
+    "Briefly review the vision and release goal for the new stakeholders"
+   ],
+   "answer": 3,
+   "why": [
+    "The new stakeholders may not know it. Saving a few minutes risks misalignment later.",
+    "Reading later does not allow questions, and planning would start without shared understanding.",
+    "The issue is the new stakeholders' understanding, not the team's preference.",
+    "New stakeholders have not heard the vision. A short review keeps everyone aligned at low cost."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.1-v08",
+   "obj": "1.1",
+   "set": "vault",
+   "q": "A project manager wants to check if team members really understand how their work supports the project vision. Which action is BEST?",
+   "options": [
+    "Ask members to explain how their work links to the project goals",
+    "Check the schedule performance index (SPI) for the last reporting period",
+    "Count the story points the team completed in the last three sprints",
+    "Ask the quality department to run a formal audit of the project documents"
+   ],
+   "answer": 0,
+   "why": [
+    "Hearing people explain the link is a direct check of shared understanding.",
+    "SPI measures schedule efficiency. It says nothing about understanding of the vision.",
+    "Velocity shows output, not whether people understand the purpose.",
+    "An audit checks process compliance, not the team's understanding of the vision."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p01",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "Two senior engineers argue in every meeting about which design approach to use. The argument is now delaying design work. What should the project manager do FIRST?",
+   "options": [
+    "Meet with both engineers to understand the source of the disagreement",
+    "Choose one design yourself so the work can continue",
+    "Escalate the conflict to the engineers' functional managers",
+    "Tell the engineers to settle it between themselves outside of meetings"
+   ],
+   "answer": 0,
+   "why": [
+    "Understand the source of the conflict before choosing how to resolve it.",
+    "This is forcing. It may be needed later, but not before the project manager understands the conflict.",
+    "This escalates too early. The project manager should first deal with the people directly.",
+    "This is withdrawing. The conflict is already delaying work and needs active help."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p02",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "Which conflict resolution technique usually leads to a lasting win-win result?",
+   "options": [
+    "Collaborate / problem solve",
+    "Compromise / reconcile",
+    "Smooth / accommodate",
+    "Force / direct"
+   ],
+   "answer": 0,
+   "why": [
+    "Collaborating looks at many views and finds a solution all parties support. It usually gives lasting, win-win results.",
+    "Each side gives up something. This is often a partial result where nobody is fully satisfied.",
+    "Smoothing stresses agreement and plays down differences. The real issue often comes back.",
+    "Forcing pushes one view at the expense of others. It is win-lose."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p03",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "During the daily scrum, two developers start a heated argument about code review rules. As the agile project manager, what is the BEST action?",
+   "options": [
+    "Decide the code review rules yourself and announce them to the team",
+    "Let the argument continue because conflict is healthy for agile teams",
+    "Report both developers to their functional managers after the meeting",
+    "Ask them to continue after the scrum, then help them agree on a rule"
+   ],
+   "answer": 3,
+   "why": [
+    "The team owns how it works. Deciding alone removes ownership and may not solve the conflict.",
+    "Healthy conflict is respectful. A heated argument in the daily scrum blocks the whole team.",
+    "This escalates too early. The project manager should first help the team solve it.",
+    "The daily scrum must stay short and focused. A separate facilitated talk solves the conflict and updates team rules."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p04",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "A team disagreement has moved from discussing the problem to people forming sides and making personal attacks. What does this tell the project manager?",
+   "options": [
+    "The conflict is healthy and the team should be left to solve it alone",
+    "The conflict is at its lowest level and will most likely end on its own",
+    "The conflict has escalated and needs more active help to resolve",
+    "The team is in the performing stage and will now become more productive"
+   ],
+   "answer": 2,
+   "why": [
+    "Personal attacks are not healthy conflict. Leaving it alone lets it grow.",
+    "Forming sides and attacking people are signs of a high level, not a low level.",
+    "When conflict becomes personal and people take sides, it has escalated. The project manager must step in.",
+    "Performing teams handle disagreement with respect. Personal attacks show a problem, not high performance."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p05",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "A functional manager wants to move a key engineer to another project. The approved resource plan says the engineer stays for three more months. What should the project manager do BEST?",
+   "options": [
+    "Escalate to the sponsor at once and ask the sponsor to stop the move",
+    "Accept the move quietly to keep a good relationship with the manager",
+    "Refuse to release the engineer and say the plan cannot be changed",
+    "Meet the functional manager to discuss both needs and the resource plan"
+   ],
+   "answer": 3,
+   "why": [
+    "This escalates too early. The project manager should first try to solve it with the functional manager.",
+    "This avoids the conflict and puts the project at risk.",
+    "This is forcing. The project manager may not have this authority, and it harms the relationship.",
+    "Talk directly first and look for a solution that works for both, based on the agreed plan."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p06",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "In a retrospective, some team members say others are not doing their share of the work. The tension is growing. What is the BEST action for the agile project manager?",
+   "options": [
+    "Assign each member a fixed list of tasks to make the workload equal",
+    "Ask the functional managers to remove the people who are doing less",
+    "Help the team review its working agreement on sharing work",
+    "Move on to the next topic because workload is not a retrospective topic"
+   ],
+   "answer": 2,
+   "why": [
+    "This removes self-management and does not deal with the trust issue.",
+    "This acts without analysis. The facts and causes are not known yet.",
+    "The team self-manages. A facilitated talk on working agreements and visible work solves the root cause.",
+    "How the team works together is a core retrospective topic. Ignoring it lets tension grow."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p07",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "When is the force / direct conflict technique MOST appropriate?",
+   "options": [
+    "When a long-term working relationship is the most important factor",
+    "In an emergency, such as a safety issue, when a fast decision is needed",
+    "When both parties have equal power and want to keep good relations",
+    "When the issue is minor and people need time to cool down"
+   ],
+   "answer": 1,
+   "why": [
+    "Forcing damages relationships. Collaborating or accommodating fits better here.",
+    "Forcing is win-lose, but in an emergency a fast decision matters more than full agreement.",
+    "This situation usually fits collaborating or compromising, not forcing.",
+    "Minor issues and cooling down fit withdrawing or smoothing, not forcing."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-p08",
+   "obj": "1.2",
+   "set": "practice",
+   "q": "A team member from another country tells a colleague she felt offended by very direct feedback in a meeting. The colleague tells the project manager. What should the project manager do FIRST?",
+   "options": [
+    "Talk privately with the offended team member to understand what happened",
+    "Correct the person who gave the feedback in the next team meeting",
+    "Send the company's communication policy to all team members",
+    "Report the matter to human resources as a formal complaint"
+   ],
+   "answer": 0,
+   "why": [
+    "Gather facts directly and privately before acting. Cultural differences need care and understanding.",
+    "Public correction can make the conflict worse. The project manager does not know the full facts yet.",
+    "This is indirect and does not deal with the actual situation.",
+    "This escalates too early. A misunderstanding about style can usually be solved inside the team."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-v01",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "The product owner wants new features next sprint. The lead developer wants to fix technical debt first. The team asks the project manager to decide. What is the BEST action?",
+   "options": [
+    "Decide yourself because the team has asked you to make the call",
+    "Tell them to split the next sprint half and half between both kinds of work",
+    "Help both explain value and risks so the product owner can decide",
+    "Escalate the disagreement to the sponsor for a final decision"
+   ],
+   "answer": 2,
+   "why": [
+    "The project manager does not own backlog priority in agile. That is the product owner's role.",
+    "This imposes a compromise without analysis. It may not give the most value.",
+    "The product owner owns priority. The project manager facilitates so the decision is based on value and risk.",
+    "This escalates too early. The product owner has the authority to decide."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-v02",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "Two team members become very angry during a debate. The project manager stops the discussion and plans to return to it tomorrow after everyone calms down. Which technique is this?",
+   "options": [
+    "Smooth / accommodate",
+    "Withdraw / avoid",
+    "Compromise / reconcile",
+    "Collaborate / problem solve"
+   ],
+   "answer": 1,
+   "why": [
+    "Smoothing stresses areas of agreement. Here the project manager simply postponed the topic.",
+    "Withdrawing means stepping back from the conflict for now. A cooling-off delay is a valid short-term use.",
+    "Compromise means each side gives up something. No solution was offered here.",
+    "Collaborating means working together on a solution now. The discussion was stopped instead."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-v03",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "A seller and the project manager disagree about whether a requirement is part of the contract. Direct negotiation has not worked. What should the project manager do NEXT?",
+   "options": [
+    "Stop all payments to the seller until the seller accepts the requirement",
+    "Follow the dispute resolution process stated in the contract",
+    "Ask the project team to do the disputed work in-house instead",
+    "Start a lawsuit against the seller to settle the scope question"
+   ],
+   "answer": 1,
+   "why": [
+    "This may break the contract and harm the relationship. It skips the agreed process.",
+    "The contract defines how claims and disputes are handled. Following it is the correct next step.",
+    "This avoids the dispute and adds cost and risk without analysis.",
+    "Court action is the last option. Alternative dispute resolution in the contract comes first."
+   ],
+   "source": {
+    "title": "PMI Lexicon: claims administration",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.2-v04",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "In a steering meeting, two department heads argue: one wants the date kept, the other wants more testing. The meeting is going nowhere. What should the project manager do BEST?",
+   "options": [
+    "Refer to the agreed objectives and help them find an option for both",
+    "Support the more senior department head to end the argument quickly",
+    "End the meeting and ask both to send their views by email",
+    "Promise each department head that their request will be met"
+   ],
+   "answer": 0,
+   "why": [
+    "Agreed objectives give a neutral basis. Facilitating a shared solution is collaborating.",
+    "This is forcing based on rank, not on project objectives.",
+    "This avoids the conflict and delays a needed decision.",
+    "Promises that cannot both be kept damage trust later."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-v05",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "Team members complain that a remote colleague rarely answers messages, and tension is rising. What should the agile project manager do FIRST?",
+   "options": [
+    "Raise the problem in the next retrospective and name the colleague",
+    "Report the colleague's behavior to the colleague's functional manager",
+    "Talk privately with the remote colleague to understand the situation",
+    "Tell the team to stop depending on the remote colleague for their work"
+   ],
+   "answer": 2,
+   "why": [
+    "Naming someone in a group can feel like blame and make the conflict worse.",
+    "This escalates too early without knowing the facts.",
+    "Talk directly and privately with the person first to find the cause.",
+    "This avoids the problem and harms collaboration on the team."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-v06",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "A project manager wants to reduce harmful conflict before it starts on a new team. Which action is BEST?",
+   "options": [
+    "Hold fewer team meetings so there are fewer chances to disagree",
+    "Make all important decisions alone so the team does not argue",
+    "Ask the team to communicate only in writing to keep a record",
+    "Agree on ground rules and clear roles with the team at the start"
+   ],
+   "answer": 3,
+   "why": [
+    "Fewer meetings reduce communication and can cause more misunderstandings.",
+    "This removes team ownership and can create conflict with the project manager.",
+    "Written-only communication loses tone and can cause more misunderstanding.",
+    "Ground rules in a team charter and clear roles prevent many common sources of conflict."
+   ],
+   "source": {
+    "title": "PMI Lexicon: team charter",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "1.2-v07",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "Before a critical deadline, a project manager stresses where two team members agree and plays down their differences to keep peace. Which technique is this, and what is the main risk?",
+   "options": [
+    "Collaborate / problem solve; the issue will be solved for good",
+    "Smooth / accommodate; the real issue may come back later",
+    "Compromise / reconcile; both sides will be fully satisfied",
+    "Force / direct; the relationship between them will improve"
+   ],
+   "answer": 1,
+   "why": [
+    "Collaborating solves the root cause together. Here the differences were played down, not solved.",
+    "Smoothing keeps harmony for now, but the root cause is not solved.",
+    "Compromise gives a partial result, and no one gave anything up here.",
+    "No one's view was pushed on others, and forcing usually harms relationships."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.2-v08",
+   "obj": "1.2",
+   "set": "vault",
+   "q": "The project manager has facilitated several talks between two team members, but the conflict continues. One now accuses the other of harassment. What should the project manager do BEST?",
+   "options": [
+    "Keep holding facilitated sessions until the two people agree",
+    "Move one person to another team without telling anyone why",
+    "Ask the team to ignore the issue and focus on the sprint goal",
+    "Involve human resources as the company's policy requires"
+   ],
+   "answer": 3,
+   "why": [
+    "Facilitation is no longer enough. A harassment claim needs the formal process.",
+    "This acts without following policy and may be unfair to either person.",
+    "Ignoring a harassment claim is unethical and may break the law and company policy.",
+    "Harassment claims are outside the project manager's authority. Follow the organization's policy and HR process."
+   ],
+   "source": {
+    "title": "PMI Code of Ethics and Professional Conduct: respect",
+    "url": "https://www.pmi.org/about/ethics/code"
+   }
+  },
+  {
+   "id": "1.3-p01",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "A new agile team keeps asking the project manager what each person should work on every day. What should the project manager do BEST?",
+   "options": [
+    "Assign daily tasks to each member so no time is lost",
+    "Ask the product owner to assign daily tasks to each developer",
+    "Let the pattern continue until the team gains more experience",
+    "Coach the team to pull work from the backlog and plan it together"
+   ],
+   "answer": 3,
+   "why": [
+    "This creates dependence on the project manager and blocks self-management.",
+    "The product owner orders the backlog but does not assign tasks to people.",
+    "The team will not learn self-management if nothing changes.",
+    "A servant leader builds self-management. The team plans its own work from the backlog."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-p02",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "Which statement BEST describes servant leadership?",
+   "options": [
+    "The leader serves the team's needs and growth so the team can perform at its best",
+    "The leader gives clear orders and closely controls how all the work is done",
+    "The leader stays out of the way and lets the team make every choice alone",
+    "The leader rewards good results and punishes poor results to drive output"
+   ],
+   "answer": 0,
+   "why": [
+    "Servant leaders put the team first: they remove impediments, coach, and help people grow.",
+    "This is a directive, command-and-control style, not servant leadership.",
+    "This is laissez-faire. A servant leader is active in supporting the team.",
+    "This is transactional leadership, based on rewards and penalties."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-p03",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "After a polite first week, team members on a predictive project start arguing about roles and how to do the work. Which team development stage is this, and what should the project manager do?",
+   "options": [
+    "Storming; coach the team and help it work through the disagreements",
+    "Forming; give the team full freedom to organize itself",
+    "Norming; step back because the team has agreed on its rules",
+    "Performing; focus only on removing outside obstacles"
+   ],
+   "answer": 0,
+   "why": [
+    "This is the storming stage of the Tuckman model. The project manager should guide the team through it.",
+    "Forming is the polite first stage. Arguing about roles is the next stage.",
+    "In norming the team has agreed on how to work. This team is still arguing.",
+    "Performing teams work well together. This team is not there yet."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-p04",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "A very skilled and motivated team member gets a task she has done many times before. Which leadership style fits BEST?",
+   "options": [
+    "Directing",
+    "Coaching",
+    "Delegating",
+    "Supporting"
+   ],
+   "answer": 2,
+   "why": [
+    "Directing gives step-by-step instructions. It fits beginners, not experts.",
+    "Coaching gives high direction and high support. It fits people still building skill.",
+    "High skill and high commitment call for a delegating style: give the goal and let her own it.",
+    "Supporting fits capable people with low confidence. She is confident and motivated."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-p05",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "A strong team member on a predictive project seems bored. In a one-on-one, he says he wants more challenge. What should the project manager do BEST?",
+   "options": [
+    "Ask his manager to give him a pay raise to keep him motivated",
+    "Praise his work more often in front of the team",
+    "Reduce his workload so he does not feel overloaded",
+    "Give him more challenging work that fits his goals and the project's needs"
+   ],
+   "answer": 3,
+   "why": [
+    "Pay is a hygiene factor, and he did not ask for it. The project manager may not have this authority.",
+    "Praise is good, but it does not give him the challenge he asked for.",
+    "He is bored, not overloaded. Less work would make it worse.",
+    "Growth and responsibility are strong motivators (Herzberg). They match what he asked for."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-p06",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "In retrospectives, a few team members from cultures where open disagreement is uncommon rarely speak. What should the agile project manager do BEST?",
+   "options": [
+    "Use methods that give everyone a voice, such as silent writing",
+    "Ask these members directly in the meeting to speak more often",
+    "Let the most senior member summarize the views of the quiet members",
+    "Stop holding retrospectives because they do not work for this team"
+   ],
+   "answer": 0,
+   "why": [
+    "Inclusive facilitation lets all members share ideas in a way that feels safe.",
+    "Pressure in front of the group can make them less comfortable, not more.",
+    "This removes their own voice and may not show their real views.",
+    "Retrospectives are key for improvement. The format should change, not the event."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-p07",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "A project manager notices that a usually cheerful team member has become quiet and tense this week. Which emotional intelligence skill is the project manager using?",
+   "options": [
+    "Self-awareness",
+    "Social awareness",
+    "Self-management",
+    "Conflict management"
+   ],
+   "answer": 1,
+   "why": [
+    "Self-awareness is about understanding your own emotions, not other people's.",
+    "Social awareness means noticing and understanding the emotions of other people.",
+    "Self-management means controlling your own emotions and reactions.",
+    "Conflict management deals with disagreements. No conflict is described here."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-p08",
+   "obj": "1.3",
+   "set": "practice",
+   "q": "In a matrix organization, team members report to functional managers and often put department work before project work. What should the project manager do BEST?",
+   "options": [
+    "Escalate to the sponsor and ask for the members to report to the project manager",
+    "Warn the members that their performance reviews will be poor",
+    "Accept the delays because the project manager has little authority in a matrix",
+    "Build relationships and agree on project priorities with the functional managers"
+   ],
+   "answer": 3,
+   "why": [
+    "This escalates too early and asks for a structural change the project may not need.",
+    "Threats harm trust, and the project manager may not control these reviews.",
+    "Low formal authority does not mean doing nothing. Influence is still possible.",
+    "In a matrix, the project manager leads through influence and works with functional managers."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v01",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "An agile team has become self-managing and performs well. The project manager still runs every meeting and checks every task. What should the project manager change?",
+   "options": [
+    "Keep the close control because it is the reason the team performs well",
+    "Add more detailed metrics so the team's work can be tracked even closer",
+    "Assign tasks directly so the team does not waste time in planning",
+    "Give the team more ownership and focus on removing impediments and growth"
+   ],
+   "answer": 3,
+   "why": [
+    "Close control limits a mature team and blocks self-management.",
+    "More tracking adds overhead and signals low trust.",
+    "This replaces self-management with command and control.",
+    "A mature team needs less control. The servant leader adapts and supports instead of directing."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v02",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "A predictive project team has worked well together for months. Two new members now join the team. What is MOST likely to happen?",
+   "options": [
+    "The team will stay in the performing stage with no change",
+    "The team will move straight to the adjourning stage",
+    "The team may go back to an earlier stage, such as forming or storming",
+    "The new members will skip forming and start in the norming stage"
+   ],
+   "answer": 2,
+   "why": [
+    "Adding members changes relationships and roles. Some step back is normal.",
+    "Adjourning happens when the work ends and the team is released.",
+    "New members change the team. It often moves back to earlier Tuckman stages for a while.",
+    "New members still need to learn the team's norms and build trust."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v03",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "Which statement BEST describes a team with psychological safety?",
+   "options": [
+    "Members never disagree with each other in meetings",
+    "Members feel safe to share ideas, ask questions, and admit mistakes",
+    "The project manager makes the hard decisions to protect the team",
+    "Members work alone so that nobody can criticize their work"
+   ],
+   "answer": 1,
+   "why": [
+    "Safe teams do disagree. They can do it openly and with respect.",
+    "Psychological safety means people can take social risks without fear of blame.",
+    "Safety comes from trust and openness, not from removing team decisions.",
+    "Working alone reduces collaboration. It is not the same as psychological safety."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v04",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "A new team member is very enthusiastic but has never done this type of task. Which leadership style fits BEST for now?",
+   "options": [
+    "Delegating",
+    "Supporting",
+    "Directing",
+    "Coaching"
+   ],
+   "answer": 2,
+   "why": [
+    "Delegating fits people with high skill and commitment. This member has no experience yet.",
+    "Supporting fits capable people who lack confidence. This member lacks skill, not confidence.",
+    "High enthusiasm but low skill calls for clear direction: show what to do and how.",
+    "Coaching fits people who have some skill but lost some motivation. This member is still new and eager."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v05",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "Stakeholders often send requests straight to developers, and the team keeps getting distracted from the sprint goal. What should the agile project manager do BEST?",
+   "options": [
+    "Ask the developers to work extra hours to handle the requests too",
+    "Ask stakeholders to send new requests through the product owner and the backlog",
+    "Let developers accept the requests because stakeholder satisfaction matters",
+    "Ban stakeholders from all team events, including the sprint review"
+   ],
+   "answer": 1,
+   "why": [
+    "Overtime is not sustainable and does not solve the cause.",
+    "A servant leader protects the team's focus. The product owner manages new requests.",
+    "This hurts the sprint goal and skips the product owner's priority.",
+    "Stakeholders must take part in the sprint review to give feedback."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v06",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "A project manager wants to set up rewards for a team whose work depends on close cooperation. Which approach is BEST?",
+   "options": [
+    "A monthly award for the single best performer on the team",
+    "Rewards based only on each person's own tasks completed",
+    "Team-based rewards that recognize shared results and cooperation",
+    "No rewards, because good team members should not need them"
+   ],
+   "answer": 2,
+   "why": [
+    "Win-lose rewards can make members compete instead of cooperate.",
+    "This focuses on individual output and may hurt teamwork.",
+    "Rewards should support the behavior the project needs. Team rewards support cooperation.",
+    "Recognition is an important motivator. Removing it can lower morale."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v07",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "A hybrid team must choose a test automation tool. The team members have the most expertise. The project manager wants strong team buy-in. What is the BEST approach?",
+   "options": [
+    "Facilitate a team decision and check agreement with fist of five",
+    "Choose the tool yourself and explain the reasons to the team",
+    "Ask the sponsor to choose the tool for the team",
+    "Use the tool from the project manager's last project"
+   ],
+   "answer": 0,
+   "why": [
+    "The team has the expertise. A facilitated group decision builds buy-in.",
+    "The project manager does not have the best expertise, and buy-in will be lower.",
+    "The sponsor is far from the technical work. This also lowers team buy-in.",
+    "Past use does not mean it fits this team's needs."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "1.3-v08",
+   "obj": "1.3",
+   "set": "vault",
+   "q": "The sponsor removes a feature the agile team was excited about, and team morale drops. What should the project manager do BEST?",
+   "options": [
+    "Tell the team you also think the sponsor made the wrong choice",
+    "Explain the business reason and link the work to the product goal",
+    "Say nothing and wait for morale to recover by itself",
+    "Ask the sponsor to bring the feature back to improve morale"
+   ],
+   "answer": 1,
+   "why": [
+    "This weakens trust in the sponsor and does not help the team move forward.",
+    "Sharing the why and the value of the remaining work helps the team stay motivated.",
+    "Ignoring low morale can lead to lower performance.",
+    "Morale is not a business reason. The decision was made for business needs."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain I, Task 3",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  }
+ ]
+}
