@@ -1,0 +1,1200 @@
+{
+ "domain": "Process",
+ "concepts": [
+  {
+   "obj": "2.1",
+   "title": "Integrate the plan and choose how to deliver",
+   "points": [
+    "First **assess complexity** and context (requirements stability, risk, regulations, culture). Then choose **predictive, adaptive, or hybrid**.",
+    "**Tailor**: use only the processes and tools this project needs.",
+    "The **project management plan** combines all subsidiary plans and baselines (scope, schedule, cost). Check they fit together.",
+    "Plan in waves: **progressive elaboration** adds detail as you learn. Agile uses a roadmap plus near-term detail.",
+    "PMI mindset: one change can touch many plan parts. Update them all through **change control**."
+   ],
+   "example": "A device project plans the stable hardware predictively and the unclear software in two-week iterations, with monthly governance reviews using iteration results.",
+   "terms": [
+    [
+     "PMP plan",
+     "Project management plan: the integrated plan with all baselines"
+    ],
+    [
+     "Baseline",
+     "Approved version used to measure performance"
+    ],
+    [
+     "Tailoring",
+     "Adapting approach and processes to the project"
+    ],
+    [
+     "Rolling wave",
+     "Detailed near-term plans, high-level later plans"
+    ]
+   ]
+  },
+  {
+   "obj": "2.2",
+   "title": "Define, break down, and protect scope",
+   "points": [
+    "Gather and **prioritize requirements** against business goals. Trace them with a **requirements traceability matrix**.",
+    "Predictive: the **scope baseline** = scope statement + **WBS** + WBS dictionary. The lowest WBS level is the **work package**.",
+    "Agile: scope lives in the **product backlog**. The **product owner** orders it. Stories need **acceptance criteria** and a **definition of done**.",
+    "**Validate Scope** = customer formally accepts deliverables. Avoid **scope creep** and **gold plating**; changes go through change control."
+   ],
+   "example": "A customer asks a developer for an extra report. The PM assesses the impact and logs a change request instead of letting it slip in.",
+   "terms": [
+    [
+     "WBS",
+     "Work breakdown structure"
+    ],
+    [
+     "RTM",
+     "Requirements traceability matrix"
+    ],
+    [
+     "MVP",
+     "Minimum viable product"
+    ],
+    [
+     "DoD",
+     "Definition of done"
+    ]
+   ]
+  },
+  {
+   "obj": "2.8",
+   "title": "Build and control the schedule",
+   "points": [
+    "The **critical path** is the longest path. It sets the **shortest** project duration. Its activities have zero **float**.",
+    "Float = LS - ES. **PERT** = (O + 4M + P) / 6.",
+    "Compress: **fast tracking** (overlap, more risk) or **crashing** (add resources, more cost) on critical activities. **Resource leveling** may extend the end date.",
+    "Track with **SPI** = EV / PV and **SV** = EV - PV. Agile forecasts with **velocity** and burn charts; Kanban uses **WIP limits**.",
+    "PMI mindset: use float before acting; give forecast ranges, not promises."
+   ],
+   "example": "Velocity of 20-30 points and 300 points left gives a forecast of 10 to 15 sprints.",
+   "terms": [
+    [
+     "SPI",
+     "Schedule performance index (EV / PV)"
+    ],
+    [
+     "SV",
+     "Schedule variance (EV - PV)"
+    ],
+    [
+     "PERT",
+     "Three-point weighted estimate"
+    ],
+    [
+     "WIP",
+     "Work in progress"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "2.1-p01",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "A company is building a new medical device. The hardware requirements are stable and well known, but the software features are still unclear. Which delivery approach is BEST?",
+   "options": [
+    "Predictive for all work, with a full design approved up front",
+    "Adaptive for all work, including the hardware design",
+    "Hybrid: predictive for the hardware and adaptive for the software",
+    "Whatever approach the sponsor used on the previous company project"
+   ],
+   "answer": 2,
+   "why": [
+    "Unclear software needs would cause many changes in a fully predictive plan.",
+    "Stable hardware gains little from iterations, and hardware changes late are expensive.",
+    "Correct. Each part uses the approach that fits its level of uncertainty. This is a typical hybrid choice.",
+    "The approach should come from analysis of this project, not habit."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-p02",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "A project manager has finished the scope, schedule, cost, and risk management plans with the team. What should the project manager do NEXT?",
+   "options": [
+    "Combine them into one project plan and check they are consistent",
+    "Start work on the first work packages to save time",
+    "Send each plan to the sponsor separately for approval",
+    "Baseline the schedule and keep the other plans as drafts"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. Integration means bringing the subsidiary plans together and making sure they fit each other before approval.",
+    "Work should start only after the integrated plan is approved.",
+    "Separate approvals miss conflicts between plans. The plan is approved as one whole.",
+    "All baselines (scope, schedule, cost) should be set together in an integrated plan."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-p03",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "What does tailoring mean in project management?",
+   "options": [
+    "Using every process in the PMBOK Guide on every project",
+    "Letting the team skip planning when the project is small",
+    "Reusing the last project's plan without any changes",
+    "Adapting the approach and processes to fit the project"
+   ],
+   "answer": 3,
+   "why": [
+    "PMI says not every process is needed on every project. Using all of them wastes effort.",
+    "Tailoring adjusts planning. It does not remove it.",
+    "Each project is unique. Copying a plan without review ignores its context.",
+    "Correct. Tailoring is choosing and adjusting the approach, processes, and tools for the project and its environment."
+   ],
+   "source": {
+    "title": "PMI PMBOK Guide: tailoring",
+    "url": "https://www.pmi.org/standards/pmbok"
+   }
+  },
+  {
+   "id": "2.1-p04",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "An agile team starts a 12-month product effort. The PMO asks the project manager for a detailed plan of every feature for the full year. What should the project manager do?",
+   "options": [
+    "Write the full detailed plan for all 12 months as asked",
+    "Offer a release roadmap now and detailed plans for near-term iterations",
+    "Tell the PMO that agile teams do not make plans",
+    "Ask the product owner to freeze the backlog for the whole year"
+   ],
+   "answer": 1,
+   "why": [
+    "Detailed plans far into an uncertain future will change and waste effort.",
+    "Correct. Agile uses rolling-wave planning: a high-level roadmap plus detail for the next iterations. This gives the PMO visibility.",
+    "Agile teams do plan, often and at several levels. This answer is not true.",
+    "Freezing the backlog removes the ability to respond to change, a core agile value."
+   ],
+   "source": {
+    "title": "PMI Lexicon: rolling wave planning",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.1-p05",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "Which document formally authorizes a project and gives the project manager authority to use organizational resources?",
+   "options": [
+    "Business case",
+    "Project charter",
+    "Project management plan",
+    "Statement of work"
+   ],
+   "answer": 1,
+   "why": [
+    "The business case justifies the investment. It does not authorize the project.",
+    "Correct. The project charter authorizes the project and names the project manager.",
+    "The project management plan describes how work is done. It comes after authorization.",
+    "A statement of work describes work to be delivered. It does not give authority."
+   ],
+   "source": {
+    "title": "PMI Lexicon: project charter",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.1-p06",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "A project manager is assigned a project with stakeholders in five countries, a new technology, and strict regulations. Before choosing the delivery approach, what should the project manager do FIRST?",
+   "options": [
+    "Choose an agile approach because the technology is new",
+    "Use the template from the company's last similar project",
+    "Ask the sponsor to choose the approach for the team",
+    "Assess the project's complexity and context factors"
+   ],
+   "answer": 3,
+   "why": [
+    "Choosing before analysis is acting without assessment. Regulations may need predictive elements.",
+    "A template may not fit this project's risks and context.",
+    "The project manager is expected to analyze and recommend an approach, not hand it off.",
+    "Correct. PMI expects you to assess complexity, requirements stability, risk, and regulations first, then choose the approach."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-p07",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "The project management plan was just approved. The project manager is preparing the kickoff meeting. What is the MAIN purpose of this meeting?",
+   "options": [
+    "Align stakeholders on objectives, plan, roles, and ways of working",
+    "Get the sponsor's signature on the project charter",
+    "Collect detailed requirements from every end user",
+    "Show the finished deliverables to the customer for formal acceptance"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. The kickoff shares the plan and builds a common understanding of goals, roles, and how work will happen.",
+    "The charter is signed before planning, not at kickoff.",
+    "Detailed requirements are gathered during planning or iterations, not mainly at kickoff.",
+    "Deliverables are accepted near the end, not at kickoff."
+   ],
+   "source": {
+    "title": "PMI Lexicon: kickoff meeting",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.1-p08",
+   "obj": "2.1",
+   "set": "practice",
+   "q": "On a hybrid project, the team works in iterations, but cost and milestones are baselined. A stakeholder asks how changes to milestones will be requested and approved. Which part of the project management plan should answer this?",
+   "options": [
+    "Communications management plan",
+    "Resource management plan",
+    "Change management plan",
+    "Quality management plan"
+   ],
+   "answer": 2,
+   "why": [
+    "This plan covers who gets what information and when, not how changes are approved.",
+    "This plan covers people and physical resources, not change approval.",
+    "Correct. The change management plan describes how changes are requested, reviewed, and approved.",
+    "This plan covers quality standards and checks, not change approval."
+   ],
+   "source": {
+    "title": "PMI Lexicon: change management plan",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.1-v01",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "A pharmaceutical project must pass regulatory approvals at fixed points. The requirements are well known and unlikely to change. Which approach fits BEST?",
+   "options": [
+    "Predictive, with phase gates at the approval points",
+    "Scrum, with two-week sprints for all of the work",
+    "Kanban, with continuous flow and no phase reviews",
+    "Each team member chooses the method they prefer"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. Stable requirements and fixed regulatory gates suit a predictive approach with phase gates.",
+    "Short sprints add little when requirements are stable and approvals are fixed.",
+    "Regulated work needs formal reviews at the approval points.",
+    "A project needs one agreed approach. Mixed personal methods cause confusion."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-v02",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "During execution, the project manager sees that the risk management plan assumes a vendor delivers in March, but the schedule shows May. What should the project manager do?",
+   "options": [
+    "Change the schedule to March so it matches the risk plan",
+    "Ask the risk owner to update the date in the risk register",
+    "Analyze the mismatch and align the plans through change control",
+    "Escalate the conflict to the sponsor for a decision"
+   ],
+   "answer": 2,
+   "why": [
+    "Changing a baseline without analysis or change control is not allowed.",
+    "This changes one document without finding which date is right.",
+    "Correct. Find the true date and its impact, then update the plans through change control so they stay integrated.",
+    "The project manager can handle this. Escalation is too early."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-v03",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "What is progressive elaboration?",
+   "options": [
+    "Adding new scope during the project without approval",
+    "Adding detail to plans as more information becomes known",
+    "Defining every activity in full detail before work starts",
+    "Setting a new baseline at the end of each month"
+   ],
+   "answer": 1,
+   "why": [
+    "That is scope creep, not progressive elaboration.",
+    "Correct. Plans become more detailed as the project learns more. This supports rolling-wave and agile planning.",
+    "This is the opposite. Progressive elaboration adds detail over time.",
+    "Re-baselining needs approved changes, not a monthly habit."
+   ],
+   "source": {
+    "title": "PMI Lexicon: progressive elaboration",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.1-v04",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "On a hybrid project, governance wants a monthly status review. The team uses two-week iterations. How should the project manager plan this?",
+   "options": [
+    "Change the iterations to one month so they match the reviews",
+    "Cancel the monthly reviews because the team is agile",
+    "Ask the team to send daily status reports to the sponsor",
+    "Feed each monthly review with results from recent iterations"
+   ],
+   "answer": 3,
+   "why": [
+    "Longer iterations slow feedback. The team's cadence should fit the work, not the meeting.",
+    "Governance needs are real. Agile does not remove them.",
+    "Daily reports to the sponsor add overhead and do not fit the governance need.",
+    "Correct. The plan connects the two cadences: iteration outputs (demos, burnups) feed the monthly review."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-v05",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "The sponsor tells the project manager to start work today without any plan because the deadline is very tight. What is the BEST response?",
+   "options": [
+    "Start the work now and write the plan later when there is time",
+    "Refuse to begin until a full detailed plan for every phase is approved",
+    "Report the sponsor to the PMO for ignoring the methodology",
+    "Explain the risks and quickly create a lean plan, adding detail over time"
+   ],
+   "answer": 3,
+   "why": [
+    "Working with no plan raises the risk of rework and missed goals.",
+    "A full detailed plan wastes time the project does not have.",
+    "Talk to the sponsor directly first. Reporting them is too early.",
+    "Correct. Plan just enough to start safely, then elaborate. This respects the deadline and controls risk."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-v06",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "Which of these is a project baseline?",
+   "options": [
+    "The business case that justifies the project investment",
+    "An approved scope, schedule, or cost plan used for comparison",
+    "The issue log that tracks open problems, owners, and due dates",
+    "The lessons learned register from earlier projects"
+   ],
+   "answer": 1,
+   "why": [
+    "The business case explains why to do the project. It is not a baseline.",
+    "Correct. A baseline is an approved version, changed only through change control, used to compare actual results.",
+    "The issue log is a project document that changes often.",
+    "Lessons learned are knowledge, not a performance baseline."
+   ],
+   "source": {
+    "title": "PMI Lexicon: baseline",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.1-v07",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "An organization with little agile experience starts a project with unclear requirements. Leaders want predictable dates for funding reviews. What is the BEST plan?",
+   "options": [
+    "Predictive, with all of the requirements frozen at the start",
+    "Fully agile, with no milestones or funding reviews",
+    "Hybrid: fixed review milestones with iterative delivery",
+    "Delay the project until all requirements are clear"
+   ],
+   "answer": 2,
+   "why": [
+    "Freezing unclear requirements causes many change requests later.",
+    "This ignores the leaders' real need for predictable reviews.",
+    "Correct. Milestones give leaders predictability, and iterations handle the unclear requirements.",
+    "Waiting may never bring clarity and delays value."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 1",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.1-v08",
+   "obj": "2.1",
+   "set": "vault",
+   "q": "The change control board approves a change that adds a new deliverable. What should the project manager do with the project management plan?",
+   "options": [
+    "Update all affected parts and baselines, then communicate them",
+    "Update only the scope baseline and leave the other parts unchanged",
+    "Update only the schedule because the deliverable adds time",
+    "Record the change in the change log; the plan stays as is"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. An integrated plan means one change can affect scope, schedule, cost, risk, and more. Update all affected parts and tell stakeholders.",
+    "A new deliverable usually affects time and cost too.",
+    "Scope and cost may also change. Updating one part breaks integration.",
+    "The change log alone is not enough. The approved change must be reflected in the plan."
+   ],
+   "source": {
+    "title": "PMI Lexicon: change control",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-p01",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "A customer asks a developer in the hallway for a small extra report. The developer adds it. The report was not in the approved scope. What should the project manager do?",
+   "options": [
+    "Keep the report because the customer is happy with it",
+    "Remove the developer from the project team",
+    "Assess the impact and take it through change control",
+    "Ask the sponsor to approve the report by email"
+   ],
+   "answer": 2,
+   "why": [
+    "A happy customer does not make unapproved scope correct. This is scope creep.",
+    "This is too harsh. Talk to the person and fix the process first.",
+    "Correct. All scope changes go through impact analysis and the change control process.",
+    "An informal approval skips the change control process."
+   ],
+   "source": {
+    "title": "PMI Lexicon: scope creep",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-p02",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "What is the lowest level of a work breakdown structure (WBS)?",
+   "options": [
+    "Work package",
+    "Activity",
+    "Milestone",
+    "Control account"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. The work package is the lowest level of the WBS. Cost and duration are estimated and managed there.",
+    "Activities come from decomposing work packages. They are in the activity list, not the WBS.",
+    "A milestone is a significant point in time, not a WBS level.",
+    "A control account is a management point above one or more work packages."
+   ],
+   "source": {
+    "title": "PMI Lexicon: work package",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-p03",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "On a Scrum team, two stakeholders ask different people to move their features to the top of the product backlog. Who decides the order of the product backlog?",
+   "options": [
+    "The Scrum Master",
+    "The project manager",
+    "The developers",
+    "The product owner"
+   ],
+   "answer": 3,
+   "why": [
+    "The Scrum Master serves the team and coaches Scrum. They do not order the backlog.",
+    "In Scrum, backlog order is not the project manager's decision.",
+    "Developers size and plan the work, but they do not own backlog order.",
+    "Correct. The product owner is accountable for ordering the product backlog. Stakeholders should go to the product owner."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.2-p04",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "On a predictive project, the customer reviews the finished deliverables and formally signs that they are accepted. Which process is this?",
+   "options": [
+    "Control Quality",
+    "Validate Scope",
+    "Control Scope",
+    "Close Project or Phase"
+   ],
+   "answer": 1,
+   "why": [
+    "Control Quality checks that deliverables are correct. It is done by the team, before customer acceptance.",
+    "Correct. Validate Scope is the formal acceptance of completed deliverables by the customer or sponsor.",
+    "Control Scope monitors scope status and manages changes to the baseline.",
+    "Closing uses accepted deliverables. The acceptance itself happens in Validate Scope."
+   ],
+   "source": {
+    "title": "PMI Lexicon: validate scope",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-p05",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "Halfway through a sprint, the product owner finds a valuable new item. It does not relate to the current sprint goal. What should happen?",
+   "options": [
+    "The developers add it to the current sprint right away",
+    "The product owner adds it to the product backlog and orders it",
+    "The product owner cancels the sprint and starts a new one",
+    "The Scrum Master decides whether the item is urgent enough"
+   ],
+   "answer": 1,
+   "why": [
+    "Adding unrelated work mid-sprint puts the sprint goal at risk.",
+    "Correct. New ideas go into the product backlog. The product owner orders them for a future sprint.",
+    "Cancel a sprint only when its goal becomes obsolete. That is not the case here.",
+    "Backlog decisions belong to the product owner, not the Scrum Master."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Product Backlog",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.2-p06",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "During requirements workshops, two department heads give conflicting requirements for the same feature. What should the project manager do?",
+   "options": [
+    "Use the requirement from the more senior department manager",
+    "Include both requirements to keep everyone satisfied",
+    "Send the conflict to the sponsor to decide right away",
+    "Facilitate a session to prioritize against business goals"
+   ],
+   "answer": 3,
+   "why": [
+    "Seniority does not show which requirement gives more value.",
+    "Conflicting requirements cannot both be built. This adds cost and confusion.",
+    "Escalation is too early. The project manager should first try to resolve it with the stakeholders.",
+    "Correct. The project manager facilitates analysis and prioritization based on the business objectives."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.2-p07",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "What is the main purpose of a requirements traceability matrix?",
+   "options": [
+    "Link each requirement to its source and deliverable",
+    "List who is responsible for each project activity",
+    "Show the order and dependencies of the activities",
+    "Record the risks and their planned responses"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. It traces requirements from business need to deliverable, so none are lost and each adds value.",
+    "That is a responsibility assignment matrix (RACI).",
+    "That is a schedule network diagram.",
+    "That is the risk register."
+   ],
+   "source": {
+    "title": "PMI Lexicon: requirements traceability matrix",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-p08",
+   "obj": "2.2",
+   "set": "practice",
+   "q": "At a sprint review, stakeholders find that a story the team called done has no tests. What should the team do?",
+   "options": [
+    "Count the story as done because the code works",
+    "Have the product owner reject every story in the sprint",
+    "Review the definition of done and add testing to it",
+    "Plan a separate testing sprint before the release"
+   ],
+   "answer": 2,
+   "why": [
+    "Untested work is not a done increment. It hides quality problems.",
+    "Rejecting all stories is extreme and does not fix the cause.",
+    "Correct. The definition of done makes quality clear. The team should improve it, for example in the retrospective.",
+    "A testing sprint delays feedback and breaks the idea of a done increment each sprint."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Definition of Done",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.2-v01",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "A project manager is ready to build the work breakdown structure for a new office move. What is the BEST way to do this?",
+   "options": [
+    "Decompose deliverables with the people doing the work",
+    "Write it alone so the structure stays fully consistent",
+    "Copy the WBS from the moving vendor's proposal",
+    "Ask the sponsor to list all the work packages"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. The team knows the work best. Building the WBS together improves accuracy and buy-in.",
+    "Working alone misses expert knowledge and reduces team buy-in.",
+    "The vendor's WBS covers only their part, not the full project.",
+    "The sponsor does not know the detailed work. This is a team activity."
+   ],
+   "source": {
+    "title": "PMI Lexicon: work breakdown structure",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-v02",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "Which items make up the scope baseline?",
+   "options": [
+    "Scope statement, schedule, and budget",
+    "Project charter, business case, and WBS",
+    "Scope statement, WBS, and WBS dictionary",
+    "Requirements, traceability matrix, and backlog"
+   ],
+   "answer": 2,
+   "why": [
+    "Schedule and budget are separate baselines, not part of the scope baseline.",
+    "The charter and business case are inputs, not parts of the baseline.",
+    "Correct. The approved scope statement, WBS, and WBS dictionary form the scope baseline.",
+    "These are requirements documents and agile artifacts, not the scope baseline."
+   ],
+   "source": {
+    "title": "PMI Lexicon: scope baseline",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-v03",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "Developers and the product owner keep disagreeing about when a user story is complete, because the expected behavior is unclear. What should be added to each story?",
+   "options": [
+    "A higher story point estimate",
+    "Acceptance criteria agreed with the product owner",
+    "A detailed Gantt chart for the story",
+    "A longer sprint to allow more discussion"
+   ],
+   "answer": 1,
+   "why": [
+    "More points do not explain what the story must do.",
+    "Correct. Acceptance criteria state the conditions a story must meet to be accepted.",
+    "A Gantt chart shows timing, not the expected behavior.",
+    "More time does not remove the unclear expectations."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: acceptance criteria",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.2-v04",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "Near the end of a project, a key stakeholder says a feature does not meet their needs. The feature matches the approved requirement. What should the project manager do FIRST?",
+   "options": [
+    "Ask the team to rework the feature right away",
+    "Tell the stakeholder the feature is approved and move on",
+    "Escalate the complaint to the sponsor",
+    "Meet the stakeholder to understand the gap and its impact"
+   ],
+   "answer": 3,
+   "why": [
+    "Rework without analysis and approval bypasses change control.",
+    "This ignores a real concern and may hurt value and the relationship.",
+    "Escalation is too early. Talk to the stakeholder directly first.",
+    "Correct. Understand the problem first. If a change is needed, it then goes through change control."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 2",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.2-v05",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "What is scope creep?",
+   "options": [
+    "An approved change request that increases the project scope",
+    "Planned work that is moved to a later release",
+    "Rework caused by defects found during testing",
+    "Uncontrolled scope growth without adjusting time or cost"
+   ],
+   "answer": 3,
+   "why": [
+    "Approved changes go through control, so they are not creep.",
+    "Moving work later is a planning decision, not creep.",
+    "Rework is a quality issue, not a scope expansion.",
+    "Correct. Scope creep is uncontrolled expansion of scope without adjusting time, cost, and resources."
+   ],
+   "source": {
+    "title": "PMI Lexicon: scope creep",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.2-v06",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "A small company wants to test if customers will pay for a new app. Budget is limited and the market is uncertain. How should the scope be defined?",
+   "options": [
+    "Build the complete app with every planned feature first",
+    "Define a minimum viable product to learn from real users",
+    "Wait to start until a full market research study is finished",
+    "Let the developers choose the features they like most"
+   ],
+   "answer": 1,
+   "why": [
+    "A full build risks spending the whole budget on features no one wants.",
+    "Correct. A minimum viable product (MVP) delivers the smallest useful scope to test the idea and learn early.",
+    "Waiting delays learning. Real user feedback is faster and more reliable.",
+    "Features should be chosen by value with the product owner, not by personal preference."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: minimum viable product",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.2-v07",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "Sprint planning takes most of a day because the top product backlog items are large and vague. What should the team do?",
+   "options": [
+    "Make the sprint planning meeting longer",
+    "Let the project manager write the details alone",
+    "Refine the backlog regularly with the product owner",
+    "Stop estimating items to save planning time"
+   ],
+   "answer": 2,
+   "why": [
+    "A longer meeting treats the symptom, not the cause.",
+    "The team and product owner should refine items together. One person alone misses knowledge.",
+    "Correct. Ongoing backlog refinement splits and clarifies items so they are ready for planning.",
+    "Without estimates, the team cannot plan how much fits in a sprint."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Product Backlog refinement",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.2-v08",
+   "obj": "2.2",
+   "set": "vault",
+   "q": "During a review, the project manager finds that a team member added extra features to a work package. The customer did not ask for them. What should the project manager do?",
+   "options": [
+    "Address the gold plating and keep work to the agreed scope",
+    "Present the extra features to the customer as a free bonus",
+    "Bill the customer for the extra features that were built",
+    "Remove the team member from the project immediately"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. Gold plating adds risk, cost, and testing effort. Ideas for new features should go through change control.",
+    "Gold plating is discouraged even if it looks like a gift.",
+    "The customer did not request or approve this work.",
+    "This is too harsh. Talk to the person and coach first."
+   ],
+   "source": {
+    "title": "PMI Lexicon: scope",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-p01",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "A project manager builds a network diagram. Activity A (3 days) starts the project. B (5 days) and C (4 days) both follow A. D (2 days) follows both B and C. What is the project duration?",
+   "options": [
+    "9 days",
+    "14 days",
+    "10 days",
+    "12 days"
+   ],
+   "answer": 2,
+   "why": [
+    "9 days is path A-C-D, which is not the longest path.",
+    "14 days adds all activities, but B and C run in parallel.",
+    "Correct. Paths: A-B-D = 3+5+2 = 10, A-C-D = 3+4+2 = 9. The critical path is the longest: 10 days.",
+    "12 days does not match any path in the network."
+   ],
+   "source": {
+    "title": "PMI Lexicon: critical path",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-p02",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "An estimator gives three duration estimates for an activity: optimistic 4 days, most likely 7 days, and pessimistic 16 days. What is the PERT (beta) estimate?",
+   "options": [
+    "8 days",
+    "9 days",
+    "7 days",
+    "10 days"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. PERT = (O + 4M + P) / 6 = (4 + 28 + 16) / 6 = 48 / 6 = 8 days.",
+    "9 days is the simple triangular average (4 + 7 + 16) / 3.",
+    "7 days is only the most likely value.",
+    "10 days does not come from the PERT formula."
+   ],
+   "source": {
+    "title": "PMI Lexicon: three-point estimating",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-p03",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "A predictive project is behind schedule. The sponsor will not approve more budget. Some critical path activities can safely overlap with acceptable risk. Which technique is BEST?",
+   "options": [
+    "Crashing",
+    "Resource leveling",
+    "Reducing quality checks",
+    "Fast tracking"
+   ],
+   "answer": 3,
+   "why": [
+    "Crashing adds resources and usually cost. The sponsor refused more budget.",
+    "Leveling often makes the schedule longer, not shorter.",
+    "Cutting quality checks harms the product and is not a valid technique.",
+    "Correct. Fast tracking does activities in parallel. It shortens the schedule without much extra cost, but adds risk."
+   ],
+   "source": {
+    "title": "PMI Lexicon: fast tracking",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-p04",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "At a status review, earned value (EV) is $45,000 and planned value (PV) is $50,000. What is the schedule performance index (SPI), and what does it mean?",
+   "options": [
+    "1.11, ahead of schedule",
+    "0.90, behind schedule",
+    "0.90, ahead of schedule",
+    "1.11, behind schedule"
+   ],
+   "answer": 1,
+   "why": [
+    "1.11 is PV / EV, the formula upside down.",
+    "Correct. SPI = EV / PV = 45,000 / 50,000 = 0.90. Below 1.0 means behind schedule.",
+    "The value is right, but SPI below 1.0 means behind, not ahead.",
+    "1.11 is the wrong formula, and above 1.0 would mean ahead."
+   ],
+   "source": {
+    "title": "PMI Lexicon: schedule performance index",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-p05",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "An agile team completed 28, 32, and 30 story points in its last three sprints. The remaining release backlog is 240 points. About how many more sprints will the release need?",
+   "options": [
+    "6 sprints",
+    "8 sprints",
+    "10 sprints",
+    "9 sprints"
+   ],
+   "answer": 1,
+   "why": [
+    "6 sprints would need 40 points per sprint, which the team has not shown.",
+    "Correct. Average velocity = (28 + 32 + 30) / 3 = 30. Sprints = 240 / 30 = 8.",
+    "10 sprints assumes 24 points per sprint, lower than the team's history.",
+    "9 sprints does not match the average velocity of 30."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: velocity",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.8-p06",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "Midway through a sprint, the burndown chart shows the developers will not finish all planned items. What should happen?",
+   "options": [
+    "Extend the sprint by a few days to finish the work",
+    "Require the developers to work overtime this week",
+    "The project manager removes items from the sprint",
+    "Developers raise it and renegotiate scope with the PO"
+   ],
+   "answer": 3,
+   "why": [
+    "Sprints are timeboxes. Extending them breaks the cadence.",
+    "Forced overtime is not sustainable and goes against agile principles.",
+    "The developers and product owner own the sprint scope, not the project manager.",
+    "Correct. In Scrum, scope may be renegotiated with the product owner (PO) as the team learns, while protecting the sprint goal."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: The Sprint",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.8-p07",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "A schedule activity has an early start of day 5 and a late start of day 9. What is its total float?",
+   "options": [
+    "4 days",
+    "5 days",
+    "9 days",
+    "14 days"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. Total float = LS - ES = 9 - 5 = 4 days.",
+    "5 days is the early start, not the float.",
+    "9 days is the late start, not the float.",
+    "14 days adds the two starts, which is not a float formula."
+   ],
+   "source": {
+    "title": "PMI Lexicon: total float",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-p08",
+   "obj": "2.8",
+   "set": "practice",
+   "q": "On a predictive project, one engineer is assigned to two activities at the same time. The project manager applies resource leveling. What is the MOST likely result?",
+   "options": [
+    "The critical path stays exactly the same as it was before",
+    "Total project cost goes down",
+    "The end date may slip and the critical path may change",
+    "Float increases on every activity in the schedule"
+   ],
+   "answer": 2,
+   "why": [
+    "Leveling can delay activities and change the critical path.",
+    "Leveling solves over-allocation. It does not normally reduce cost.",
+    "Correct. Leveling adjusts start and finish dates to fit resource limits, which can extend the project and change the critical path.",
+    "Leveling often uses up float. It does not add float everywhere."
+   ],
+   "source": {
+    "title": "PMI Lexicon: resource leveling",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-v01",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "Activity A (4 days) starts the project. B (6 days) and C (3 days) both follow A. D (5 days) follows both B and C. How much total float does activity C have?",
+   "options": [
+    "3 days",
+    "0 days",
+    "6 days",
+    "12 days"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. A-B-D = 4+6+5 = 15 (critical). A-C-D = 4+3+5 = 12. Float of C = 15 - 12 = 3 days.",
+    "0 days is true for critical path activities. C is not on the critical path.",
+    "6 days is the duration of B, not C's float.",
+    "12 days is the length of path A-C-D, not its float."
+   ],
+   "source": {
+    "title": "PMI Lexicon: total float",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-v02",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "A non-critical activity is 2 days late. It has 5 days of total float. No other activities are affected. What should the project manager do?",
+   "options": [
+    "Crash the activity to recover the lost days",
+    "Submit a change request to re-baseline the schedule",
+    "Update the forecast and keep monitoring the activity",
+    "Escalate the delay to the sponsor"
+   ],
+   "answer": 2,
+   "why": [
+    "Crashing costs money and is not needed, since float covers the delay.",
+    "The end date is not at risk, so a new baseline is not needed.",
+    "Correct. The float absorbs the delay. Update the schedule forecast and watch it, as float is now 3 days.",
+    "The project manager can manage this. Escalation is not needed."
+   ],
+   "source": {
+    "title": "PMI Lexicon: total float",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-v03",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "On a construction project, the walls cannot be built until the foundation is finished. What type of dependency is this?",
+   "options": [
+    "Discretionary dependency",
+    "Mandatory dependency",
+    "External dependency",
+    "Start-to-start relationship"
+   ],
+   "answer": 1,
+   "why": [
+    "A discretionary dependency is a team's choice or best practice. Here there is no choice.",
+    "Correct. A mandatory dependency (hard logic) comes from the nature of the work or a contract.",
+    "An external dependency involves work outside the project. Both tasks are inside the project.",
+    "Walls start after the foundation finishes, which is finish-to-start."
+   ],
+   "source": {
+    "title": "PMI Lexicon: mandatory dependency",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-v04",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "A stakeholder asks an agile team for the exact date when all 300 remaining story points will be done. The team's velocity has ranged from 20 to 30 points per sprint. What should the project manager do?",
+   "options": [
+    "Promise a date based on the best velocity of 30 points",
+    "Refuse to forecast because agile has no dates",
+    "Ask the team to commit to 30 points every sprint",
+    "Give a range of 10 to 15 sprints and update it often"
+   ],
+   "answer": 3,
+   "why": [
+    "Using the best velocity only gives an optimistic date that is likely to be missed.",
+    "Agile teams do forecast. They use empirical data.",
+    "Pushing for a velocity target encourages inflated estimates.",
+    "Correct. 300 / 30 = 10 sprints and 300 / 20 = 15 sprints. A range is honest and improves as velocity stabilizes."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: velocity",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.8-v05",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "At month 4, a project has earned value (EV) of $60,000, planned value (PV) of $75,000, and actual cost (AC) of $70,000. What is the schedule variance (SV)?",
+   "options": [
+    "-$10,000",
+    "$15,000",
+    "-$5,000",
+    "-$15,000"
+   ],
+   "answer": 3,
+   "why": [
+    "-$10,000 is the cost variance (EV - AC), not SV.",
+    "The sign is wrong. EV is less than PV, so SV is negative.",
+    "-$5,000 does not come from the SV formula.",
+    "Correct. SV = EV - PV = 60,000 - 75,000 = -$15,000. The project is behind schedule."
+   ],
+   "source": {
+    "title": "PMI Lexicon: schedule variance",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.8-v06",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "A hybrid project must meet a fixed regulatory date. The scope can change, but the date cannot. How should the project manager plan the schedule?",
+   "options": [
+    "Plan to add more people near the end if work is late",
+    "Timebox the work and deliver the highest-priority features first",
+    "Ask the regulator to move the date if the team needs more time",
+    "Fast-track every activity in the plan from the first day"
+   ],
+   "answer": 1,
+   "why": [
+    "Adding people late often slows work down and adds cost.",
+    "Correct. With a fixed date and flexible scope, timeboxing and prioritization protect the most valuable work.",
+    "The date is fixed by regulation. Planning around a delay is not realistic.",
+    "Fast-tracking everything adds risk and rework without any analysis."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 8",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.8-v07",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "A Kanban team has many items started but few finished. Delivery dates are hard to predict. What should the team do FIRST to improve flow?",
+   "options": [
+    "Start more items so everyone stays busy",
+    "Add more columns to the Kanban board",
+    "Set work-in-progress limits and respect them",
+    "Extend the deadlines for the current items"
+   ],
+   "answer": 2,
+   "why": [
+    "More work in progress increases cycle time and makes flow worse.",
+    "More columns add detail but do not reduce work in progress.",
+    "Correct. WIP (work-in-progress) limits reduce multitasking, shorten cycle time, and make delivery more predictable.",
+    "Longer deadlines do not fix the cause of slow flow."
+   ],
+   "source": {
+    "title": "The Kanban Guide: limiting work in progress",
+    "url": "https://kanbanguides.org/english/"
+   }
+  },
+  {
+   "id": "2.8-v08",
+   "obj": "2.8",
+   "set": "vault",
+   "q": "The sponsor asks to finish two weeks early and approves extra budget. Fast tracking is already used and more overlap would be too risky. What should the project manager do?",
+   "options": [
+    "Crash critical activities with the lowest cost per day saved",
+    "Crash the non-critical activities that have the most total float",
+    "Fast-track more activities on the critical path",
+    "Remove some deliverables without a change request"
+   ],
+   "answer": 0,
+   "why": [
+    "Correct. Crashing adds resources to critical path activities. Start with those that give the most time for the least cost.",
+    "Shortening non-critical activities does not shorten the project.",
+    "More overlap was judged too risky in this case.",
+    "Removing scope without change control is not allowed."
+   ],
+   "source": {
+    "title": "PMI Lexicon: crashing",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  }
+ ]
+}

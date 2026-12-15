@@ -1,0 +1,1193 @@
+{
+ "domain": "Process",
+ "concepts": [
+  {
+   "obj": "2.7",
+   "title": "Plan and optimize quality",
+   "points": [
+    "**Quality** means meeting requirements. **Grade** is the level of features. Low grade is OK; low quality is not.",
+    "PMI mindset: **prevention over inspection**. Build quality in early; defects found late cost more.",
+    "**Cost of quality** = conformance (prevention + appraisal) + nonconformance (internal + external failure).",
+    "Tools: **Pareto** ranks causes, **fishbone** explores causes, **control chart** checks process stability (rule of seven).",
+    "Agile: the **Definition of Done** and **acceptance criteria** set the quality bar. Retrospectives improve the process."
+   ],
+   "example": "A team adds automated tests and code reviews. Rework drops by half, so prevention saves more than it costs.",
+   "terms": [
+    [
+     "COQ",
+     "Cost of quality"
+    ],
+    [
+     "DoD",
+     "Definition of Done"
+    ],
+    [
+     "QA / QC",
+     "Quality assurance (process) / quality control (product)"
+    ],
+    [
+     "TDD",
+     "Test-driven development"
+    ]
+   ]
+  },
+  {
+   "obj": "2.9",
+   "title": "Evaluate project status",
+   "points": [
+    "**EVM**: CV = EV - AC, SV = EV - PV, CPI = EV / AC, SPI = EV / PV. Below 1 or negative = bad.",
+    "Forecasts: EAC = BAC / CPI, ETC = EAC - AC, VAC = BAC - EAC, TCPI = (BAC - EV) / (BAC - AC).",
+    "Agile: **burndown**, **burnup**, **velocity**, and **cumulative flow** show progress. Velocity is only for the team's own planning.",
+    "Compare variance with the plan's **thresholds** before acting. Use **information radiators** to share status openly.",
+    "PMI mindset: report the **true** status, even bad news. Analyze the data before you act."
+   ],
+   "example": "CPI is 0.9 and SPI is 1.05: the project is ahead of schedule but over budget, so the PM looks at the cost trend.",
+   "terms": [
+    [
+     "EV / PV / AC",
+     "Earned value / planned value / actual cost"
+    ],
+    [
+     "BAC",
+     "Budget at completion"
+    ],
+    [
+     "EAC",
+     "Estimate at completion"
+    ],
+    [
+     "CFD",
+     "Cumulative flow diagram"
+    ]
+   ]
+  },
+  {
+   "obj": "2.10",
+   "title": "Manage project closure",
+   "points": [
+    "First get **formal acceptance** of the deliverables. Then hand over, close contracts, release people, report, and **archive**.",
+    "Settle all **claims** before closing a contract. **Negotiation** is the preferred way.",
+    "Cancelled projects still need a **formal close**: record status, lessons learned, and archives.",
+    "Plan the **transition** to operations with training and documents. Hand **benefit tracking** to the business owner.",
+    "Capture **lessons learned** all through the project and finalize them at closure (final retrospective in agile)."
+   ],
+   "example": "After go-live, the PM gets sign-off, trains the support team, closes the vendor contract, and stores lessons in the PMO library.",
+   "terms": [
+    [
+     "OPA",
+     "Organizational process assets"
+    ],
+    [
+     "MVP",
+     "Minimum viable product"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "2.7-p01",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "On a construction project, inspectors find many defects in finished walls, and the crew spends many hours on rework. The sponsor asks how to lower the total cost of quality over time. What is the BEST approach?",
+   "options": [
+    "Add more inspectors so defects are found earlier on site",
+    "Cut the number of inspections to save on appraisal costs",
+    "Invest in crew training and clear work procedures",
+    "Let the customer report defects and fix them under warranty"
+   ],
+   "answer": 2,
+   "why": [
+    "More inspection is an appraisal cost. It finds defects but does not stop them from happening.",
+    "Fewer inspections lets more defects reach the customer, and those failures cost even more.",
+    "Right. PMI prefers prevention over inspection. Money spent on prevention lowers rework and failure costs later.",
+    "External failures (found by the customer) are the most expensive kind of quality cost."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cost of quality",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-p02",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "A project manager is sorting the project's quality costs into categories. Which item is a cost of nonconformance?",
+   "options": [
+    "Rework done after testing finds a defect",
+    "Training the team on coding standards",
+    "Peer reviews of the design documents",
+    "Buying new equipment to test the product"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Rework is an internal failure cost. Failure costs are the cost of nonconformance.",
+    "Training is a prevention cost. It is a cost of conformance.",
+    "Reviews are an appraisal cost. Appraisal is a cost of conformance.",
+    "Test equipment supports appraisal. It is a cost of conformance, not a failure cost."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cost of quality",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-p03",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "Before a sprint review, a developer wants to demo a story that works but has no automated tests. The team's Definition of Done requires automated tests. What should happen to the story?",
+   "options": [
+    "It is presented and a test task is added to the next sprint",
+    "The team removes the test rule from the Definition of Done for now",
+    "The scrum master decides if it is close enough to count as done",
+    "It is not presented and goes back to the Product Backlog"
+   ],
+   "answer": 3,
+   "why": [
+    "This treats undone work as done. Hidden test work becomes technical debt.",
+    "Lowering the Definition of Done to pass one story weakens quality for the whole product.",
+    "The scrum master does not decide this alone. The Definition of Done is the shared quality standard.",
+    "Right. The Scrum Guide says an item that does not meet the Definition of Done cannot be presented at sprint review. It returns to the Product Backlog."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Definition of Done",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.7-p04",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "On a manufacturing project, a control chart shows seven points in a row above the mean. All points are still inside the control limits. What should the project manager do?",
+   "options": [
+    "Take no action because every point is within the limits",
+    "Investigate the process for a possible assignable cause",
+    "Widen the control limits so the pattern is no longer a concern",
+    "Stop the line and replace the whole production process"
+   ],
+   "answer": 1,
+   "why": [
+    "A run of seven points is a warning sign even when all points are inside the limits.",
+    "Right. Seven points in a row on one side of the mean (the rule of seven) suggests the process may be out of control. Analyze the cause first.",
+    "Changing the limits hides the signal. It does not fix the process.",
+    "This acts before any analysis. First find out what is causing the pattern."
+   ],
+   "source": {
+    "title": "PMI Lexicon: control chart",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-p05",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "A hybrid team has logged 300 defects across 12 categories. They have time to fix the causes in only a few categories this release. Which tool helps them rank the categories by how often they occur?",
+   "options": [
+    "Cause-and-effect diagram",
+    "Pareto chart",
+    "Scatter diagram",
+    "Control chart"
+   ],
+   "answer": 1,
+   "why": [
+    "A cause-and-effect (fishbone) diagram lists possible causes of one problem. It does not rank categories by frequency.",
+    "Right. A Pareto chart sorts categories from most to least frequent. It shows the vital few causes behind most defects.",
+    "A scatter diagram shows the link between two variables, not a ranking of categories.",
+    "A control chart shows if a process is stable over time. It does not rank defect types."
+   ],
+   "source": {
+    "title": "PMI Lexicon: Pareto chart",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-p06",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "A new developer on an agile team asks why the team writes automated tests before it writes the code. What is the BEST explanation?",
+   "options": [
+    "It lets a separate QA group sign off on all work at the end of the release",
+    "It is needed so the team can report a higher velocity number each sprint",
+    "It replaces the acceptance criteria written with the product owner",
+    "It builds quality in and finds defects early, when they cost less to fix"
+   ],
+   "answer": 3,
+   "why": [
+    "Testing first is the opposite of leaving quality checks to the end.",
+    "Velocity is for team planning. Testing first is about quality, not about raising a number.",
+    "Tests support acceptance criteria. They do not replace the product owner's role in defining them.",
+    "Right. Test-driven development builds quality into the work. Defects found early cost much less to fix."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: Test Driven Development (TDD)",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.7-p07",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "A project manager asks an independent team to check whether the project is following the organization's quality policies and processes. What is this activity?",
+   "options": [
+    "A quality audit",
+    "Validate scope",
+    "An acceptance test",
+    "Benchmarking"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A quality audit is an independent review that checks whether project work follows quality policies and processes.",
+    "Validate scope is the customer formally accepting deliverables. It does not check processes.",
+    "An acceptance test checks the product against requirements, not the team's processes.",
+    "Benchmarking compares practices with other projects or companies to find ideas. It is not a compliance check."
+   ],
+   "source": {
+    "title": "PMI Lexicon: quality audit",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-p08",
+   "obj": "2.7",
+   "set": "practice",
+   "q": "During a sprint, a developer adds extra animations that the product owner did not ask for. The developer says users will love them. What should the project manager do?",
+   "options": [
+    "Keep the animations because they add value at no extra cost to the customer",
+    "Report the developer to the functional manager for breaking the rules",
+    "Discuss gold plating with the developer and take the idea to the product owner",
+    "Remove the animations and add a new rule to the quality management plan"
+   ],
+   "answer": 2,
+   "why": [
+    "Extra work is not free. It uses team time and adds risk, and the product owner did not approve it.",
+    "This escalates before talking to the developer. Coach the person first.",
+    "Right. Adding unrequested features is gold plating. Talk to the person directly, and let the product owner decide if the idea has value.",
+    "This acts alone and skips the product owner. The idea may still be valuable later."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 7",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.7-v01",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "A client wants a basic, low-cost mobile app with only a few features. The client also says the app must have no serious bugs. Which statement is correct?",
+   "options": [
+    "A low-grade app will always have more defects",
+    "High quality is only possible with many high-grade features",
+    "Grade and quality mean the same thing in project work",
+    "Low grade can be fine, but low quality is not acceptable"
+   ],
+   "answer": 3,
+   "why": [
+    "Few features do not mean more defects. Grade and defects are different things.",
+    "Quality means meeting requirements. It does not need extra features.",
+    "They are different. Grade is a category of features; quality is meeting requirements.",
+    "Right. Grade is the level of features. Quality is how well the product meets requirements. A simple app can still be high quality."
+   ],
+   "source": {
+    "title": "PMI Lexicon: quality",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-v02",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "A packaging line keeps printing wrong labels. The team wants to explore all possible causes under headings such as people, methods, machines, and materials. Which tool should they use?",
+   "options": [
+    "Pareto chart",
+    "Control chart",
+    "Cause-and-effect (Ishikawa) diagram",
+    "Histogram"
+   ],
+   "answer": 2,
+   "why": [
+    "A Pareto chart ranks categories by frequency. It does not explore causes under headings.",
+    "A control chart shows if a process is stable over time. It does not list causes.",
+    "Right. A cause-and-effect (fishbone) diagram groups possible causes of one problem under headings like people, methods, machines, and materials.",
+    "A histogram shows how often values occur. It does not explore causes."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cause and effect diagram",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-v03",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "On an agile team, the product owner and developers often argue about whether a story is finished. What should the project manager do to prevent this?",
+   "options": [
+    "Let the scrum master decide when each story is complete",
+    "Help the product owner and team agree clear acceptance criteria before work starts",
+    "Add a formal inspection gate at the end of every release",
+    "Ask the sponsor to approve each story before it is closed"
+   ],
+   "answer": 1,
+   "why": [
+    "The scrum master is a servant leader, not the judge of each story.",
+    "Right. Clear acceptance criteria, agreed before work starts, remove doubt about when a story is finished.",
+    "A late gate finds problems too late. It does not stop the arguments during the sprint.",
+    "This adds the sponsor to team-level decisions and slows the work."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: Acceptance criteria",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.7-v04",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "In a hybrid project, the internal test team confirms that a module meets all its specifications. What should happen NEXT for this module?",
+   "options": [
+    "The customer reviews it for formal acceptance",
+    "The project manager closes the project",
+    "The team starts a quality audit of the module",
+    "The module goes live without customer review"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Control quality makes a verified deliverable. Next, the customer reviews it for formal acceptance (validate scope).",
+    "One verified module does not end the project. It still needs customer acceptance.",
+    "An audit checks processes, not one module. It is not the next step for a verified deliverable.",
+    "Going live without acceptance skips the customer's formal approval."
+   ],
+   "source": {
+    "title": "PMI Lexicon: validate scope",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-v05",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "A project manager reviews the quality costs: prevention $10,000, appraisal $15,000, internal failure $20,000, and external failure $5,000. What is the cost of nonconformance?",
+   "options": [
+    "$25,000",
+    "$50,000",
+    "$35,000",
+    "$20,000"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Cost of nonconformance = internal failure + external failure = 20,000 + 5,000 = $25,000.",
+    "$50,000 is the total cost of quality, including conformance costs.",
+    "$35,000 mixes appraisal (a conformance cost) with internal failure.",
+    "$20,000 counts only internal failure and leaves out external failure."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cost of quality",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.7-v06",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "After each release, users find defects that the agile team missed. The number keeps rising. What should the project manager do FIRST?",
+   "options": [
+    "Add a manual approval step by a QA lead to every story",
+    "Facilitate a root cause discussion with the team in the retrospective",
+    "Tell the product owner to put fewer stories in each sprint",
+    "Report the defect trend to the sponsor and ask for more testers"
+   ],
+   "answer": 1,
+   "why": [
+    "This acts before knowing the cause. It may add delay without fixing the problem.",
+    "Right. Analyze before acting. The team should find the root cause together, then choose its own improvement.",
+    "The product owner and team decide the sprint scope together. Also, the cause is not yet known.",
+    "This escalates before the team has looked at the problem itself."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Sprint Retrospective",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.7-v07",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "A new PMO director asks the project managers how quality should be managed on all projects. Which principle matches PMI's view?",
+   "options": [
+    "Rely on careful final inspection at the end of each project phase",
+    "Let the customer's acceptance testing find the defects",
+    "Build quality into processes, because prevention costs less than inspection",
+    "Use a separate test team that checks work after delivery"
+   ],
+   "answer": 2,
+   "why": [
+    "Final inspection finds defects late, when they cost more to fix.",
+    "Defects found by the customer are the most costly kind of failure.",
+    "Right. PMI says quality should be planned and built in. Preventing defects is cheaper than finding them.",
+    "Checking after delivery is inspection, not prevention."
+   ],
+   "source": {
+    "title": "PMBOK Guide 8th edition: quality",
+    "url": "https://www.pmi.org/standards/pmbok"
+   }
+  },
+  {
+   "id": "2.7-v08",
+   "obj": "2.7",
+   "set": "vault",
+   "q": "During planning, a customer says the new website must be \"fast.\" What should the project manager do to plan quality?",
+   "options": [
+    "Write \"the website must be fast\" in the quality management plan",
+    "Let the developers decide what fast means while they build",
+    "Plan load testing for after go-live to see how fast the site really is",
+    "Agree a measurable target with the customer, such as 2-second loads"
+   ],
+   "answer": 3,
+   "why": [
+    "A vague word cannot be tested, so no one can prove it is met.",
+    "This leaves out the customer, who owns the requirement.",
+    "Testing after go-live finds problems too late. Quality must be planned first.",
+    "Right. Quality requirements must be measurable. A clear metric lets the team test and prove it."
+   ],
+   "source": {
+    "title": "PMI Lexicon: quality metrics",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-p01",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "A project manager is reviewing a predictive project. Earned value (EV) is $400,000, actual cost (AC) is $500,000, and planned value (PV) is $450,000. What is the cost performance index (CPI)?",
+   "options": [
+    "0.89",
+    "1.25",
+    "0.80",
+    "0.90"
+   ],
+   "answer": 2,
+   "why": [
+    "0.89 is EV / PV, which is the schedule performance index (SPI).",
+    "1.25 is AC / EV. The formula is upside down.",
+    "Right. CPI = EV / AC = 400,000 / 500,000 = 0.80. The project gets 80 cents of value for each dollar spent.",
+    "0.90 is PV / AC, which is not a standard index."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cost performance index",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-p02",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "At a monthly status review, the project manager sees a schedule performance index (SPI) of 0.85 and a cost performance index (CPI) of 1.10. What does this mean?",
+   "options": [
+    "The project is behind schedule and under budget",
+    "The project is ahead of schedule and over budget",
+    "The project is behind schedule and over budget",
+    "The project is ahead of schedule and under budget"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. SPI below 1 means behind schedule. CPI above 1 means under budget.",
+    "SPI 0.85 means behind schedule, not ahead. CPI 1.10 means under budget, not over.",
+    "CPI above 1 means the project is under budget, not over.",
+    "SPI below 1 means the project is behind schedule."
+   ],
+   "source": {
+    "title": "PMI Lexicon: schedule performance index",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-p03",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "A project has a budget at completion (BAC) of $200,000 and a cost performance index (CPI) of 0.8. The project manager expects the current cost performance to continue. What is the estimate at completion (EAC)?",
+   "options": [
+    "$160,000",
+    "$240,000",
+    "$200,000",
+    "$250,000"
+   ],
+   "answer": 3,
+   "why": [
+    "$160,000 is BAC x CPI. The formula divides, not multiplies.",
+    "$240,000 does not come from a standard EAC formula.",
+    "$200,000 is the BAC. It ignores that the project is over budget.",
+    "Right. If current performance continues, EAC = BAC / CPI = 200,000 / 0.8 = $250,000."
+   ],
+   "source": {
+    "title": "PMI Lexicon: estimate at completion",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-p04",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "In the middle of a sprint, the sprint burndown chart has been flat for three days. What should the scrum master do FIRST?",
+   "options": [
+    "Tell the sponsor that the sprint goal will not be met",
+    "Ask the team at the daily scrum what is blocking progress",
+    "Remove stories from the sprint backlog to match the chart",
+    "Extend the sprint by three days to make up the time"
+   ],
+   "answer": 1,
+   "why": [
+    "This reports a failure before understanding the cause.",
+    "Right. A flat line is a signal to investigate. Ask the team first, then help remove impediments.",
+    "Developers own the sprint backlog. Cutting work comes after analysis, with the team and product owner.",
+    "Sprints have a fixed length in Scrum. Extending one is not allowed."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Daily Scrum",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.9-p05",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "A product owner asks when the release will be ready. The remaining release backlog is 180 story points, and the team's average velocity is 30 points per sprint. About how many more sprints are needed?",
+   "options": [
+    "6 sprints",
+    "8 sprints",
+    "10 sprints",
+    "12 sprints"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Sprints needed = remaining points / velocity = 180 / 30 = 6 sprints.",
+    "Wrong. 8 sprints would need 240 points at 30 points per sprint.",
+    "Wrong. 10 sprints would need 300 points at this velocity.",
+    "Wrong. 12 sprints would be right only if velocity were 15 points per sprint."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: Velocity",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.9-p06",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "A hybrid team reports \"green\" status every week. The project manager sees that many tasks have slipped and the team looks stressed. What should the project manager do?",
+   "options": [
+    "Keep the status green until the next milestone to avoid alarm",
+    "Ask the team to work overtime so the status stays green",
+    "Escalate to the sponsor before checking the data with the team",
+    "Review the real data with the team and report the true status openly"
+   ],
+   "answer": 3,
+   "why": [
+    "Hiding problems breaks the honesty standard and removes time to recover.",
+    "Overtime hides the problem and can burn out the team.",
+    "Analyze first. Escalating before checking the data may cause false alarm.",
+    "Right. Status must reflect real data. Check the facts with the team, then report honestly, as the Code of Ethics requires."
+   ],
+   "source": {
+    "title": "PMI Code of Ethics and Professional Conduct: Honesty",
+    "url": "https://www.pmi.org/about/ethics/code"
+   }
+  },
+  {
+   "id": "2.9-p07",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "On a Kanban board, the cumulative flow diagram shows the \"Testing\" band getting wider each week. What does this MOST likely show?",
+   "options": [
+    "Work is piling up in testing, so it is a bottleneck",
+    "Testing is finishing more items each week than before",
+    "The team is delivering items faster than before",
+    "The backlog is being refined well before work starts"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A widening band means more items wait in that stage. Work enters testing faster than it leaves.",
+    "If testing finished more items, the band would stay steady or get narrower.",
+    "A growing band in the middle usually means slower delivery, not faster.",
+    "Backlog refinement is shown before work starts, not in the testing band."
+   ],
+   "source": {
+    "title": "The Kanban Guide: flow measures",
+    "url": "https://kanbanguides.org/english/"
+   }
+  },
+  {
+   "id": "2.9-p08",
+   "obj": "2.9",
+   "set": "practice",
+   "q": "A project has a budget at completion (BAC) of $100,000, earned value (EV) of $60,000, and actual cost (AC) of $70,000. The sponsor insists the project finish within the original budget. What is the to-complete performance index (TCPI)?",
+   "options": [
+    "0.75",
+    "0.86",
+    "1.33",
+    "1.17"
+   ],
+   "answer": 2,
+   "why": [
+    "0.75 is the formula upside down: 30,000 / 40,000.",
+    "0.86 is the CPI: EV / AC = 60,000 / 70,000.",
+    "Right. TCPI = (BAC - EV) / (BAC - AC) = (100,000 - 60,000) / (100,000 - 70,000) = 40,000 / 30,000 = 1.33.",
+    "1.17 is AC / EV = 70,000 / 60,000, which is not TCPI."
+   ],
+   "source": {
+    "title": "PMI Lexicon: to-complete performance index",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-v01",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "A project manager reports these values: planned value (PV) $350,000, earned value (EV) $300,000, and actual cost (AC) $330,000. What is the schedule variance (SV)?",
+   "options": [
+    "+$50,000, so the project is ahead of schedule",
+    "-$30,000, so the project is over budget",
+    "-$20,000, so the project is behind schedule",
+    "-$50,000, so the project is behind schedule"
+   ],
+   "answer": 3,
+   "why": [
+    "The sign is wrong. EV is less than PV, so SV is negative.",
+    "-$30,000 is the cost variance: CV = EV - AC = 300,000 - 330,000.",
+    "-$20,000 is AC - PV, which is not a standard measure.",
+    "Right. SV = EV - PV = 300,000 - 350,000 = -$50,000. A negative SV means behind schedule."
+   ],
+   "source": {
+    "title": "PMI Lexicon: schedule variance",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-v02",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "An agile team's release burnup chart shows the total scope line rising every sprint. The completed work line rises at a steady rate. What is the BEST interpretation?",
+   "options": [
+    "The team's velocity is dropping and must be fixed at once",
+    "The team is gold plating features that no one asked for",
+    "Scope is growing, so the release date may slip unless scope is managed",
+    "The release is on track because the completed line keeps rising"
+   ],
+   "answer": 2,
+   "why": [
+    "The completed line is steady, so velocity is not dropping.",
+    "New scope is added to the backlog by the product owner. The chart does not show gold plating.",
+    "Right. A rising scope line means work is being added. If delivery speed stays the same, the finish date moves out.",
+    "Progress is steady, but the target keeps moving, so the release may be late."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: Burnup chart",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.9-v03",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "A project has a budget at completion (BAC) of $500,000. The current estimate at completion (EAC) is $550,000. What is the variance at completion (VAC)?",
+   "options": [
+    "+$50,000",
+    "-$50,000",
+    "-$55,000",
+    "+$5,000"
+   ],
+   "answer": 1,
+   "why": [
+    "The sign is wrong. EAC is higher than BAC, so VAC is negative.",
+    "Right. VAC = BAC - EAC = 500,000 - 550,000 = -$50,000. The project is expected to finish over budget.",
+    "-$55,000 does not come from the VAC formula.",
+    "+$5,000 does not come from the VAC formula and has the wrong sign."
+   ],
+   "source": {
+    "title": "PMI Lexicon: variance at completion",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-v04",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "Stakeholders often stop team members in the hallway to ask about progress, which interrupts the agile team's work. What should the project manager do?",
+   "options": [
+    "Set up a visible information radiator",
+    "Tell stakeholders not to speak with the team during the project",
+    "Send a long daily status email to every stakeholder",
+    "Hold a daily status meeting for all stakeholders"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. An information radiator, such as a task board or burndown chart, lets anyone see status at any time without interrupting the team.",
+    "Blocking contact hurts collaboration and transparency.",
+    "Long daily emails cost effort and are often not read.",
+    "A daily meeting for everyone takes time from the team and stakeholders."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: Information radiators",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.9-v05",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "The cost management plan says corrective action is needed if cost variance passes 5%. The current cost variance is 3% over budget, and a stakeholder is worried. What should the project manager do?",
+   "options": [
+    "Explain the threshold and keep monitoring the trend",
+    "Submit a change request to increase the budget",
+    "Start corrective action now to bring cost back on plan",
+    "Escalate the variance to the sponsor for a decision"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The variance is within the agreed threshold. Share the facts with the stakeholder and watch the trend.",
+    "There is no need to change the baseline for a variance inside the threshold.",
+    "The plan says to act above 5%. Acting now ignores the agreed plan.",
+    "The variance is within the PM's authority and the plan's limits, so escalation is not needed."
+   ],
+   "source": {
+    "title": "PMI Lexicon: threshold",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-v06",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "A Kanban team wants to measure how long a work item takes from the moment a team member starts work on it until it is finished. Which metric should they use?",
+   "options": [
+    "Lead time",
+    "Cycle time",
+    "Velocity",
+    "Throughput"
+   ],
+   "answer": 1,
+   "why": [
+    "Lead time usually starts when the customer makes the request, not when work starts.",
+    "Right. The Kanban Guide defines cycle time as the time between when a work item started and when it finished.",
+    "Velocity is the amount of work done per sprint, not the time for one item.",
+    "Throughput is the number of items finished per time period."
+   ],
+   "source": {
+    "title": "The Kanban Guide: cycle time",
+    "url": "https://kanbanguides.org/english/"
+   }
+  },
+  {
+   "id": "2.9-v07",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "A project has an estimate at completion (EAC) of $120,000, and the actual cost (AC) to date is $70,000. How much more money is the project expected to need?",
+   "options": [
+    "$120,000",
+    "$190,000",
+    "$50,000",
+    "$70,000"
+   ],
+   "answer": 2,
+   "why": [
+    "$120,000 is the EAC, the total expected cost, not the remaining cost.",
+    "$190,000 adds EAC and AC, which counts the spent money twice.",
+    "Right. Estimate to complete: ETC = EAC - AC = 120,000 - 70,000 = $50,000.",
+    "$70,000 is what has already been spent."
+   ],
+   "source": {
+    "title": "PMI Lexicon: estimate to complete",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.9-v08",
+   "obj": "2.9",
+   "set": "vault",
+   "q": "A department manager wants to compare the velocity of two Scrum teams to rank which team performs better. How should the project manager respond?",
+   "options": [
+    "Make the teams use the same point scale so their velocities can be compared",
+    "Share the ranking with the team leads only to avoid hurting morale",
+    "Ask both teams to raise their velocity a little in each sprint",
+    "Explain that velocity is team-specific and meant for each team's own planning"
+   ],
+   "answer": 3,
+   "why": [
+    "Forcing one scale still does not make velocity a fair performance measure, and teams may inflate estimates.",
+    "Ranking teams by velocity is still misuse, even if few people see it.",
+    "Pushing velocity up leads to inflated estimates, not more value.",
+    "Right. Each team sizes work in its own way. Velocity helps a team plan; it is not a measure for comparing teams."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: Velocity",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.10-p01",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "The team has finished the last deliverable of a predictive project. What should the project manager do FIRST to start closing the project?",
+   "options": [
+    "Release the team members to their next projects",
+    "Archive the project documents in the repository",
+    "Get formal acceptance from the customer",
+    "Write the final project report for the sponsor"
+   ],
+   "answer": 2,
+   "why": [
+    "Releasing the team before acceptance leaves no one to fix issues the customer finds.",
+    "Archiving happens near the end, after acceptance and the final report.",
+    "Right. Formal acceptance comes first. The other closing steps depend on it.",
+    "The final report needs the acceptance result, so it comes later."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 10",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.10-p02",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "A project is closing, but a seller has an open claim for extra work it says it did. What should the project manager do before closing the contract?",
+   "options": [
+    "Settle the claim, preferably through negotiation",
+    "Close the contract and deal with the claim later",
+    "Refuse the claim and close the contract on time",
+    "Take the claim to court right away to resolve it"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. All claims should be settled before a contract is closed. Negotiation is the preferred method.",
+    "Closing with an open claim leaves legal and financial risk.",
+    "Refusing without review is not fair and may lead to a dispute.",
+    "Court is a last resort, used only after negotiation and other methods fail."
+   ],
+   "source": {
+    "title": "PMI Lexicon: claim",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.10-p03",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "Halfway through a predictive project, the sponsor cancels it because the market has changed. What should the project manager do?",
+   "options": [
+    "Stop all work and release the team without any documentation",
+    "Complete the current phase first so the work is not wasted",
+    "Ask the sponsor to keep the project running until the end",
+    "Follow the closing process: record status, capture lessons, and archive"
+   ],
+   "answer": 3,
+   "why": [
+    "Skipping closure loses knowledge and leaves loose ends, such as open contracts.",
+    "The sponsor has decided to stop. Finishing the phase spends money on unwanted work.",
+    "The decision belongs to the sponsor. The PM should support it, not resist it.",
+    "Right. A cancelled project still needs a formal close. Record what was done, capture lessons learned, and archive."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 10",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.10-p04",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "An agile team has delivered the final release, and the product is moving to the operations team. What is the BEST way to ensure a smooth transition?",
+   "options": [
+    "Send the operations team a link to the code repository",
+    "Plan a handover with training and documentation for the operations team",
+    "Keep the agile team supporting the product with no end date",
+    "Let the operations team learn the product by using it"
+   ],
+   "answer": 1,
+   "why": [
+    "A code link alone does not transfer knowledge about how to run the product.",
+    "Right. A planned handover with training and documents transfers knowledge so operations can support the product.",
+    "The project must end. Open-ended support keeps the team from new work.",
+    "Learning by trial and error risks outages and unhappy users."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 10",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.10-p05",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "A project manager asks when the team should collect lessons learned on a hybrid project. What is the BEST answer?",
+   "options": [
+    "Only at the end, when the full picture is clear",
+    "Throughout the project, finalized at closure",
+    "Only after a major problem has happened",
+    "Only at each formal phase gate review"
+   ],
+   "answer": 1,
+   "why": [
+    "Waiting to the end means many details are forgotten.",
+    "Right. Lessons are captured all through the project, so details are not forgotten, and finalized at closure.",
+    "Lessons also come from what went well, not only from problems.",
+    "Phase gates are one chance, but lessons should be captured continuously."
+   ],
+   "source": {
+    "title": "PMI Lexicon: lessons learned",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.10-p06",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "On a predictive project in closing, a functional manager wants to move two team members to a new project. They have not finished their closing documents. What should the project manager do?",
+   "options": [
+    "Release them now and finish their documentation yourself",
+    "Refuse to release them until the whole project is closed",
+    "Ask the sponsor to stop the functional manager from moving them",
+    "Agree a release date with the functional manager"
+   ],
+   "answer": 3,
+   "why": [
+    "The PM may not have the knowledge to finish their documents well.",
+    "Holding people longer than needed wastes resources.",
+    "This escalates before trying to agree with the functional manager directly.",
+    "Right. Talk with the functional manager and plan the release so key closing work is done. Release resources as planned."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 10",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.10-p07",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "An agile team has completed the final release of a product. What should the project manager facilitate before the team disbands?",
+   "options": [
+    "A final retrospective to capture lessons for the organization",
+    "A sprint planning session for future maintenance work",
+    "An individual performance review for each team member",
+    "A backlog refinement session for the next product"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A final retrospective captures what worked and what to improve, so the organization can learn.",
+    "Maintenance belongs to operations or a future project, not this closing one.",
+    "Performance reviews are usually done by functional managers, not as a closing team event.",
+    "A new product's backlog is not part of closing this project."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Sprint Retrospective",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.10-p08",
+   "obj": "2.10",
+   "set": "practice",
+   "q": "A project has delivered a new sales system. The business benefits are expected to appear over the next two years. What should happen at project closure?",
+   "options": [
+    "Keep the project open until every benefit has been realized",
+    "Have the project manager measure the benefits for two years",
+    "Hand off benefit tracking to the business owner who will measure them",
+    "Stop measuring, since the deliverables were accepted"
+   ],
+   "answer": 2,
+   "why": [
+    "Projects are temporary. They should not stay open for two years to wait for benefits.",
+    "The PM usually moves on. Benefit tracking belongs to the business.",
+    "Right. Benefits often come after the project ends. The business owner keeps measuring them using the benefits plan.",
+    "Accepted deliverables do not prove the benefits were achieved."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 10",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.10-v01",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "At the end of a hybrid project, the customer says she is happy with the product but will not sign the acceptance form. What should the project manager do?",
+   "options": [
+    "Close the project based on the customer's spoken approval",
+    "Ask the sponsor to force the customer to sign the form",
+    "Hand the product to operations and close the project anyway",
+    "Find out what is stopping the sign-off and resolve it"
+   ],
+   "answer": 3,
+   "why": [
+    "Spoken approval is not formal acceptance. It can lead to disputes later.",
+    "This escalates before understanding the customer's concern.",
+    "Closing without acceptance skips a required step.",
+    "Right. Talk to the customer directly to learn the concern. Formal written acceptance is needed to close."
+   ],
+   "source": {
+    "title": "PMI Lexicon: accepted deliverables",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.10-v02",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "A project has been formally closed. What should the project manager do with the project records?",
+   "options": [
+    "Delete them to protect confidential information",
+    "Give all records to the customer and keep no copies",
+    "Archive them in the organization's repository",
+    "Keep only the final report and discard the rest"
+   ],
+   "answer": 2,
+   "why": [
+    "Deleting records loses useful history. Confidential data should be protected, not destroyed.",
+    "The organization needs its own records for audits and future learning.",
+    "Right. Archived records become organizational process assets that help future projects.",
+    "Other records, such as lessons learned and contracts, are also valuable."
+   ],
+   "source": {
+    "title": "PMI Lexicon: organizational process assets",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.10-v03",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "During the closing weeks of a hybrid project, a stakeholder asks the team to add a new report feature. What should the project manager do?",
+   "options": [
+    "Add the feature to the final sprint so the stakeholder is happy",
+    "Record the request and route it to the product owner for a future release",
+    "Refuse the request and tell the stakeholder it is too late",
+    "Ask the team to build it quietly after the formal close"
+   ],
+   "answer": 1,
+   "why": [
+    "Adding new scope while closing delays the project and skips prioritization.",
+    "Right. New work goes through the proper process. The product owner can plan it for a later release or project.",
+    "The idea may have value. It should be recorded, not dismissed.",
+    "Unapproved work after close has no budget or control."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 10",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.10-v04",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "When a contract ends, the buyer reviews the whole procurement process, from planning to closure. What is the main purpose of this procurement audit?",
+   "options": [
+    "To find what worked and what did not for future contracts",
+    "To review the seller company's financial statements",
+    "To inspect the delivered products for any defects",
+    "To prepare legal claims against the seller"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A procurement audit reviews the process to capture lessons for future procurements.",
+    "An audit of the seller's finances is not the purpose of this review.",
+    "Inspecting products is part of acceptance, not the procurement audit.",
+    "The audit is for learning, not for starting legal action."
+   ],
+   "source": {
+    "title": "PMI Lexicon: procurement audit",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.10-v05",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "A project manager is writing the final report for a predictive project. Which content belongs in it?",
+   "options": [
+    "Results against scope, schedule, cost, quality, and benefit goals",
+    "Detailed daily timesheets for every person who worked on the project",
+    "New requirements for the next version of the product",
+    "The performance appraisal of each team member"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The final report summarizes performance against the project objectives.",
+    "Daily timesheets are too detailed. They stay in project records.",
+    "New requirements belong to a future project, not this report.",
+    "Appraisals are private and are handled by functional managers."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 10",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.10-v06",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "A hybrid project has a design phase followed by agile build sprints. The design phase is complete. What should happen before the build sprints begin?",
+   "options": [
+    "Start the sprints at once and review the design phase at project end",
+    "Review the phase results at a phase gate and formally close the phase",
+    "Release the design team only after the whole project is finished",
+    "Re-baseline the full project plan without a review"
+   ],
+   "answer": 1,
+   "why": [
+    "Waiting until the end loses the chance to catch problems before building.",
+    "Right. A phase gate reviews the results and formally closes the phase before the next one starts.",
+    "Design staff can be released at phase close if they are no longer needed.",
+    "Changing baselines needs review and change control, not a skipped review."
+   ],
+   "source": {
+    "title": "PMI Lexicon: phase gate",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.10-v07",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "At contract closure, the project manager finds that the seller's work mostly meets requirements, but some minor items fail the acceptance criteria. What should the project manager do?",
+   "options": [
+    "Close the contract and pay in full because the items are minor",
+    "Terminate the contract for default and find a new seller",
+    "Review the gaps with the seller and have them fixed under the contract terms",
+    "Fix the items with the internal team and say nothing to the seller"
+   ],
+   "answer": 2,
+   "why": [
+    "Paying in full accepts work that does not meet the contract.",
+    "Minor gaps do not justify termination. This is too extreme.",
+    "Right. Work must meet the contract's acceptance criteria. Ask the seller to correct the gaps before final acceptance and payment.",
+    "This skips the contract process and the seller's duty to fix its work."
+   ],
+   "source": {
+    "title": "PMI Lexicon: closed procurements",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.10-v08",
+   "obj": "2.10",
+   "set": "vault",
+   "q": "After the minimum viable product is released, the product owner decides the remaining backlog items have little value, and the sponsor agrees to stop funding. What should the project manager do?",
+   "options": [
+    "Continue the sprints until the whole backlog is empty",
+    "Ask senior leaders to overrule the product owner",
+    "Keep the team on standby until new budget is found",
+    "Support the decision and close the project properly"
+   ],
+   "answer": 3,
+   "why": [
+    "Doing low-value work wastes money. The backlog does not need to be empty.",
+    "The product owner and sponsor own this decision. There is no reason to escalate.",
+    "Idle teams waste resources. Release them through a proper close.",
+    "Right. Stopping when enough value is delivered is a good agile outcome. Close the project properly."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: Minimum Viable Product (MVP)",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  }
+ ]
+}

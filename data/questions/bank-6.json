@@ -1,0 +1,1189 @@
+{
+  "domain": "People",
+  "concepts": [
+    {
+      "obj": "1.4",
+      "title": "Engage stakeholders",
+      "points": [
+        "**Identify** stakeholders early and keep doing it during the whole project. Record them in the **stakeholder register**.",
+        "**Analyze** each stakeholder: power, interest, influence and attitude. A **power/interest grid** shows who to manage closely.",
+        "Compare **current** and **desired** engagement (unaware, resistant, neutral, supportive, leading) in an **engagement assessment matrix**. Plan actions to close the gap, then check if they work.",
+        "Build **trust**: be honest, keep small promises, share bad news early, involve people early.",
+        "PMI mindset: a new or unhappy stakeholder? **Analyze first**, then talk to the person **directly**. Do not ignore them or escalate first."
+      ],
+      "example": "A new compliance officer joins mid-project. The PM adds her to the register, assesses her power and interest, and meets her to learn her concerns.",
+      "terms": [
+        [
+          "Stakeholder register",
+          "List of stakeholders with their role, interest, influence and assessment"
+        ],
+        [
+          "SEAM",
+          "Stakeholder engagement assessment matrix (current C vs desired D engagement)"
+        ],
+        [
+          "Power/interest grid",
+          "2x2 grid: manage closely, keep satisfied, keep informed, monitor"
+        ]
+      ]
+    },
+    {
+      "obj": "1.5",
+      "title": "Align stakeholder expectations",
+      "points": [
+        "**Categorize** stakeholders (by power/interest, role, or **salience**: power, legitimacy, urgency) to find groups with similar needs.",
+        "**Elicit** each group's objectives and **success criteria** early, and write them down.",
+        "When expectations **conflict**, bring the people together. Link every choice back to the **business case** and project objectives.",
+        "Use neutral tools to agree: **MoSCoW** prioritization, a shared **product vision**, agreed trade-offs.",
+        "PMI mindset: the PM **facilitates** agreement and does not pick a winner. In agile, the **product owner** decides backlog order."
+      ],
+      "example": "Sales wants new features first; IT security wants hardening first. The PM runs a workshop linking both to the business case, then the product owner orders the backlog.",
+      "terms": [
+        [
+          "Salience model",
+          "Groups stakeholders by power, legitimacy and urgency"
+        ],
+        [
+          "MoSCoW",
+          "Must have, Should have, Could have, Won't have this time"
+        ],
+        [
+          "Success criteria",
+          "Measurable conditions that show the project succeeded"
+        ]
+      ]
+    },
+    {
+      "obj": "1.6",
+      "title": "Manage stakeholder expectations",
+      "points": [
+        "Understand what the **customer** really expects, not only the written requirements. Confirm it often.",
+        "Turn vague wishes into measurable **acceptance criteria** and **outcomes**, and check that deliverables lead to those outcomes.",
+        "Measure **satisfaction** (surveys, **NPS**, review feedback) and act on the results.",
+        "Close gaps early and openly. New wishes go through **change control** (predictive) or the **product backlog** (agile).",
+        "PMI mindset: no **gold plating**; no surprises; quality means meeting requirements and **fitness for use**."
+      ],
+      "example": "A customer expects a report that is not in scope. The PM explains the approved scope and submits a change request so the change control board can decide.",
+      "terms": [
+        [
+          "NPS",
+          "Net promoter score: how likely customers are to recommend you"
+        ],
+        [
+          "Gold plating",
+          "Adding extras the customer did not ask for"
+        ],
+        [
+          "Acceptance criteria",
+          "Conditions a deliverable must meet before it is accepted"
+        ]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "1.4-p01",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "During execution of a predictive project, the project manager learns that a regional operations director will be affected by the new system. The director is not in the stakeholder register. What should the project manager do FIRST?",
+      "options": [
+        "Add the director to the register and analyze their interest and influence",
+        "Send the director the latest project status report",
+        "Ask the sponsor to explain the project to the director",
+        "Submit a change request so the director's requirements are added to the scope baseline"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. First identify and analyze the new stakeholder. Then you can plan how to engage them.",
+        "Sending reports is engagement without analysis. You do not yet know what this person needs.",
+        "This escalates too early. The PM should engage stakeholders directly.",
+        "You do not know their requirements yet. Analyze the stakeholder before any change request."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.4-p02",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "An agile project manager is starting a product launch that affects customer support, legal, marketing and sales. The PM wants to decide how much attention each group needs. Which tool should the PM use?",
+      "options": [
+        "A sprint burndown chart",
+        "A RACI chart",
+        "A power/interest grid",
+        "A product roadmap"
+      ],
+      "answer": 2,
+      "why": [
+        "A burndown chart tracks remaining work in a sprint, not stakeholder attention.",
+        "A RACI (responsible, accountable, consulted, informed) chart assigns work roles. It does not analyze power or interest.",
+        "Right. A power/interest grid shows which stakeholders to manage closely, keep satisfied, keep informed or monitor.",
+        "A roadmap shows planned releases over time, not stakeholder analysis."
+      ],
+      "source": {
+        "title": "PMI Lexicon: stakeholder analysis",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.4-p03",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "In a stakeholder engagement assessment matrix, a key stakeholder is marked C (current) at 'resistant' and D (desired) at 'supportive'. What does this tell the project manager?",
+      "options": [
+        "The stakeholder should be removed from the register",
+        "There is a gap, so the PM should plan actions to build support",
+        "The stakeholder already supports the project well",
+        "The gap must be escalated to the sponsor so the sponsor can decide what to do"
+      ],
+      "answer": 1,
+      "why": [
+        "Resistant stakeholders stay in the register. They often need the most attention.",
+        "Right. C and D are different, so the PM needs engagement actions to move the stakeholder toward supportive.",
+        "C is 'resistant', so the stakeholder does not support the project now.",
+        "A gap is normal and the PM can work on it first. Escalation is not the first step."
+      ],
+      "source": {
+        "title": "PMBOK Guide: stakeholder engagement assessment matrix",
+        "url": "https://www.pmi.org/standards/pmbok"
+      }
+    },
+    {
+      "id": "1.4-p04",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "On a hybrid project, a key user representative says past project managers 'promised features and never delivered'. She does not trust the new PM. What is the BEST way to build trust?",
+      "options": [
+        "Show her the full project plan with every milestone",
+        "Ask the sponsor to tell her to support the project",
+        "Promise that all her requested features will be in the next release",
+        "Make small commitments, keep them, and share honest progress"
+      ],
+      "answer": 3,
+      "why": [
+        "A plan is only words. She has seen plans before; she needs to see delivery.",
+        "Using authority may get compliance, but it does not build trust.",
+        "A big promise you may not keep repeats the past problem and hurts trust.",
+        "Right. Trust grows when people see you keep promises and tell the truth, including bad news."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.4-p05",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "A business stakeholder is quiet during sprint reviews. Later, the stakeholder sends emails to the sponsor complaining about the product. What should the project manager do FIRST?",
+      "options": [
+        "Report the stakeholder's behavior to the sponsor",
+        "Stop inviting the stakeholder to sprint reviews",
+        "Meet the stakeholder privately to understand the concerns",
+        "Ask the product owner to reject the stakeholder's requests"
+      ],
+      "answer": 2,
+      "why": [
+        "This escalates before the PM has tried to solve it directly.",
+        "Removing the stakeholder makes engagement worse and hides the problem.",
+        "Right. Talk to the person directly first to learn what is wrong and why they do not speak in reviews.",
+        "This punishes the stakeholder and ignores their concerns, which may be valid."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.4-p06",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "Which statement about stakeholder identification is correct?",
+      "options": [
+        "It starts early and is repeated as stakeholders change",
+        "It is done once in initiation, and then the register is frozen",
+        "It is done only by the sponsor before the charter is signed",
+        "It starts when the first change request arrives"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. Stakeholders can appear or change at any time, so identification continues through the project.",
+        "The register is a living document. New stakeholders appear during the project.",
+        "The PM leads identification, with help from the sponsor and team.",
+        "Waiting for a change request is too late. Identify stakeholders from the start."
+      ],
+      "source": {
+        "title": "PMI Lexicon: stakeholder",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.4-p07",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "A project manager has sent a powerful finance director a detailed monthly report for four months. The director still does not engage and missed two key decisions. What should the project manager do NEXT?",
+      "options": [
+        "Continue the same reports because the plan was approved",
+        "Escalate the director's lack of engagement to the steering committee for action",
+        "Stop sending reports because the director does not read them",
+        "Ask the director for feedback and adjust the engagement approach"
+      ],
+      "answer": 3,
+      "why": [
+        "A plan that does not work should be reviewed, not repeated.",
+        "Escalation comes after the PM tries to fix engagement directly.",
+        "Stopping communication with a powerful stakeholder increases the risk.",
+        "Right. The strategy is not working, so validate it with the stakeholder and change the approach."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.4-p08",
+      "obj": "1.4",
+      "set": "practice",
+      "q": "An agile team wants business stakeholders to shape the product while it is built. Which practice BEST engages these stakeholders?",
+      "options": [
+        "Ask them to sign a detailed requirements document at the start",
+        "Invite them to sprint reviews to see working increments",
+        "Send them a weekly written status report only",
+        "Let the team guess what stakeholders need"
+      ],
+      "answer": 1,
+      "why": [
+        "Big up-front sign-off limits feedback and is not how agile teams engage stakeholders.",
+        "Right. Sprint reviews let stakeholders see real work and give feedback that changes the backlog.",
+        "One-way reports inform people but do not involve them.",
+        "Guessing removes stakeholders from the process completely."
+      ],
+      "source": {
+        "title": "Scrum Guide 2020: Sprint Review",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "1.4-v01",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "After a company merger, a union representative from the acquired company may be affected by a predictive project. The project manager has never met this person. What should the project manager do FIRST?",
+      "options": [
+        "Schedule a meeting to present the project plan to them",
+        "Analyze the representative's interest, influence and concerns",
+        "Ask the HR department to take over all contact with the union representative",
+        "Raise a change request to add union consultation to scope"
+      ],
+      "answer": 1,
+      "why": [
+        "A meeting is good, but plan it after you understand the stakeholder.",
+        "Right. Analyze a new stakeholder before you decide how to engage them.",
+        "The PM should not hand off a key stakeholder. Direct engagement is part of the PM's role.",
+        "There is no known requirement yet, so a change request is too early."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.4-v02",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "On an agile program, the chief financial officer has high power but low interest in day-to-day work. Which engagement approach fits BEST?",
+      "options": [
+        "Manage closely by inviting them to every daily standup",
+        "Monitor only, with very little contact",
+        "Keep informed with detailed sprint data each week",
+        "Keep satisfied with short updates on what matters to them"
+      ],
+      "answer": 3,
+      "why": [
+        "Manage closely is for high power AND high interest. Daily standups are for the team.",
+        "Monitor is for low power, low interest. This CFO has high power.",
+        "Detailed sprint data is too much for a low-interest stakeholder.",
+        "Right. High power, low interest means keep satisfied: brief, focused updates on their key concerns."
+      ],
+      "source": {
+        "title": "PMI Lexicon: stakeholder analysis",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.4-v03",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "At kickoff of a hybrid project, the sponsor says, 'We know everyone involved, so skip stakeholder analysis.' What should the project manager do?",
+      "options": [
+        "Do a short analysis to confirm interests and find missing stakeholders",
+        "Agree and skip the analysis to save time",
+        "Do the analysis secretly without telling the sponsor",
+        "Delay the kickoff until a full survey of every employee in the company is complete"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. Even a quick analysis can find missing or misunderstood stakeholders. It is a key PM responsibility.",
+        "Skipping analysis risks missing important stakeholders and their needs.",
+        "Hiding work from the sponsor is not honest or transparent.",
+        "A full staff survey is too much and delays the project without need."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.4-v04",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "A project manager learns that a deliverable will be two weeks late. Last week, the PM told a key stakeholder it was on schedule. What should the project manager do?",
+      "options": [
+        "Wait and include the delay in the next monthly report",
+        "Ask the team to work overtime to recover and say nothing to the stakeholder",
+        "Tell the stakeholder promptly, with the impact and recovery plan",
+        "Ask the sponsor to give the stakeholder the news"
+      ],
+      "answer": 2,
+      "why": [
+        "Waiting hides the problem and damages trust when the stakeholder finds out.",
+        "Hiding the delay is not honest, and overtime may not fix it.",
+        "Right. Honest and early news builds trust and follows the PMI Code of Ethics.",
+        "The PM owns this relationship and should talk to the stakeholder directly."
+      ],
+      "source": {
+        "title": "PMI Code of Ethics: Honesty",
+        "url": "https://www.pmi.org/about/ethics/code"
+      }
+    },
+    {
+      "id": "1.4-v05",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "Several stakeholders of an agile project work in time zones far from the team. They rarely join sprint reviews. What should the project manager do to engage them?",
+      "options": [
+        "Require them to attend reviews at headquarters time",
+        "Remove them from the review invite list",
+        "Let the product owner email them a summary of decisions after each release",
+        "Record demos, open an async feedback channel, and rotate meeting times"
+      ],
+      "answer": 3,
+      "why": [
+        "Forcing an impossible time does not solve the engagement problem.",
+        "Removing them loses their feedback and may create resistance.",
+        "Feedback after release is too late to shape the product.",
+        "Right. Adapting formats and times makes it possible for remote stakeholders to give feedback."
+      ],
+      "source": {
+        "title": "Agile Manifesto: customer collaboration",
+        "url": "https://agilemanifesto.org/"
+      }
+    },
+    {
+      "id": "1.4-v06",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "Which project document records stakeholders' names, roles, interests, influence and classification?",
+      "options": [
+        "Issue log",
+        "Stakeholder register",
+        "RACI chart",
+        "Communications management plan"
+      ],
+      "answer": 1,
+      "why": [
+        "The issue log tracks problems and who owns them.",
+        "Right. The stakeholder register holds identification and assessment details for each stakeholder.",
+        "A RACI chart shows who is responsible, accountable, consulted and informed for work.",
+        "The communications plan says how and when to share information, not each stakeholder's assessment."
+      ],
+      "source": {
+        "title": "PMI Lexicon: stakeholder register",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.4-v07",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "In stakeholder engagement levels, what describes a 'leading' stakeholder?",
+      "options": [
+        "Aware of the project but against the changes it brings",
+        "Aware of the project but neither for nor against it",
+        "Aware of the project and actively working to make it succeed",
+        "Not aware of the project or its possible impacts"
+      ],
+      "answer": 2,
+      "why": [
+        "This describes a 'resistant' stakeholder.",
+        "This describes a 'neutral' stakeholder.",
+        "Right. Leading stakeholders are aware, engaged and actively help the project succeed.",
+        "This describes an 'unaware' stakeholder."
+      ],
+      "source": {
+        "title": "PMBOK Guide: stakeholder engagement levels",
+        "url": "https://www.pmi.org/standards/pmbok"
+      }
+    },
+    {
+      "id": "1.4-v08",
+      "obj": "1.4",
+      "set": "vault",
+      "q": "An influential department head is making negative comments about a predictive project. Most of the comments are based on old information. What should the project manager do FIRST?",
+      "options": [
+        "Talk with him directly to learn his concerns and share current facts",
+        "Ask the sponsor to stop the department head's comments",
+        "Send a company-wide email that corrects all of the wrong information he shared",
+        "Ignore the comments because they are not accurate"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. Talking directly lets the PM understand his concerns and correct the facts, which builds trust.",
+        "This escalates before the PM has tried to engage him directly.",
+        "A public correction may embarrass him and increase resistance.",
+        "Ignoring an influential stakeholder lets the problem grow."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-p01",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "In a predictive project, two department heads want different formats for the same management report. Both formats cannot be built within budget. What should the project manager do?",
+      "options": [
+        "Facilitate a meeting to agree on a format that meets project objectives",
+        "Choose the format requested by the more senior department head",
+        "Build both formats now and ask the sponsor for more budget later in the project",
+        "Ask the sponsor to choose a format without a discussion"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. The PM brings the stakeholders together and links the choice to project objectives to reach agreement.",
+        "Choosing by seniority ignores real needs and is not alignment.",
+        "This ignores the budget constraint and avoids the conflict.",
+        "The sponsor may help later, but the PM should facilitate alignment first."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-p02",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "On a Scrum team, marketing and compliance stakeholders give the team conflicting priorities for the next sprints. Who should decide the order of the product backlog?",
+      "options": [
+        "The project manager, based on the schedule",
+        "The developers, by a team vote",
+        "The product owner, after hearing both groups",
+        "The stakeholder with the higher job title"
+      ],
+      "answer": 2,
+      "why": [
+        "The PM facilitates but does not own backlog order in Scrum.",
+        "Developers own how to build the work, not the backlog order.",
+        "Right. The product owner is accountable for ordering the product backlog. The PM can help the groups share their views.",
+        "Job title does not decide priority. Value does, as judged by the product owner."
+      ],
+      "source": {
+        "title": "Scrum Guide 2020: Product Owner",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "1.5-p03",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "The salience model categorizes stakeholders based on which attributes?",
+      "options": [
+        "Power and interest only",
+        "Power, urgency and legitimacy",
+        "Interest, attitude and location",
+        "Budget, schedule and scope"
+      ],
+      "answer": 1,
+      "why": [
+        "Power and interest describe the power/interest grid, not the salience model.",
+        "Right. The salience model uses power, urgency and legitimacy to group stakeholders.",
+        "These are not the salience model attributes.",
+        "These are project constraints, not stakeholder attributes."
+      ],
+      "source": {
+        "title": "PMBOK Guide: stakeholder salience model",
+        "url": "https://www.pmi.org/standards/pmbok"
+      }
+    },
+    {
+      "id": "1.5-p04",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "At kickoff of a hybrid project, each stakeholder seems to have a different idea of what 'success' means. What should the project manager do?",
+      "options": [
+        "Use the project manager's own success criteria",
+        "Let each department keep its own definition of success and report against it",
+        "Wait until the first deliverable to see who is happy",
+        "Elicit and record measurable success criteria that key stakeholders accept"
+      ],
+      "answer": 3,
+      "why": [
+        "The PM's view alone does not create stakeholder agreement.",
+        "Different definitions guarantee conflict later.",
+        "Waiting lets the gap grow and makes it harder to fix.",
+        "Right. Shared, measurable success criteria align expectations from the start."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-p05",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "In a predictive rollout, Region A expects a launch in all countries at once. Region B expects a phased launch. The approved charter says phased. What should the project manager do FIRST?",
+      "options": [
+        "Submit a change request to switch to Region A's approach",
+        "Tell Region A that their view does not matter",
+        "Review the charter and business case with both regions and discuss concerns",
+        "Escalate the disagreement to the steering committee and ask them for a decision"
+      ],
+      "answer": 2,
+      "why": [
+        "A change request is not the first step. First make sure everyone understands the approved approach.",
+        "Dismissing a stakeholder damages engagement.",
+        "Right. Go back to the agreed charter and business case, and help both regions understand and discuss it.",
+        "The PM should try to align the regions before escalating."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-p06",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "During release planning, every stakeholder says their features are 'top priority'. Which technique should the project manager facilitate?",
+      "options": [
+        "A MoSCoW prioritization workshop",
+        "An earned value analysis",
+        "A velocity trend review",
+        "A Pareto chart of defects"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. MoSCoW (Must, Should, Could, Won't) helps a group agree on what matters most.",
+        "Earned value measures cost and schedule performance, not priorities.",
+        "Velocity shows team capacity, not stakeholder priority.",
+        "A Pareto chart ranks defect causes, not features."
+      ],
+      "source": {
+        "title": "Agile Alliance Glossary: MoSCoW",
+        "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+      }
+    },
+    {
+      "id": "1.5-p07",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "Why does a project manager categorize stakeholders?",
+      "options": [
+        "To decide which stakeholders can be safely ignored",
+        "To assign project tasks to each stakeholder",
+        "To rank stakeholders by their salary level",
+        "To tailor alignment and engagement to each group's needs"
+      ],
+      "answer": 3,
+      "why": [
+        "All stakeholders need some attention; low-priority ones are still monitored.",
+        "Categorizing is about needs and influence, not task assignment.",
+        "Salary is not a stakeholder attribute used in analysis.",
+        "Right. Grouping stakeholders with similar needs lets the PM use the right approach for each group."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-p08",
+      "obj": "1.5",
+      "set": "practice",
+      "q": "On an agile project, the sponsor expects all listed features by a fixed date. The team works with a fixed date and flexible scope. What should the project manager do?",
+      "options": [
+        "Commit to the full feature list by the fixed date to keep the sponsor happy",
+        "Meet the sponsor to agree what is fixed and what is flexible",
+        "Ignore the difference until the release date",
+        "Ask the team to work overtime to deliver everything"
+      ],
+      "answer": 1,
+      "why": [
+        "Committing to something the team cannot forecast creates a bigger gap later.",
+        "Right. The PM should align the sponsor's expectation with the delivery approach early and openly.",
+        "Ignoring the gap leads to a surprise and loss of trust.",
+        "Overtime is not sustainable and does not fix the misaligned expectation."
+      ],
+      "source": {
+        "title": "Agile principles: sustainable pace and collaboration",
+        "url": "https://agilemanifesto.org/principles.html"
+      }
+    },
+    {
+      "id": "1.5-v01",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "Two partner companies co-fund a joint venture project. They define project success in different ways. What should the project manager do FIRST?",
+      "options": [
+        "Use the success criteria of the partner that pays more",
+        "Facilitate a session to agree on shared success criteria",
+        "Write two separate project plans, one for each partner",
+        "Wait to see if the difference causes a real problem later in the project"
+      ],
+      "answer": 1,
+      "why": [
+        "Funding size does not make one partner's needs the only ones.",
+        "Right. The PM must help both partners agree on one set of success criteria.",
+        "Two plans for one project cause confusion and conflict.",
+        "Waiting allows the misalignment to grow."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-v02",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "At a sprint review, two stakeholders give opposite feedback on the same feature. What should happen NEXT?",
+      "options": [
+        "Ask the team to build both versions and let users choose between them later",
+        "Follow the stakeholder who spoke most strongly",
+        "The project manager decides which feedback to use",
+        "Facilitate a talk on the product goal; the product owner then decides"
+      ],
+      "answer": 3,
+      "why": [
+        "Building both wastes effort and avoids alignment.",
+        "The loudest voice is not a measure of value.",
+        "In agile, the product owner, not the PM, decides backlog content.",
+        "Right. The PM helps them discuss against the product goal; the product owner owns the backlog decision."
+      ],
+      "source": {
+        "title": "Scrum Guide 2020: Product Goal",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "1.5-v03",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "What is the main purpose of aligning stakeholder expectations?",
+      "options": [
+        "To create a shared view of objectives, success criteria and priorities",
+        "To make sure every stakeholder gets every request",
+        "To reduce the number of stakeholders on the project",
+        "To move all decisions to the project sponsor"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. Alignment means stakeholders agree on what the project will deliver and why.",
+        "It is usually impossible to give everyone everything. Alignment finds agreement.",
+        "Alignment is not about removing stakeholders.",
+        "Alignment involves many stakeholders, not only the sponsor."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-v04",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "A public infrastructure project has more than 200 stakeholders, including residents, businesses and agencies. How can the project manager align expectations efficiently?",
+      "options": [
+        "Meet each of the 200 stakeholders one by one",
+        "Engage only the sponsor and the government agency, since they approve the project",
+        "Group them by shared interests and engage each group through representatives",
+        "Send the same newsletter to everyone and nothing more"
+      ],
+      "answer": 2,
+      "why": [
+        "One-by-one meetings are not practical for 200 people.",
+        "Ignoring residents and businesses can cause strong resistance.",
+        "Right. Categorizing stakeholders lets the PM align each group in a practical way.",
+        "A newsletter informs, but it does not align different expectations."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-v05",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "During requirements gathering on a predictive project, marketing and operations give requirements that conflict. What should the project manager do FIRST?",
+      "options": [
+        "Accept the marketing requirement because it drives revenue",
+        "Submit a change request to the change control board",
+        "Escalate the conflict to the sponsor and ask the sponsor to make the decision",
+        "Meet both groups together to understand the reasons behind each requirement"
+      ],
+      "answer": 3,
+      "why": [
+        "Choosing a side without analysis is not alignment.",
+        "Requirements are not baselined yet, so there is nothing to change.",
+        "Escalation comes after the PM tries to align the groups.",
+        "Right. Understanding the underlying needs helps the groups find a solution they both accept."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-v06",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "On a hybrid project, stakeholders each describe the future product in a different way. Which action BEST aligns them?",
+      "options": [
+        "Have the team write a long technical specification",
+        "Co-create a short product vision statement with key stakeholders",
+        "Let the project manager write the vision alone",
+        "Start building and let stakeholders react later"
+      ],
+      "answer": 1,
+      "why": [
+        "A long spec does not create shared agreement on the goal.",
+        "Right. Building the vision together creates a shared picture of the product.",
+        "A vision written alone may not reflect stakeholder needs.",
+        "Starting without a shared vision causes rework and conflict."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.5-v07",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "Which action is NOT a good way to align stakeholder expectations?",
+      "options": [
+        "Holding a joint workshop to discuss conflicting needs",
+        "Linking decisions to the business case and objectives",
+        "Quietly agreeing to each stakeholder's request without telling the others",
+        "Documenting agreed success criteria and priorities"
+      ],
+      "answer": 2,
+      "why": [
+        "A joint workshop is a good way to align expectations.",
+        "Linking to the business case gives a neutral basis for agreement.",
+        "Right, this is the bad practice. Private promises create hidden conflicts and break trust later.",
+        "Written agreement helps keep expectations aligned."
+      ],
+      "source": {
+        "title": "PMI Code of Ethics: Honesty and Fairness",
+        "url": "https://www.pmi.org/about/ethics/code"
+      }
+    },
+    {
+      "id": "1.5-v08",
+      "obj": "1.5",
+      "set": "vault",
+      "q": "Two steering committee members give the project team opposite directions on a predictive project. What should the project manager do?",
+      "options": [
+        "Bring both members together to agree on one direction tied to objectives",
+        "Follow the direction of the more senior member",
+        "Ask the team to choose the direction they prefer",
+        "Ask the team to try to follow both directions at the same time as best they can"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. The PM facilitates agreement so the team gets one clear direction.",
+        "Seniority alone does not resolve the misalignment.",
+        "The team should not have to solve a governance disagreement.",
+        "Following both is impossible and wastes effort."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-p01",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "At a milestone review, the customer says a deliverable meets the specifications but 'is not what we expected'. What should the project manager do FIRST?",
+      "options": [
+        "Meet the customer to understand which expectations are not met",
+        "Submit a change request to redesign the deliverable",
+        "Remind the customer that they signed the specifications",
+        "Ask the team to rework the deliverable right away"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. First understand the gap between the specification and the customer's expectation.",
+        "A change request may come later, after the PM understands the problem.",
+        "This may be true, but it does not help the customer or the relationship.",
+        "Rework without understanding the gap may not fix it."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-p02",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "How does an agile team BEST make sure the customer's expectations are being met?",
+      "options": [
+        "Get one detailed formal sign-off from the customer at the end of the project",
+        "Let the project manager interpret what the customer wants",
+        "Deliver increments often and get customer feedback at each review",
+        "Write complete documentation before starting work"
+      ],
+      "answer": 2,
+      "why": [
+        "One sign-off at the end finds problems too late.",
+        "The customer should speak for themselves, not through the PM's guess.",
+        "Right. Frequent delivery and feedback show early if the product meets expectations.",
+        "Documentation is useful but working product and feedback matter more in agile."
+      ],
+      "source": {
+        "title": "Agile principles: early and continuous delivery",
+        "url": "https://agilemanifesto.org/principles.html"
+      }
+    },
+    {
+      "id": "1.6-p03",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "A developer adds extra features the customer did not ask for, to 'delight' the customer. What is PMI's view?",
+      "options": [
+        "This is a good way to exceed expectations",
+        "This is gold plating and should be avoided",
+        "This is fine if the budget allows it",
+        "This should be rewarded as initiative"
+      ],
+      "answer": 1,
+      "why": [
+        "Exceeding scope without agreement is not how PMI defines quality.",
+        "Right. Gold plating adds unrequested scope, cost and risk. Extras should go through change control or the backlog.",
+        "Even within budget, unapproved scope adds risk and hides true performance.",
+        "Rewarding it would encourage more unapproved scope."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-p04",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "After the second release of a hybrid project, the customer satisfaction survey score drops sharply. What should the project manager do NEXT?",
+      "options": [
+        "Take no action, because the release met all of its approved scope and quality criteria",
+        "Add more features in the next release",
+        "Replace the team members who built the release",
+        "Analyze the feedback with the customer to find causes and plan actions"
+      ],
+      "answer": 3,
+      "why": [
+        "Meeting scope does not mean the customer is satisfied.",
+        "More features may not address the real problem.",
+        "Blaming people before analysis is not a servant leader action.",
+        "Right. Understand why satisfaction dropped, then act on the real causes."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-p05",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "Near the end of a predictive project, the customer asks for a 'small' new feature that is not in the scope baseline. What should the project manager do?",
+      "options": [
+        "Add it quietly to keep the customer satisfied",
+        "Refuse the request because the project is almost finished and the budget is used",
+        "Explain it is out of scope and follow the change control process",
+        "Ask a developer to add it during testing"
+      ],
+      "answer": 2,
+      "why": [
+        "This is scope creep. It skips change control.",
+        "Refusing without assessment ignores a possible valid need.",
+        "Right. Changes to the baseline go through change control so impacts can be assessed and approved.",
+        "This skips change control and adds risk during testing."
+      ],
+      "source": {
+        "title": "PMI Lexicon: change control",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.6-p06",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "An agile team's new feature meets all acceptance criteria. But usage data shows customers rarely use it. What is the BEST view of this result?",
+      "options": [
+        "The outcome is not met; review it with the product owner and customers",
+        "The work is a full success because all of the acceptance criteria are met",
+        "The customers need to be told to use the feature",
+        "The data is wrong because the feature was accepted"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. Value comes from outcomes, not only outputs. The team should learn why and adapt the backlog.",
+        "Meeting criteria is an output; it does not prove the customer gets value.",
+        "Forcing use does not fix a mismatch with real needs.",
+        "Accepted features can still fail to deliver value; the data is a signal."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-p07",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "What does a net promoter score (NPS) measure?",
+      "options": [
+        "The number of defects found by customers",
+        "The team's average velocity per sprint",
+        "The cost variance of the project",
+        "How likely customers are to recommend the product"
+      ],
+      "answer": 3,
+      "why": [
+        "Defect counts are a quality metric, not NPS.",
+        "Velocity measures team output per sprint.",
+        "Cost variance is an earned value measure (EV minus AC).",
+        "Right. NPS asks customers how likely they are to recommend the product or service."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-p08",
+      "obj": "1.6",
+      "set": "practice",
+      "q": "On a hybrid project, the customer expects delivery by a date that the team's estimate shows is not realistic. What should the project manager do before committing?",
+      "options": [
+        "Accept the customer's date and push the team harder",
+        "Share the estimate and explore options to agree a realistic date",
+        "Add hidden buffer to the estimate without telling anyone",
+        "Let the sponsor decide the date alone"
+      ],
+      "answer": 1,
+      "why": [
+        "Agreeing to an unrealistic date creates a future surprise.",
+        "Right. Being open about the estimate and options (scope, phases) sets realistic expectations.",
+        "Hidden buffers are not transparent and reduce trust.",
+        "The PM should work with the customer first; the sponsor may help if needed."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-v01",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "During user acceptance testing, the customer rejects a deliverable based on a criterion that was never in the agreed acceptance criteria. What should the project manager do FIRST?",
+      "options": [
+        "Accept the rejection and start rework right away",
+        "Review the agreed criteria with the customer and discuss the new need",
+        "Ask the legal team to enforce the contract",
+        "Record the deliverable as accepted, since it met every criterion that was agreed"
+      ],
+      "answer": 1,
+      "why": [
+        "Rework for a new criterion skips analysis and change control.",
+        "Right. Compare against the agreed criteria. A new need may then become a change request.",
+        "Legal action is far too early and harms the relationship.",
+        "Only the customer can accept it, and the customer has rejected it. The new need must be discussed, not ignored."
+      ],
+      "source": {
+        "title": "PMI Lexicon: acceptance criteria",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.6-v02",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "On an agile project, the customer asks what will be delivered by the release date. What BEST sets realistic expectations?",
+      "options": [
+        "A firm promise that the full product backlog will be done by the release date",
+        "A fixed specification signed before the next sprint",
+        "A statement that agile teams cannot forecast",
+        "A forecast from velocity and the ordered backlog, updated each sprint"
+      ],
+      "answer": 3,
+      "why": [
+        "Promising the full backlog ignores the team's real capacity.",
+        "A fixed spec removes the flexibility agile needs.",
+        "Agile teams can forecast; refusing to do so hurts trust.",
+        "Right. Empirical forecasts based on real velocity are honest and get better each sprint."
+      ],
+      "source": {
+        "title": "Agile Alliance Glossary: velocity",
+        "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+      }
+    },
+    {
+      "id": "1.6-v03",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "According to PMI, customer satisfaction is achieved when the project delivers what?",
+      "options": [
+        "Conformance to requirements and fitness for use",
+        "Every feature the customer requests at any cost",
+        "The lowest possible cost to the customer",
+        "Extra features beyond the agreed scope"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. PMI links satisfaction to meeting requirements and delivering something fit for its use.",
+        "Unlimited requests are not realistic and are not the definition.",
+        "Low cost alone does not satisfy needs.",
+        "Extras beyond scope are gold plating."
+      ],
+      "source": {
+        "title": "PMBOK Guide: quality and customer satisfaction",
+        "url": "https://www.pmi.org/standards/pmbok"
+      }
+    },
+    {
+      "id": "1.6-v04",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "A hybrid project aimed to cut customer call volume by 20%. The system is now live. How should the project manager confirm the customer's expectations are met?",
+      "options": [
+        "Check that every deliverable on the project deliverables list was completed on time",
+        "Ask the team whether they feel the project succeeded",
+        "Measure call volume against the 20% target and review it with the customer",
+        "Use the sponsor's personal opinion of the system"
+      ],
+      "answer": 2,
+      "why": [
+        "Finished deliverables are outputs; they do not prove the outcome.",
+        "Team feelings are not evidence of the customer outcome.",
+        "Right. The agreed outcome is a measurable reduction, so measure it with the customer.",
+        "One opinion is not a measure of the agreed outcome."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "1.6-v05",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "In planning a predictive project, the customer says they want 'a modern, easy-to-use system'. What should the project manager do?",
+      "options": [
+        "Let the team decide what 'modern' and 'easy' mean",
+        "Start building now and adjust the design later when the customer complains",
+        "Ask the sponsor to define the terms alone",
+        "Work with the customer to turn this into measurable acceptance criteria"
+      ],
+      "answer": 3,
+      "why": [
+        "The team may not match what the customer means.",
+        "This leads to rework and unhappy customers.",
+        "The customer owns the expectation, so the customer must help define it.",
+        "Right. Vague expectations must become clear, measurable criteria to avoid later disputes."
+      ],
+      "source": {
+        "title": "PMI Lexicon: acceptance criteria",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.6-v06",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "At a sprint review, the customer asks for a different screen design. The product owner agrees it adds value. What should happen?",
+      "options": [
+        "The team changes the current sprint work immediately",
+        "The product owner adds it to the product backlog and orders it",
+        "A formal change request goes to a change control board",
+        "The request waits until the final release"
+      ],
+      "answer": 1,
+      "why": [
+        "Changing sprint work at once can threaten the sprint goal; the backlog handles new work.",
+        "Right. In agile, new needs go into the product backlog, ordered by the product owner.",
+        "A change control board is a predictive tool; agile uses the backlog.",
+        "Waiting until the end loses the benefit of quick feedback."
+      ],
+      "source": {
+        "title": "Scrum Guide 2020: Product Backlog",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "1.6-v07",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "Which term describes the conditions a deliverable must meet before the customer accepts it?",
+      "options": [
+        "Lessons learned",
+        "Issue log entries",
+        "Acceptance criteria",
+        "Risk thresholds"
+      ],
+      "answer": 2,
+      "why": [
+        "Lessons learned record knowledge from the project.",
+        "The issue log tracks current problems.",
+        "Right. Acceptance criteria define what must be true for a deliverable to be accepted.",
+        "Risk thresholds define acceptable levels of risk."
+      ],
+      "source": {
+        "title": "PMI Lexicon: acceptance criteria",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "1.6-v08",
+      "obj": "1.6",
+      "set": "vault",
+      "q": "A satisfaction survey on a hybrid project shows high scores from executives but low scores from frontline users. What should the project manager do NEXT?",
+      "options": [
+        "Investigate the users' feedback and plan improvements with the product owner",
+        "Report the high overall average score to the sponsor and close the survey topic",
+        "Ignore it because executives approved the product",
+        "Send all frontline users to mandatory training"
+      ],
+      "answer": 0,
+      "why": [
+        "Right. Frontline users are key customers. Understand their gaps, then act through the backlog.",
+        "Averages can hide a serious problem for one group.",
+        "Executive approval does not mean users get value.",
+        "Training may help, but only after you know the cause."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain I, Task 6",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    }
+  ]
+}

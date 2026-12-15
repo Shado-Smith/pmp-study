@@ -1,0 +1,1201 @@
+{
+  "domain": "Process and Business Environment",
+  "concepts": [
+    {
+      "obj": "3.3",
+      "title": "Manage and control changes",
+      "points": [
+        "In predictive work, every change goes through **integrated change control**: assess impact, then the right authority (often a **change control board**, CCB) approves or rejects.",
+        "**PMI mindset:** analyze the impact on scope, schedule, cost, quality, and risk FIRST. Never change a **baseline** without approval.",
+        "After approval: update the baselines, plans, and **change log**, then tell stakeholders the decision.",
+        "In agile, change is welcome. The **product owner** adds new requests to the **product backlog** and orders them by value.",
+        "The **change management plan** sets roles, approval limits, and emergency steps before changes arrive."
+      ],
+      "example": "A client asks for a new report. The PM checks the impact, submits a change request, and the CCB approves it. The PM then updates the scope baseline and change log.",
+      "terms": [
+        [
+          "CCB",
+          "Change control board: the group that approves or rejects changes"
+        ],
+        [
+          "Change log",
+          "List of all change requests and their status"
+        ],
+        [
+          "Configuration management",
+          "Control of product versions and specifications"
+        ]
+      ]
+    },
+    {
+      "obj": "2.4",
+      "title": "Plan and manage resources",
+      "points": [
+        "The **resource management plan** says how to get, manage, and release people and physical resources.",
+        "In a matrix organization, **negotiate** with functional managers. Talk to them directly before you escalate.",
+        "**Resource leveling** fixes over-allocation and may extend the end date. **Resource smoothing** uses only float, so the end date does not move.",
+        "In agile, the team is small, stable, and **cross-functional**. Members pull work themselves, and the team plans to its real **capacity**.",
+        "A **RACI chart** shows roles. Each activity has exactly one person **Accountable**."
+      ],
+      "example": "A tester is booked 60 hours in a 40-hour week. The PM uses float to move one task (smoothing), so the end date stays the same.",
+      "terms": [
+        [
+          "RACI",
+          "Responsible, Accountable, Consulted, Informed"
+        ],
+        [
+          "RBS",
+          "Resource breakdown structure"
+        ],
+        [
+          "Resource calendar",
+          "Shows when each resource is available"
+        ],
+        [
+          "T-shaped",
+          "Deep in one skill, able to help in others"
+        ]
+      ]
+    },
+    {
+      "obj": "2.5",
+      "title": "Plan and manage procurement",
+      "points": [
+        "Start with a **make-or-buy analysis**. Then write a **procurement statement of work** and pick the bid document: **RFI** (information), **RFQ** (price), **RFP** (solution proposal).",
+        "**Fixed price** puts the most cost risk on the seller. **Cost-reimbursable** puts it on the buyer. **Time and materials** fits unclear, small, or urgent work.",
+        "Pick sellers with agreed **source selection criteria**, not only the lowest price. Treat all bidders equally.",
+        "**PMI mindset:** the contract rules. For problems, review the contract and talk to the seller first. Settle claims by negotiation before court.",
+        "Agile contracts often pay per iteration and allow early stop when enough value is delivered."
+      ],
+      "example": "A buyer needs 200 standard laptops with clear specs. It sends an RFQ, compares prices, and signs a firm fixed price contract.",
+      "terms": [
+        [
+          "RFP",
+          "Request for proposal"
+        ],
+        [
+          "RFQ",
+          "Request for quotation"
+        ],
+        [
+          "FFP",
+          "Firm fixed price"
+        ],
+        [
+          "CPFF",
+          "Cost plus fixed fee"
+        ],
+        [
+          "T&M",
+          "Time and materials"
+        ]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "3.3-p01",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "On a predictive project, a stakeholder asks a team member directly to add a new monthly sales report. The team member tells the project manager. What should the project manager do FIRST?",
+      "options": [
+        "Tell the team member to build the report because it is small",
+        "Escalate the request to the sponsor for a decision",
+        "Assess the impact of the request on scope, schedule, cost, and risk",
+        "Reject the request because the scope baseline is already approved by the sponsor"
+      ],
+      "answer": 2,
+      "why": [
+        "This adds work without change control. Even small changes must be assessed and approved first.",
+        "The sponsor is not needed yet. The project manager should analyze the request before anyone decides.",
+        "Correct. PMI wants you to analyze the impact first. Then the request can go to change control with facts.",
+        "A baseline can change through change control. Rejecting without analysis ignores a possibly valuable request."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain III, Task 3",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "3.3-p02",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "What is the main purpose of integrated change control?",
+      "options": [
+        "To review and decide on all changes in a coordinated way",
+        "To stop all changes after the project baselines are approved",
+        "To let the sponsor add new scope without any delay",
+        "To record product defects found during testing"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. Integrated change control reviews every change request and looks at its effect on the whole project before a decision.",
+        "Change control does not stop change. It manages change so that good changes are approved in a controlled way.",
+        "The sponsor's requests also go through change control. No one should skip the process.",
+        "Defects are tracked in quality work. Change control decides on change requests, including defect repairs, but this is not its main purpose."
+      ],
+      "source": {
+        "title": "PMI Lexicon: perform integrated change control",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "3.3-p03",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "During sprint review on a Scrum project, a key stakeholder asks for a new feature that was not planned. What should happen to this request?",
+      "options": [
+        "The project manager adds it to the current sprint backlog",
+        "The team submits a formal change request to the change control board for approval",
+        "The developers start it in the next sprint without more discussion",
+        "The product owner adds it to the product backlog and orders it by value"
+      ],
+      "answer": 3,
+      "why": [
+        "The current sprint is already planned around a sprint goal. The project manager does not decide backlog content.",
+        "Scrum does not use a change control board for new features. The product backlog is the way to handle change.",
+        "The product owner must first order the item. The developers should not start work that has not been prioritized.",
+        "Correct. In Scrum the product owner owns the product backlog. New requests are added there and ordered by value."
+      ],
+      "source": {
+        "title": "The 2020 Scrum Guide: Product Backlog and Product Owner",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "3.3-p04",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "The change control board approves a change to add a security module to a predictive project. What should the project manager do NEXT?",
+      "options": [
+        "Close the change request in the change log and take no other action",
+        "Update the baselines and affected plans, then inform stakeholders",
+        "Ask the sponsor to sign a new project charter",
+        "Start a quality audit of the whole project"
+      ],
+      "answer": 1,
+      "why": [
+        "Logging the decision is needed, but the plans and baselines must also be updated before the work is done.",
+        "Correct. After approval, the project manager updates the baselines and plans and communicates the change.",
+        "An approved change does not need a new charter. The charter stays unless the project's purpose changes.",
+        "A quality audit is not the next step after an approved change. The plans must be updated first."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain III, Task 3",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "3.3-p05",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "A hybrid project builds hardware under a fixed baseline and software in sprints. The hardware vendor says a design change will add $40,000 in cost. What is the BEST way to handle this change?",
+      "options": [
+        "Analyze it and take it through formal change control for the hardware baseline",
+        "Add it to the software product backlog for the product owner to order",
+        "Accept it, because the vendor knows the hardware best",
+        "Pay for it from management reserve without asking anyone"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. The hardware part uses a predictive baseline, so cost changes to it go through formal change control.",
+        "The product backlog is for the software part. A hardware cost change affects the fixed baseline.",
+        "Accepting the change without analysis or approval skips change control.",
+        "Management reserve is not under the project manager's control. Using it needs approval from management."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain III, Task 3",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "3.3-p06",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "Which project document records all change requests and their current status?",
+      "options": [
+        "Issue log",
+        "Risk register",
+        "Change log",
+        "Lessons learned register"
+      ],
+      "answer": 2,
+      "why": [
+        "The issue log tracks current problems. It does not track change requests.",
+        "The risk register tracks uncertain events that may happen in the future.",
+        "Correct. The change log lists each change request and its status, such as approved or rejected.",
+        "The lessons learned register records knowledge gained. It does not track change requests."
+      ],
+      "source": {
+        "title": "PMI Lexicon: change log",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "3.3-p07",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "On a predictive project, the project manager finds that a designer added extra screens the customer did not ask for, to \"make the customer happy.\" What should the project manager do?",
+      "options": [
+        "Thank the designer and keep the extra screens",
+        "Assess the impact and bring the change to change control",
+        "Remove the designer from the project at once",
+        "Update the scope baseline to include the screens"
+      ],
+      "answer": 1,
+      "why": [
+        "This is gold plating. It adds unapproved scope, cost, and risk, so it should not be kept without approval.",
+        "Correct. The project manager talks with the designer, assesses the impact, and uses change control to decide.",
+        "Removing the person is too harsh and does not fix the process problem. Coaching is the better step.",
+        "The project manager cannot update the baseline alone. Baseline changes need approval through change control."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain III, Task 3",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "3.3-p08",
+      "obj": "3.3",
+      "set": "practice",
+      "q": "An agile team gets frequent new requests from the business as the market changes. Which approach fits agile principles BEST?",
+      "options": [
+        "Freeze all requirements until the current release is finished",
+        "Send every request to a change control board",
+        "Let each developer choose which request to do next",
+        "Welcome them and have the product owner reorder the backlog"
+      ],
+      "answer": 3,
+      "why": [
+        "Freezing requirements goes against agile. Agile welcomes changing requirements, even late.",
+        "A change control board adds delay. Agile teams handle new requests through the product backlog.",
+        "The product owner orders the work, not each developer alone. This would cause confusion about priority.",
+        "Correct. The Agile Manifesto welcomes change. The product owner orders the backlog so the most valuable work comes first."
+      ],
+      "source": {
+        "title": "Principles behind the Agile Manifesto",
+        "url": "https://agilemanifesto.org/principles.html"
+      }
+    },
+    {
+      "id": "3.3-v01",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "The change management plan lets the project manager approve changes under $5,000 with no schedule impact. A team lead asks for a $3,000 change with no schedule impact. What should the project manager do?",
+      "options": [
+        "Send the change to the change control board anyway",
+        "Approve it, then update the change log and plans",
+        "Reject it, because the baseline cannot change",
+        "Ask the sponsor to approve the change"
+      ],
+      "answer": 1,
+      "why": [
+        "The plan already gives the project manager this authority. Sending it to the board wastes time.",
+        "Correct. The change is inside the approval limit in the plan, so the project manager approves it and records it.",
+        "Baselines can change through the approved process. This change is within the project manager's limit.",
+        "Escalating is not needed. The decision is inside the project manager's authority."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain III, Task 3",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "3.3-v02",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "Which statement BEST describes configuration management?",
+      "options": [
+        "It defines the roles and duties of each team member",
+        "It sets the meeting calendar and the agenda for the change control board",
+        "It orders the items in the product backlog by value",
+        "It controls versions and specifications of the product and documents"
+      ],
+      "answer": 3,
+      "why": [
+        "Roles and duties are part of resource management, for example in a RACI chart.",
+        "Meeting dates are a small detail. Configuration management is about product versions and specifications.",
+        "Backlog ordering is the product owner's job. It is not configuration management.",
+        "Correct. Configuration management tracks and controls the versions and features of products and project documents."
+      ],
+      "source": {
+        "title": "PMI Lexicon: configuration management",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "3.3-v03",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "A project manager starts planning a predictive project for a bank in a highly regulated market. Many change requests are expected. What should the project manager do to prepare?",
+      "options": [
+        "Define a change management plan with roles and approval limits",
+        "Tell stakeholders that no changes will be allowed",
+        "Wait for the first change request before deciding on a process",
+        "Let each team lead approve changes in their own area"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. A change management plan sets the process, the CCB members, and approval limits before changes arrive.",
+        "Changes will happen. Refusing all change does not protect value and is not realistic.",
+        "Waiting leads to confusion and uncontrolled changes. The process should be ready early.",
+        "Without a clear process, team leads may make changes that affect the whole project. This is not controlled."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain III, Task 3",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "3.3-v04",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "In the middle of a sprint, the product owner wants the developers to start a new urgent item. What should the agile project manager do?",
+      "options": [
+        "Add the item at once, since the product owner owns the backlog",
+        "Refuse, because the sprint backlog can never change",
+        "Help the product owner and developers check the impact on the sprint goal",
+        "Cancel the sprint and start a new sprint planning"
+      ],
+      "answer": 2,
+      "why": [
+        "The product owner owns the product backlog, but the developers own the sprint backlog. Changes must not endanger the sprint goal.",
+        "The Scrum Guide allows scope to be clarified and renegotiated during the sprint. A flat refusal is wrong.",
+        "Correct. As a servant leader, the project manager helps both sides talk and protect the sprint goal before any change.",
+        "Canceling a sprint is a big step. It is only for when the sprint goal becomes obsolete."
+      ],
+      "source": {
+        "title": "The 2020 Scrum Guide: The Sprint",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "3.3-v05",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "The change control board rejects a change request from a functional manager. What should the project manager do?",
+      "options": [
+        "Do a smaller version of the change to keep the functional manager happy",
+        "Ask the sponsor to overturn the board's decision",
+        "Delete the request from the change log",
+        "Update the change log and tell the requester the decision and reason"
+      ],
+      "answer": 3,
+      "why": [
+        "Doing any part of a rejected change ignores the board's decision.",
+        "The board followed the agreed process. Trying to overturn it is not the project manager's role.",
+        "Rejected requests stay in the change log with their status. Deleting them removes history.",
+        "Correct. The project manager records the decision and communicates it with the reason to the requester."
+      ],
+      "source": {
+        "title": "PMI Lexicon: change log",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "3.3-v06",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "A stakeholder on an agile project complains that the team \"keeps changing the plan\" every sprint. What should the agile project manager do?",
+      "options": [
+        "Freeze the product backlog for the next three sprints",
+        "Explain how backlog changes add value and invite them to reviews",
+        "Ask the product owner to stop accepting new requests",
+        "Set up a change control board for the agile team"
+      ],
+      "answer": 1,
+      "why": [
+        "Freezing the backlog removes the team's ability to respond to change and learn.",
+        "Correct. The project manager educates the stakeholder on adaptive planning and involves them in sprint reviews to see value.",
+        "Stopping new requests blocks valuable feedback. The product owner should keep ordering the backlog.",
+        "A change control board adds delay and is not how agile teams handle change."
+      ],
+      "source": {
+        "title": "Agile Manifesto: responding to change over following a plan",
+        "url": "https://agilemanifesto.org/"
+      }
+    },
+    {
+      "id": "3.3-v07",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "On a hybrid project, a serious security flaw is found in a live system. The change management plan has an emergency change procedure. What should the project manager do?",
+      "options": [
+        "Wait for the next monthly change control board meeting to decide",
+        "Have the team fix it quietly without any record",
+        "Follow the emergency procedure and record it for later review",
+        "Ask the team to vote on whether to fix it"
+      ],
+      "answer": 2,
+      "why": [
+        "Waiting a month leaves a serious security risk open. The plan has a faster path for this case.",
+        "Changes must always be recorded. A fix with no record breaks change control.",
+        "Correct. The emergency procedure allows a fast fix, and the change is still documented and reviewed later.",
+        "A vote is not the agreed process. The plan already defines how to handle emergencies."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain III, Task 3",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "3.3-v08",
+      "obj": "3.3",
+      "set": "vault",
+      "q": "Which agile practice BEST helps a team keep up with changing requirements?",
+      "options": [
+        "Backlog refinement",
+        "Baseline freeze",
+        "Change control board review",
+        "Full requirements sign-off upfront"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. Backlog refinement keeps backlog items updated, detailed, and ordered as needs change.",
+        "Freezing the baseline is a way to stop change, not to respond to it.",
+        "A change control board is a predictive tool. It is slower than agile backlog practices.",
+        "Full sign-off upfront assumes requirements will not change. This is a predictive approach."
+      ],
+      "source": {
+        "title": "Agile Alliance Agile Glossary: backlog refinement (backlog grooming)",
+        "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+      }
+    },
+    {
+      "id": "2.4-p01",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "In a matrix organization, a functional manager moves your database expert to another project for two weeks. This will delay a critical path activity. What should the project manager do FIRST?",
+      "options": [
+        "Meet the functional manager to discuss a solution",
+        "Escalate the problem to the project sponsor",
+        "Hire an outside contractor to replace the expert",
+        "Crash the schedule by adding overtime for other team members"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. In a matrix organization, the project manager negotiates with the functional manager directly first.",
+        "Escalation may be needed later, but only after talking with the functional manager.",
+        "Hiring a contractor costs money and may not be needed. Talk to the functional manager first.",
+        "Crashing adds cost and acts before trying to solve the real problem."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain II, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "2.4-p02",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "What is the main effect of resource leveling?",
+      "options": [
+        "It keeps the end date fixed and uses only free and total float",
+        "It shortens the schedule by adding more resources",
+        "It shortens the schedule by doing activities in parallel",
+        "It balances resource demand and may extend the critical path"
+      ],
+      "answer": 3,
+      "why": [
+        "This describes resource smoothing, which does not change the critical path.",
+        "This describes crashing, a schedule compression technique.",
+        "This describes fast tracking, another schedule compression technique.",
+        "Correct. Resource leveling adjusts dates to fix over-allocation. It can change the critical path and delay the end date."
+      ],
+      "source": {
+        "title": "PMI Lexicon: resource leveling",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-p03",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "At sprint planning, an agile team learns that two of its six developers will be on vacation for most of the sprint. What should happen?",
+      "options": [
+        "The project manager assigns the work to the remaining developers",
+        "The team plans the sprint based on its reduced capacity",
+        "The team keeps its usual commitment and works overtime",
+        "The sprint is postponed until everyone is back"
+      ],
+      "answer": 1,
+      "why": [
+        "Agile teams are self-managing. The developers choose and plan their own work.",
+        "Correct. The team looks at who is available and plans a realistic amount of work for this sprint.",
+        "Planned overtime is not sustainable. Agile promotes a steady pace the team can keep.",
+        "Sprints have a fixed length and run back to back. Postponing breaks the cadence."
+      ],
+      "source": {
+        "title": "Agile Alliance Agile Glossary: sprint planning",
+        "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+      }
+    },
+    {
+      "id": "2.4-p04",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "In a RACI chart, how many people should be Accountable for one activity?",
+      "options": [
+        "At least two, so there is a backup",
+        "As many as the activity needs",
+        "Exactly one person",
+        "None, if the activity is low risk"
+      ],
+      "answer": 2,
+      "why": [
+        "Two accountable people causes confusion about who has the final say.",
+        "Many people can be Responsible, but only one can be Accountable.",
+        "Correct. Each activity has exactly one Accountable person, so ownership is clear.",
+        "Every activity needs an owner. Low risk does not remove the need for accountability."
+      ],
+      "source": {
+        "title": "PMI Lexicon: responsibility assignment matrix (RAM)",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-p05",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "A predictive project shares a test lab with other projects. The project manager finds that the lab is booked by another project during the planned test window. What is the BEST action?",
+      "options": [
+        "Cancel the test phase to protect the end date",
+        "Check resource calendars and negotiate a slot with the lab owner",
+        "Ask the sponsor to order the other project out of the lab that week",
+        "Skip lab testing and rely on code reviews"
+      ],
+      "answer": 1,
+      "why": [
+        "Canceling tests puts quality at risk. It does not solve the scheduling problem.",
+        "Correct. The project manager checks availability and negotiates with the resource owner before escalating.",
+        "Escalating to the sponsor is too early. The project manager should try to solve it directly first.",
+        "Code reviews do not replace lab testing. This lowers quality."
+      ],
+      "source": {
+        "title": "PMI Lexicon: resource calendar",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-p06",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "A new member of an agile team waits every day for the project manager to tell him which task to do. What should the project manager do?",
+      "options": [
+        "Coach him to pull work from the board based on team priorities",
+        "Give him a list of tasks every morning",
+        "Ask the product owner to assign his tasks",
+        "Report his behavior to his functional manager"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. Agile teams self-manage. A servant leader coaches members to pull their own work.",
+        "Assigning tasks every day creates dependence on the project manager. It is not self-management.",
+        "The product owner orders the backlog but does not assign tasks to developers.",
+        "This is not a performance problem. He needs coaching on how agile teams work."
+      ],
+      "source": {
+        "title": "The 2020 Scrum Guide: Scrum Team (self-managing)",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "2.4-p07",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "A hybrid project team works in three time zones. Members feel disconnected and some handoffs are missed. What should the project manager do?",
+      "options": [
+        "Require everyone to work the same office hours every day",
+        "Move all team members to one location",
+        "Replace the remote members with local staff",
+        "Agree on shared overlap hours and collaboration tools"
+      ],
+      "answer": 3,
+      "why": [
+        "Same hours across three time zones is not fair or realistic for the team.",
+        "Moving everyone is costly and usually not possible.",
+        "Replacing people loses skills and does not fix the communication problem.",
+        "Correct. Overlap hours and shared tools help a virtual team stay connected and hand off work."
+      ],
+      "source": {
+        "title": "PMI Lexicon: virtual team",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-p08",
+      "obj": "2.4",
+      "set": "practice",
+      "q": "On a predictive project, the project manager needs to know which weeks a key engineer can work on the project. Which document shows this?",
+      "options": [
+        "RACI chart",
+        "Resource breakdown structure",
+        "Resource calendar",
+        "Team charter"
+      ],
+      "answer": 2,
+      "why": [
+        "A RACI chart shows roles for activities, not dates of availability.",
+        "A resource breakdown structure groups resources by type. It does not show dates.",
+        "Correct. A resource calendar shows the working days and times when each resource is available.",
+        "A team charter shows team values and working agreements, not availability."
+      ],
+      "source": {
+        "title": "PMI Lexicon: resource calendar",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-v01",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "A resource histogram shows a tester booked for 60 hours in week 5, but she has only 40 hours. The affected activities have enough float. Which technique fixes this without moving the end date?",
+      "options": [
+        "Crashing",
+        "Fast tracking",
+        "Resource smoothing",
+        "Rolling wave planning"
+      ],
+      "answer": 2,
+      "why": [
+        "Crashing adds resources to shorten the schedule. It does not fix over-allocation.",
+        "Fast tracking runs activities in parallel. This usually makes over-allocation worse.",
+        "Correct. Resource smoothing moves activities only within their float, so the end date does not change.",
+        "Rolling wave planning is about planning detail over time. It does not fix over-allocation."
+      ],
+      "source": {
+        "title": "PMI Lexicon: resource smoothing",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-v02",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "On an agile team, only one member can do testing. Stories pile up waiting for her. What is the BEST long-term action?",
+      "options": [
+        "Encourage cross-skilling so others can help with testing",
+        "Hire a second tester right away",
+        "Tell developers to start more new stories",
+        "Remove testing from the definition of done"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. T-shaped, cross-skilled members remove bottlenecks and help the team finish work together.",
+        "Hiring takes time and money. Cross-skilling uses the current team better first.",
+        "Starting more work makes the queue longer. Agile teams limit work in progress.",
+        "Removing testing lowers quality. The definition of done protects quality."
+      ],
+      "source": {
+        "title": "Agile Alliance Agile Glossary: cross-functional team",
+        "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+      }
+    },
+    {
+      "id": "2.4-v03",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "A client contract names a specific lead engineer who must work on the project. What is this way of getting a team member called?",
+      "options": [
+        "Virtual team",
+        "Negotiation",
+        "Acquisition",
+        "Pre-assignment"
+      ],
+      "answer": 3,
+      "why": [
+        "A virtual team is a team that works in different places. It is not about how a member is chosen.",
+        "Negotiation is used when the project manager must ask for a person. Here the contract already decides.",
+        "Acquisition means getting resources from outside. Here the person is already named.",
+        "Correct. Pre-assignment means a team member is chosen in advance, for example in a contract or proposal."
+      ],
+      "source": {
+        "title": "PMI Lexicon: pre-assignment",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-v04",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "Management moves two members of an agile team to another project mid-release. Velocity drops. The product owner asks the project manager to keep the original release date. What should the project manager do?",
+      "options": [
+        "Ask the remaining team to work overtime until the release",
+        "Share velocity data and discuss scope or date options",
+        "Promise the release date to keep the product owner happy",
+        "Relax the definition of done to finish faster"
+      ],
+      "answer": 1,
+      "why": [
+        "Long overtime is not sustainable and can lower quality.",
+        "Correct. The project manager shows the real impact with data so the product owner and management can choose scope or date.",
+        "Promising a date the data does not support is not honest.",
+        "Lowering the definition of done hurts quality and creates hidden work."
+      ],
+      "source": {
+        "title": "Agile Alliance Agile Glossary: velocity",
+        "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+      }
+    },
+    {
+      "id": "2.4-v05",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "During planning of a predictive project, the project manager wants to define how team members and equipment will be acquired, managed, and released. Which document should the project manager create?",
+      "options": [
+        "Resource management plan",
+        "Communications management plan",
+        "Procurement management plan",
+        "Team charter"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. The resource management plan describes how to get, manage, and release team and physical resources.",
+        "The communications plan is about information flow, not resources.",
+        "The procurement plan covers buying from outside sellers, not managing all resources.",
+        "The team charter sets team values and rules. It does not plan resource acquisition."
+      ],
+      "source": {
+        "title": "PMI Lexicon: resource management plan",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.4-v06",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "Two projects in a hybrid program need the same security specialist in the same week. You manage one of the projects. What should you do FIRST?",
+      "options": [
+        "Escalate to the program sponsor to decide who gets the specialist",
+        "Hire a contractor for your project",
+        "Talk with the other project manager to find a solution",
+        "Delay your project's work by one week"
+      ],
+      "answer": 2,
+      "why": [
+        "Escalation comes after the two project managers try to solve it together.",
+        "Hiring adds cost and may not be needed if the two projects can share the time.",
+        "Correct. Talk directly with the other project manager first. Together you may find a split or a new schedule.",
+        "Delaying without analysis may hurt your project. Discuss options first."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain II, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "2.4-v07",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "On a construction project, materials delivered early are stored on site for weeks. Some get damaged and storage costs are high. What should the project manager do?",
+      "options": [
+        "Order all remaining materials now to avoid shortages",
+        "Plan deliveries for when the work needs them (just in time)",
+        "Accept the damage as a normal cost of construction",
+        "Ask the team to guard the storage area after hours"
+      ],
+      "answer": 1,
+      "why": [
+        "Ordering more early makes the storage and damage problem worse.",
+        "Correct. Just-in-time delivery lowers storage cost and damage by bringing materials only when needed.",
+        "Accepting waste ignores a problem the project manager can fix.",
+        "Guarding does not stop weather damage or storage costs. It also uses team time."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain II, Task 4",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "2.4-v08",
+      "obj": "2.4",
+      "set": "vault",
+      "q": "An organization is forming a new agile team to build a product. Which team structure is BEST?",
+      "options": [
+        "Separate teams grouped by skill, such as design or testing",
+        "One large team of about 25 people",
+        "Part-time members shared across many projects",
+        "A small, stable, cross-functional team"
+      ],
+      "answer": 3,
+      "why": [
+        "Skill-based teams create handoffs and wait times between groups.",
+        "Very large teams communicate poorly. Scrum teams are usually 10 or fewer people.",
+        "Sharing people across many projects causes task switching and lowers focus.",
+        "Correct. Small, stable, cross-functional teams have all the skills needed to deliver value each sprint."
+      ],
+      "source": {
+        "title": "The 2020 Scrum Guide: Scrum Team",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    },
+    {
+      "id": "2.5-p01",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "A buyer needs two extra developers to start next week. The work is small and its scope is not well defined. Which contract type fits BEST?",
+      "options": [
+        "Firm fixed price",
+        "Fixed price incentive fee",
+        "Fixed price with economic price adjustment",
+        "Time and materials"
+      ],
+      "answer": 3,
+      "why": [
+        "Firm fixed price needs a clear scope. The scope here is not defined.",
+        "Fixed price incentive fee also needs a well-defined scope and a target cost.",
+        "This contract adjusts for inflation on long contracts. It still needs a clear scope.",
+        "Correct. Time and materials fits small, urgent work with unclear scope, such as adding staff."
+      ],
+      "source": {
+        "title": "PMI Lexicon: time and material contract (T&M)",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-p02",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "A hybrid team needs a test tool. Leasing costs $200 per day. Buying costs $6,000 plus $50 per day for support. After how many days does buying cost the same as leasing?",
+      "options": [
+        "30 days",
+        "40 days",
+        "60 days",
+        "120 days"
+      ],
+      "answer": 1,
+      "why": [
+        "At 30 days, leasing is $6,000 and buying is $7,500. They are not equal.",
+        "Correct. 200d = 6,000 + 50d, so 150d = 6,000 and d = 40 days. After 40 days, buying is cheaper.",
+        "This uses $6,000 / $100 per day. The daily difference is $200 - $50 = $150, not $100.",
+        "This divides $6,000 by $50. It ignores the leasing cost per day."
+      ],
+      "source": {
+        "title": "PMI Lexicon: make-or-buy analysis",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-p03",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "On a predictive project, a seller is two weeks late on a contract deliverable. What should the project manager do FIRST?",
+      "options": [
+        "Review the contract and talk with the seller",
+        "Terminate the contract for default",
+        "Stop all payments to the seller",
+        "Hire a second seller to do the same work in parallel"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. The contract defines the rights and remedies. Review it and talk with the seller first.",
+        "Termination is a last step. It comes only after the contract process has been followed.",
+        "Stopping payments may break the contract. Check the terms first.",
+        "Hiring another seller adds cost and acts before understanding the problem."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain II, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "2.5-p04",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "A buyer wants to purchase 200 standard laptops with clear specifications. Which bid document should the buyer send?",
+      "options": [
+        "Request for information (RFI)",
+        "Request for proposal (RFP)",
+        "Request for quotation (RFQ)",
+        "Letter of intent"
+      ],
+      "answer": 2,
+      "why": [
+        "An RFI collects general information from sellers. It does not ask for a price.",
+        "An RFP asks sellers to propose a solution. Here the product is standard, so only price is needed.",
+        "Correct. An RFQ asks for prices when the item is standard and well defined.",
+        "A letter of intent shows plans to sign a contract later. It does not ask for bids."
+      ],
+      "source": {
+        "title": "PMI Lexicon: request for quotation (RFQ)",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-p05",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "After a bidder conference ends, one seller calls the project manager with a question about the requirements. What should the project manager do?",
+      "options": [
+        "Answer the seller privately on the phone",
+        "Refuse to answer any question after the conference",
+        "Disqualify the seller for asking late",
+        "Answer and share the question and answer with all sellers"
+      ],
+      "answer": 3,
+      "why": [
+        "A private answer gives one seller an unfair advantage.",
+        "Refusing may leave all sellers with unclear requirements. The answer should be shared, not withheld.",
+        "Asking a question is not a reason to disqualify a seller.",
+        "Correct. All sellers must get the same information. This keeps the process fair, as the PMI Code of Ethics requires."
+      ],
+      "source": {
+        "title": "PMI Code of Ethics and Professional Conduct: fairness",
+        "url": "https://www.pmi.org/about/ethics/code"
+      }
+    },
+    {
+      "id": "2.5-p06",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "A company hires a vendor to build a new product using agile. Requirements will change as users give feedback. Which contract approach fits BEST?",
+      "options": [
+        "Firm fixed price for the full scope defined upfront",
+        "Fixed price per sprint with an option to stop early",
+        "Fixed scope with a penalty for every requirement change",
+        "Detailed requirements signed off before any work starts"
+      ],
+      "answer": 1,
+      "why": [
+        "A full fixed scope upfront does not fit requirements that will change.",
+        "Correct. Paying per iteration lets the buyer change priorities and stop when enough value is delivered.",
+        "Penalties for change go against the agile value of responding to change.",
+        "Full upfront sign-off is a predictive approach and blocks learning from feedback."
+      ],
+      "source": {
+        "title": "Agile Manifesto: customer collaboration over contract negotiation",
+        "url": "https://agilemanifesto.org/"
+      }
+    },
+    {
+      "id": "2.5-p07",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "A fixed price incentive fee contract has a target cost of $100,000, a target fee of $10,000, a ceiling price of $120,000, and a buyer/seller share ratio of 80/20. Actual cost is $90,000. What is the final price?",
+      "options": [
+        "$100,000",
+        "$108,000",
+        "$102,000",
+        "$112,000"
+      ],
+      "answer": 2,
+      "why": [
+        "This is just the target cost. It ignores the fee and the actual cost.",
+        "This gives the seller 80% of the savings. The seller's share is 20%.",
+        "Correct. Savings = 100,000 - 90,000 = 10,000. Seller share = 20% x 10,000 = 2,000. Fee = 10,000 + 2,000 = 12,000. Price = 90,000 + 12,000 = $102,000 (below the $120,000 ceiling).",
+        "This adds the new fee to the target cost. The price uses the actual cost of $90,000."
+      ],
+      "source": {
+        "title": "PMI Lexicon: fixed price incentive fee contract (FPIF)",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-p08",
+      "obj": "2.5",
+      "set": "practice",
+      "q": "A seller submits a claim that the buyer's design changes caused extra work. The buyer does not agree. What is the BEST way to handle this?",
+      "options": [
+        "Negotiate first, then use mediation if needed",
+        "Take the seller to court right away",
+        "Ignore the claim until the contract is closed",
+        "Pay the full claim to keep a good relationship"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. PMI prefers negotiation first. If that fails, use alternative dispute resolution, such as mediation, before court.",
+        "Court is the last option because it is slow and costly.",
+        "Ignoring a claim makes it bigger. Claims should be handled during the contract.",
+        "Paying without review may waste money if the claim is not valid."
+      ],
+      "source": {
+        "title": "PMI Lexicon: claims administration",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-v01",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "A project manager plans to outsource the mobile app module. Which document describes the work in enough detail for sellers to decide if they can do it?",
+      "options": [
+        "Project charter",
+        "Procurement statement of work",
+        "Business case",
+        "Risk register"
+      ],
+      "answer": 1,
+      "why": [
+        "The charter authorizes the project. It does not describe the outsourced work in detail.",
+        "Correct. The procurement statement of work describes the outsourced work so sellers can judge if they can deliver it.",
+        "The business case explains why the project is worth doing, not the seller's work.",
+        "The risk register lists risks. It does not describe the work."
+      ],
+      "source": {
+        "title": "PMI Lexicon: procurement statement of work",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-v02",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "Five sellers answer an RFP for complex software. The lowest-price seller has little experience with this type of system. How should the project manager choose a seller?",
+      "options": [
+        "Pick the lowest-price seller to save money",
+        "Pick the seller that the sponsor knows personally and trusts",
+        "Cancel the RFP and start the process again",
+        "Score all proposals against the selection criteria"
+      ],
+      "answer": 3,
+      "why": [
+        "Lowest price alone may bring high risk for complex work.",
+        "Choosing a friend of the sponsor is not fair and may be a conflict of interest.",
+        "There is no reason to restart. Five valid proposals were received.",
+        "Correct. Source selection criteria, such as technical skill, experience, and price, give a fair and objective choice."
+      ],
+      "source": {
+        "title": "PMI Lexicon: source selection criteria",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-v03",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "Which contract type puts the MOST cost risk on the seller?",
+      "options": [
+        "Cost plus fixed fee (CPFF)",
+        "Time and materials (T&M)",
+        "Firm fixed price (FFP)",
+        "Cost plus incentive fee (CPIF)"
+      ],
+      "answer": 2,
+      "why": [
+        "In CPFF, the buyer pays all allowed costs. Most cost risk is on the buyer.",
+        "In T&M, the buyer pays for time used. The buyer carries much of the risk.",
+        "Correct. In FFP, the price is fixed. If costs rise, the seller pays the difference.",
+        "In CPIF, the buyer pays the costs and shares some savings or overruns. The buyer still carries most risk."
+      ],
+      "source": {
+        "title": "PMI Lexicon: firm fixed price contract (FFP)",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-v04",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "A vendor team builds part of the product in two-week sprints. The buyer's project manager wants to check the vendor's real progress. What is the BEST way?",
+      "options": [
+        "Attend vendor sprint reviews to see working product",
+        "Ask for weekly percent-complete reports only",
+        "Wait until the final delivery to inspect the work",
+        "Place a buyer manager on site to assign vendor tasks"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. In agile, working product is the main measure of progress. Sprint reviews show it directly.",
+        "Percent-complete reports are less reliable than seeing working product.",
+        "Waiting until the end removes the chance to give feedback and fix problems early.",
+        "The vendor team self-manages its work. Assigning their tasks goes beyond the buyer's role."
+      ],
+      "source": {
+        "title": "Principles behind the Agile Manifesto: working software is the primary measure of progress",
+        "url": "https://agilemanifesto.org/principles.html"
+      }
+    },
+    {
+      "id": "2.5-v05",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "A cost plus fixed fee contract has an estimated cost of $200,000 and a fixed fee of $20,000. Actual cost is $230,000. How much does the buyer pay in total?",
+      "options": [
+        "$220,000",
+        "$253,000",
+        "$250,000",
+        "$230,000"
+      ],
+      "answer": 2,
+      "why": [
+        "This uses the estimated cost. The buyer pays the actual cost.",
+        "This makes the fee 10% of actual cost. In CPFF the fee stays fixed.",
+        "Correct. Total = actual cost + fixed fee = 230,000 + 20,000 = $250,000.",
+        "This leaves out the fixed fee that the seller earns."
+      ],
+      "source": {
+        "title": "PMI Lexicon: cost plus fixed fee contract (CPFF)",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-v06",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "On a predictive project, a seller says all contract work is complete. What should the project manager do FIRST to close the procurement?",
+      "options": [
+        "Confirm all deliverables were accepted",
+        "Make the final payment to the seller",
+        "Archive the procurement files",
+        "Hold a lessons learned session with the seller"
+      ],
+      "answer": 0,
+      "why": [
+        "Correct. The buyer must first confirm that all work meets the contract and is accepted.",
+        "Final payment comes after the deliverables are accepted.",
+        "Archiving is one of the last closing steps.",
+        "Lessons learned are useful, but acceptance of the work comes first."
+      ],
+      "source": {
+        "title": "PMP Exam Content Outline 2026: Domain II, Task 5",
+        "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+      }
+    },
+    {
+      "id": "2.5-v07",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "A hybrid project needs a payment module. The team has the skills but is fully booked. A vendor offers a proven module. What should the project manager do FIRST?",
+      "options": [
+        "Buy the vendor's module right away",
+        "Ask the team to work overtime to build it",
+        "Ask the product owner to drop the feature",
+        "Do a make-or-buy analysis of cost, time, and risk"
+      ],
+      "answer": 3,
+      "why": [
+        "Buying without analysis may cost more or bring hidden risks.",
+        "Overtime is not sustainable and acts before comparing options.",
+        "Dropping a needed feature loses value. Options should be studied first.",
+        "Correct. A make-or-buy analysis compares building and buying, so the decision is based on facts."
+      ],
+      "source": {
+        "title": "PMI Lexicon: make-or-buy analysis",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    },
+    {
+      "id": "2.5-v08",
+      "obj": "2.5",
+      "set": "vault",
+      "q": "On a hybrid project, a vendor builds hardware under a firm fixed price contract. A buyer stakeholder asks the vendor directly to add two features. What should the project manager do?",
+      "options": [
+        "Let the vendor add them, since the price is already fixed",
+        "Handle the request through the contract change control process",
+        "Tell the vendor to add them at no extra cost",
+        "End the contract and find a new vendor"
+      ],
+      "answer": 1,
+      "why": [
+        "A fixed price covers only the agreed scope. New features change the contract.",
+        "Correct. Changes to a contract must follow the contract change control process and be approved in writing.",
+        "Forcing free extra work breaks the contract and is not fair to the seller.",
+        "Ending the contract is too extreme. The request can be handled as a contract change."
+      ],
+      "source": {
+        "title": "PMI Lexicon: contract change control system",
+        "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+      }
+    }
+  ]
+}

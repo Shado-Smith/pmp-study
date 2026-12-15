@@ -1,0 +1,1209 @@
+{
+ "domain": "Process and Business Environment",
+ "concepts": [
+  {
+   "obj": "2.6",
+   "title": "Plan and manage finance",
+   "points": [
+    "The **cost baseline** is the approved, time-phased budget. It includes **contingency reserve** (for known risks). **Management reserve** (for unknown risks) is outside it and needs approval to use.",
+    "**EV** = % complete x **BAC**. **CV = EV - AC** and **CPI = EV / AC**. A CV below 0 or a CPI below 1.0 means over budget.",
+    "**SV = EV - PV** and **SPI = EV / PV**. Forecast with **EAC = BAC / CPI** when the trend will continue, then **ETC = EAC - AC** and **VAC = BAC - EAC**.",
+    "In agile, track the **burn rate** (team cost per iteration) and fund work in increments.",
+    "PMI mindset: analyze the cause of a variance before asking for money. Budget changes go through change control."
+   ],
+   "example": "BAC is $100,000. Work is 40% done (EV $40,000) and AC is $50,000. CPI = 0.8, so EAC = 100,000 / 0.8 = $125,000.",
+   "terms": [
+    [
+     "BAC",
+     "Budget at completion: total planned budget"
+    ],
+    [
+     "EV",
+     "Earned value: budgeted value of work done"
+    ],
+    [
+     "AC",
+     "Actual cost spent so far"
+    ],
+    [
+     "PV",
+     "Planned value: budgeted value of work scheduled"
+    ],
+    [
+     "EAC",
+     "Estimate at completion: forecast total cost"
+    ],
+    [
+     "TCPI",
+     "To-complete performance index: efficiency needed on remaining work"
+    ]
+   ]
+  },
+  {
+   "obj": "2.3",
+   "title": "Help ensure value-based delivery",
+   "points": [
+    "**Value** is the benefit the work gives the business and its customers. The **business case** says why the project is worth doing. The **benefits management plan** says how, when and by whom benefits are measured.",
+    "Deliver value early: an **MVP** tests an idea with real users; an **MMF** is the smallest feature that has real value when released.",
+    "The **product owner** orders the backlog by value. Tools: **MoSCoW**, **cost of delay**, **WSJF**.",
+    "Measure **outcomes**, not only outputs: use KPIs and **OKRs**. Some benefits come after closure, so hand them to a benefit owner.",
+    "PMI mindset: if the work no longer gives value, raise it early with the sponsor or product owner."
+   ],
+   "example": "A marketing team releases an MVP sign-up page in 3 weeks, measures conversion, and then picks the next features from real data.",
+   "terms": [
+    [
+     "MVP",
+     "Minimum viable product"
+    ],
+    [
+     "MMF",
+     "Minimum marketable feature"
+    ],
+    [
+     "WSJF",
+     "Weighted shortest job first: cost of delay / job size"
+    ],
+    [
+     "OKR",
+     "Objectives and key results"
+    ]
+   ]
+  },
+  {
+   "obj": "3.5",
+   "title": "Plan and manage risk",
+   "points": [
+    "A risk is an uncertain event. A **threat** hurts the project; an **opportunity** helps it. Record each risk, its **owner** and **trigger** in the **risk register**.",
+    "Analyze before acting: **qualitative** analysis (probability x impact) ranks risks; **quantitative** analysis checks key risks, e.g. **EMV = probability x impact** (threats negative, opportunities positive).",
+    "Threat responses: **avoid, transfer, mitigate, accept, escalate**. Opportunity responses: **exploit, share, enhance, accept, escalate**.",
+    "When a known risk happens, the risk owner runs the **contingency plan**; if it fails, use the **fallback plan**. A fix for an unknown risk is a **workaround**.",
+    "Agile: reduce high risks early with **spikes** and a **risk-adjusted backlog**; review risks every iteration."
+   ],
+   "example": "A 30% chance of a $50,000 fine gives EMV = 0.3 x -50,000 = -$15,000.",
+   "terms": [
+    [
+     "EMV",
+     "Expected monetary value = probability x impact"
+    ],
+    [
+     "Residual risk",
+     "Risk left after a response"
+    ],
+    [
+     "Secondary risk",
+     "New risk caused by a response"
+    ],
+    [
+     "Spike",
+     "Short timeboxed experiment to reduce uncertainty"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "2.6-p01",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "A predictive project has a budget at completion (BAC) of $200,000. The work is 30% complete, and the team has spent $75,000. What is the cost performance index (CPI)?",
+   "options": [
+    "0.80",
+    "1.25",
+    "0.30",
+    "0.38"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. EV = 30% x 200,000 = 60,000. CPI = EV / AC = 60,000 / 75,000 = 0.80.",
+    "Wrong. This is AC / EV (75,000 / 60,000). The formula is upside down.",
+    "Wrong. 0.30 is only the percent complete, not a cost index.",
+    "Wrong. This is AC / BAC (75,000 / 200,000). CPI compares EV with AC."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cost performance index (CPI)",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-p02",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "In a predictive project, the monthly report shows the project is 12% over budget. The sponsor asks what the project manager will do. What should the project manager do FIRST?",
+   "options": [
+    "Ask for money from the management reserve",
+    "Analyze the variance to find its root cause",
+    "Cut scope to bring costs back to the baseline",
+    "Update the cost baseline to match actual costs"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. You should not ask for money before you know why the variance happened.",
+    "Right. PMI wants you to assess first. The cause tells you which corrective action to take.",
+    "Wrong. This acts without analysis, and scope cuts need change control.",
+    "Wrong. Changing the baseline to hide a variance skips change control."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cost variance",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-p03",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "During a construction project, a flood that no one had identified as a risk damages materials. Repairs will cost $15,000. Which funding source fits this cost?",
+   "options": [
+    "Contingency reserve inside the cost baseline",
+    "Savings moved over from other work packages in the plan",
+    "Management reserve, with approval as required",
+    "Retainage held back from the vendor"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. Contingency reserve is for identified (known) risks. This risk was not identified.",
+    "Wrong. Moving money between work packages hides the problem and is not the planned way to fund unknown risks.",
+    "Right. Management reserve covers unknown risks. It is outside the cost baseline, so using it needs management approval.",
+    "Wrong. Retainage is money held to make sure the vendor finishes the contract. It is not for project risks."
+   ],
+   "source": {
+    "title": "PMI Lexicon: management reserve",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-p04",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "An agile team costs $60,000 per two-week iteration. The product backlog has 300 story points left, and the team's stable velocity is 30 points per iteration. What is the estimated cost to finish the backlog?",
+   "options": [
+    "$2,000",
+    "$60,000",
+    "$1,200,000",
+    "$600,000"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. $2,000 is the cost per story point (60,000 / 30), not the total cost.",
+    "Wrong. This is the cost of only one iteration.",
+    "Wrong. This counts each two-week iteration twice. The $60,000 is already per iteration.",
+    "Right. Iterations = 300 / 30 = 10. Cost = 10 x 60,000 = $600,000."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: velocity",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.6-p05",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "A project manager wants to know what cost efficiency the remaining work must reach so the project can still finish within the budget at completion. Which measure should the project manager use?",
+   "options": [
+    "To-complete performance index (TCPI)",
+    "Schedule performance index (SPI)",
+    "Variance at completion (VAC)",
+    "Estimate to complete (ETC)"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. TCPI = (BAC - EV) / (BAC - AC). It shows the efficiency needed on the remaining work.",
+    "Wrong. SPI measures schedule efficiency, not the cost efficiency needed in the future.",
+    "Wrong. VAC shows the expected budget gap at the end. It does not show the needed efficiency.",
+    "Wrong. ETC is the money needed for the remaining work, not an efficiency target."
+   ],
+   "source": {
+    "title": "PMI Lexicon: to-complete performance index (TCPI)",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-p06",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "A sponsor will fund a new agile product, but wants to check value often and limit the money at risk. The team is stable and works in two-week iterations. Which funding approach fits BEST?",
+   "options": [
+    "Build a detailed bottom-up estimate for every feature now",
+    "Fund the work in stages and review value at each release",
+    "Add a large management reserve to cover any change",
+    "Fix scope, time, and cost in an agreement with the team"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. In agile, scope will change. A full detailed estimate up front adds little and does not limit the money at risk.",
+    "Right. Incremental funding ties money to delivered value. The sponsor can continue, change, or stop at each review.",
+    "Wrong. A big reserve does not help the sponsor check value often.",
+    "Wrong. Fixing all three removes the flexibility agile needs to deliver value."
+   ],
+   "source": {
+    "title": "Agile principles: deliver working software frequently",
+    "url": "https://agilemanifesto.org/principles.html"
+   }
+  },
+  {
+   "id": "2.6-p07",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "While planning a predictive project, the project manager sees that planned spending in the second quarter is $500,000. Finance can release only $350,000 in that quarter. What should the project manager do?",
+   "options": [
+    "Ask the sponsor to raise the quarterly funding limit",
+    "Start the work and report the overspend later as a variance",
+    "Do funding limit reconciliation and reschedule some work",
+    "Remove $150,000 of scope from the project"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. The PM should first try to fit the plan to the limit. Raising company funding limits is not the first step.",
+    "Wrong. Planning to spend more than the funding limit ignores a known constraint.",
+    "Right. Funding limit reconciliation moves work so spending fits the funding limits before the baseline is set.",
+    "Wrong. Cutting scope changes the value. Rescheduling work should be tried first."
+   ],
+   "source": {
+    "title": "PMI Lexicon: funding limit reconciliation",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-p08",
+   "obj": "2.6",
+   "set": "practice",
+   "q": "Midway through a predictive project, the budget at completion (BAC) is $400,000 and the cost performance index (CPI) is 0.8. The project manager expects this trend to continue. What is the estimate at completion (EAC)?",
+   "options": [
+    "$320,000",
+    "$400,000",
+    "$100,000",
+    "$500,000"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. This is BAC x CPI. You must divide BAC by CPI.",
+    "Wrong. This is the original budget. It ignores the cost overrun.",
+    "Wrong. $100,000 is the size of the expected overrun (VAC = -100,000), not the EAC.",
+    "Right. EAC = BAC / CPI = 400,000 / 0.8 = $500,000."
+   ],
+   "source": {
+    "title": "PMI Lexicon: estimate at completion (EAC)",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-v01",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "In a hybrid project, the status data shows planned value (PV) of $120,000, earned value (EV) of $100,000, and actual cost (AC) of $90,000. Which statement is correct?",
+   "options": [
+    "Over budget and behind schedule",
+    "Under budget and behind schedule",
+    "Under budget and ahead of schedule",
+    "Over budget and ahead of schedule"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. CV = EV - AC = +10,000, so the project is under budget, not over.",
+    "Right. CV = EV - AC = 100,000 - 90,000 = +10,000 (under budget). SV = EV - PV = 100,000 - 120,000 = -20,000 (behind).",
+    "Wrong. SV = EV - PV = -20,000, so the project is behind schedule.",
+    "Wrong. Both parts are reversed. CV is positive and SV is negative."
+   ],
+   "source": {
+    "title": "PMI Lexicon: earned value (EV)",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-v02",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "Midway through a release, an agile team's burn rate is higher than planned because two contractors joined. The release budget will run out one iteration early. What should the project manager do FIRST?",
+   "options": [
+    "Review the cost forecast with the product owner and sponsor",
+    "Ask the team to work overtime to finish an iteration sooner",
+    "Release the two contractors without discussing it",
+    "Take the missing money from the management reserve"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Be open about the forecast early. The product owner can then reorder the backlog and the sponsor can decide on funding.",
+    "Wrong. Overtime is not sustainable and does not fix the cost gap.",
+    "Wrong. This acts alone without talking to the team, product owner, or sponsor.",
+    "Wrong. Management reserve needs approval and is for unknown risks. Discuss the forecast first."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 6 (Plan and manage finance)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.6-v03",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "A project manager forecasts an estimate at completion (EAC) of $275,000. The budget at completion (BAC) is $250,000. What is the variance at completion (VAC)?",
+   "options": [
+    "$25,000, under budget",
+    "$275,000, the new budget",
+    "$0, because BAC is unchanged",
+    "-$25,000, over budget"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. The sign is wrong. The forecast is higher than the budget, so the project will be over budget.",
+    "Wrong. $275,000 is the EAC, not the variance.",
+    "Wrong. VAC compares BAC with the forecast. A higher forecast makes a variance.",
+    "Right. VAC = BAC - EAC = 250,000 - 275,000 = -$25,000. A negative VAC means an expected overrun."
+   ],
+   "source": {
+    "title": "PMI Lexicon: variance at completion (VAC)",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-v04",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "Which statement BEST describes the cost baseline of a project?",
+   "options": [
+    "Total project budget, including the management reserve",
+    "The actual costs recorded so far on the project",
+    "Approved time-phased budget, with contingency reserve",
+    "The yearly funding limit set by the finance team"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. That is the project budget. Management reserve is not part of the cost baseline.",
+    "Wrong. That is actual cost (AC), not the baseline.",
+    "Right. The cost baseline is the approved, time-phased budget. It includes contingency reserve but not management reserve.",
+    "Wrong. A funding limit is a constraint, not the cost baseline."
+   ],
+   "source": {
+    "title": "PMI Lexicon: cost baseline",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-v05",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "After the cost baseline is approved, a key vendor raises prices by 8%. The team had identified this risk and set a contingency reserve for it. What should the project manager do?",
+   "options": [
+    "Submit a change request to raise the cost baseline",
+    "Use the contingency reserve as the risk plan says",
+    "Ask the sponsor for money from management reserve",
+    "Ask the vendor to absorb the price increase"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. The baseline already holds contingency for this known risk, so no baseline change is needed.",
+    "Right. Contingency reserve is for identified risks. Using it as planned is within the PM's authority.",
+    "Wrong. Management reserve is for unknown risks. This risk was known and funded.",
+    "Wrong. You can negotiate, but the planned response already covers this risk."
+   ],
+   "source": {
+    "title": "PMI Lexicon: contingency reserve",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-v06",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "A project has a BAC of $80,000, EV of $30,000, and AC of $40,000. The project manager finds that the overrun came from a one-time event, and future work should go as planned. What is the estimate at completion (EAC)?",
+   "options": [
+    "$90,000",
+    "$106,667",
+    "$120,000",
+    "$80,000"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. For a one-time (atypical) variance: EAC = AC + (BAC - EV) = 40,000 + (80,000 - 30,000) = $90,000.",
+    "Wrong. This is BAC / CPI (80,000 / 0.75). Use it only when the overrun will continue.",
+    "Wrong. This adds AC to the full BAC. It counts the work already done twice.",
+    "Wrong. This ignores the $10,000 already overspent."
+   ],
+   "source": {
+    "title": "PMI Lexicon: estimate at completion (EAC)",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.6-v07",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "In an agile project, actual costs are reported only at the end of each quarter. The sponsor was surprised by an overrun at the last review. What should the project manager change to avoid this?",
+   "options": [
+    "Ask for a larger management reserve next year",
+    "Ask finance to approve a brand-new budget every quarter",
+    "Stop tracking cost and track only team velocity",
+    "Track burn rate each iteration and share it at reviews"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. More reserve hides the problem. The sponsor still sees costs too late.",
+    "Wrong. A new budget does not give earlier visibility of spending.",
+    "Wrong. Velocity shows output, not money. Cost must still be tracked.",
+    "Right. Burn rate per iteration gives fast, regular cost feedback, so problems show up early."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: iteration",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.6-v08",
+   "obj": "2.6",
+   "set": "vault",
+   "q": "At month 4 of a predictive project, planned value (PV) is $50,000 and earned value (EV) is $40,000. What is the schedule performance index (SPI), and what does it mean?",
+   "options": [
+    "1.25, ahead of schedule",
+    "0.80, under budget",
+    "0.80, behind schedule",
+    "-10,000, behind schedule"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. This is PV / EV. The formula is upside down.",
+    "Wrong. SPI is about schedule, not budget.",
+    "Right. SPI = EV / PV = 40,000 / 50,000 = 0.80. Below 1.0 means behind schedule.",
+    "Wrong. -10,000 is the schedule variance (SV = EV - PV), not the SPI."
+   ],
+   "source": {
+    "title": "PMI Lexicon: schedule performance index (SPI)",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.3-p01",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "During backlog refinement, stakeholders argue about which of 20 features the team should build first. What should the project manager do?",
+   "options": [
+    "Rank the features using the PM's own view of value",
+    "Ask the sponsor to pick the top features",
+    "Help the product owner order the features by value",
+    "Ask the team to build the easiest features first"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. In agile, the product owner owns backlog order, not the PM.",
+    "Wrong. This escalates too early and skips the product owner's role.",
+    "Right. The PM facilitates, and the product owner decides the order based on value.",
+    "Wrong. Easy is not the same as valuable. Value should drive the order."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Product Owner",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.3-p02",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "What is the main purpose of a minimum viable product (MVP)?",
+   "options": [
+    "To deliver the full scope at the lowest cost",
+    "To finish the project before the deadline",
+    "To replace user testing with expert reviews",
+    "To test an idea with real users at the least effort"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. An MVP is not the full scope. It is a small first version.",
+    "Wrong. Speed is a side effect. The purpose is learning.",
+    "Wrong. An MVP gets feedback from real users, not only experts.",
+    "Right. An MVP is the smallest version that lets the team learn from real users."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: minimum viable product (MVP)",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "2.3-p03",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "A predictive project is 60% complete. A market change means the benefits in the business case may now be much lower. What should the project manager do FIRST?",
+   "options": [
+    "Raise it with the sponsor and review the business case",
+    "Continue because the scope baseline is already approved",
+    "Stop the project right away to save money",
+    "Change the scope to new features with more value"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The sponsor owns the business case. Reviewing it together shows if the project still gives enough value.",
+    "Wrong. An approved baseline does not mean the project must continue if value is gone.",
+    "Wrong. The PM cannot stop the project alone. This acts without analysis or authority.",
+    "Wrong. This changes scope without analysis or change control."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.3-p04",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "Which document describes how and when project benefits will be measured, and who is responsible for them?",
+   "options": [
+    "Project charter",
+    "Benefits management plan",
+    "Scope management plan",
+    "Business case"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. The charter authorizes the project. It does not plan how benefits are tracked.",
+    "Right. The benefits management plan sets the target benefits, the timing, the measures, and the owners.",
+    "Wrong. This plan covers how scope is defined and controlled, not benefits.",
+    "Wrong. The business case explains why the project is worth doing. The plan to measure benefits is a separate document."
+   ],
+   "source": {
+    "title": "PMI Lexicon: benefits management plan",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.3-p05",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "A hybrid project will roll out a new CRM system in 12 months. The sponsor wants some value much sooner. What should the project manager suggest?",
+   "options": [
+    "Shorten testing so the full rollout is earlier",
+    "Add more developers to finish all features in six months",
+    "Release the highest-value features to one region first",
+    "Keep the plan because partial releases confuse users"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. Cutting testing adds quality risk and can destroy value.",
+    "Wrong. Adding people does not always speed up work, and it adds cost.",
+    "Right. An early increment gives value sooner and gives feedback for later releases.",
+    "Wrong. This ignores the sponsor's need and the benefit of early value."
+   ],
+   "source": {
+    "title": "Agile principles: early and continuous delivery of valuable software",
+    "url": "https://agilemanifesto.org/principles.html"
+   }
+  },
+  {
+   "id": "2.3-p06",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "An agile team finished all stories in the sprint, and every story met the definition of done. Users say the new feature does not solve their problem. What does this situation show?",
+   "options": [
+    "The team's velocity is too low",
+    "The definition of done was skipped",
+    "The sprint length was too short",
+    "Output was delivered, but not the expected value"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. The team finished all the work, so velocity is not the problem.",
+    "Wrong. The stem says every story met the definition of done.",
+    "Wrong. Sprint length did not cause the gap. The users' need was missed.",
+    "Right. Finished work (output) is not the same as a useful result (outcome). Value comes from solving the user's problem."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.3-p07",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "A product owner ranks features by dividing each feature's cost of delay by its job size. Which technique is this?",
+   "options": [
+    "Weighted shortest job first (WSJF)",
+    "MoSCoW prioritization",
+    "Kano model analysis",
+    "Planning poker"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. WSJF = cost of delay / job size. High scores go first.",
+    "Wrong. MoSCoW sorts items into Must, Should, Could, and Won't. It does not divide numbers.",
+    "Wrong. Kano groups features by how they affect customer satisfaction.",
+    "Wrong. Planning poker is used to estimate size, not to rank by value."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.3-p08",
+   "obj": "2.3",
+   "set": "practice",
+   "q": "A project is ready to close. One planned benefit, 20% fewer support calls, will only be seen six months after go-live. What should the project manager do before closing?",
+   "options": [
+    "Keep the project open until the benefit can be measured",
+    "Hand over benefit tracking to the named benefit owner",
+    "Report the benefit as achieved based on the forecast",
+    "Remove the benefit from the business case"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. The project should close when its work is done. Benefits are tracked by operations.",
+    "Right. The benefits management plan names an owner who tracks benefits after the project closes.",
+    "Wrong. A forecast is not a result. This would be dishonest.",
+    "Wrong. The benefit is still expected. It only needs a later measurement."
+   ],
+   "source": {
+    "title": "PMI Lexicon: benefits management plan",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.3-v01",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "A senior manager asks for a new dashboard feature. Usage data from the agile team shows few users would use it. The product owner is unsure where to put it in the backlog. What should the project manager do?",
+   "options": [
+    "Tell the team to build it now because a senior manager asked",
+    "Reject the request because the data shows low use",
+    "Escalate the request to the steering committee",
+    "Share the data and help the product owner weigh its value"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. Rank or title should not override value. The product owner decides the order.",
+    "Wrong. The PM does not own the backlog. The product owner makes the call.",
+    "Wrong. This escalates too early. The product owner has the authority to decide.",
+    "Right. The PM supports the product owner with facts, and the product owner decides the order."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Product Backlog",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "2.3-v02",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "Which result BEST shows that a project delivered value?",
+   "options": [
+    "All deliverables were accepted on time",
+    "The project finished under its budget",
+    "Customer retention rose 10%, as planned",
+    "Team velocity increased every sprint"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. Accepted deliverables are outputs. They do not prove a business benefit.",
+    "Wrong. Low cost is good, but it does not prove the project gave value.",
+    "Right. A measured business outcome that matches the business case shows real value.",
+    "Wrong. Velocity measures team output, not value to the business."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.3-v03",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "In a predictive project, a user survey shows that one planned feature will add little value. It costs 15% of the budget. What should the project manager do?",
+   "options": [
+    "Remove the feature from the scope right away",
+    "Discuss it with the sponsor and follow change control",
+    "Build it because it is in the scope baseline",
+    "Ask the team to quietly build a cheaper version instead"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. The PM cannot change approved scope alone. This skips change control.",
+    "Right. Share the data with the sponsor, then use change control to decide on the scope change.",
+    "Wrong. This ignores clear data that the money may be wasted.",
+    "Wrong. A hidden scope change is not honest and skips change control."
+   ],
+   "source": {
+    "title": "PMI Lexicon: change control",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "2.3-v04",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "In MoSCoW prioritization, what does it mean when a feature is labeled \"Won't have (this time)\"?",
+   "options": [
+    "It is out of this release but may come later",
+    "It is rejected forever by the product owner",
+    "It is required by law for this release",
+    "It is included only if time allows"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. \"Won't have this time\" means it is agreed to leave it out now. It may be planned for a later release.",
+    "Wrong. The label says \"this time\". It is not a permanent rejection.",
+    "Wrong. Required items are \"Must have\".",
+    "Wrong. That describes \"Could have\" items."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.3-v05",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "An agile team has delivered three increments. Usage data shows customers mostly use one small feature and ignore the rest. What is the BEST next step?",
+   "options": [
+    "Keep building the backlog in the order agreed at the very start",
+    "Freeze the backlog until the release ends",
+    "Ask the team to raise its velocity",
+    "Use the data to reorder the backlog with the product owner"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. This ignores feedback that shows where the value is.",
+    "Wrong. Freezing the backlog stops the team from adapting to feedback.",
+    "Wrong. Doing more work faster does not fix building the wrong things.",
+    "Right. Agile uses feedback to adapt. The product owner reorders the backlog toward the most valuable work."
+   ],
+   "source": {
+    "title": "Agile principles: welcome changing requirements",
+    "url": "https://agilemanifesto.org/principles.html"
+   }
+  },
+  {
+   "id": "2.3-v06",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "A sponsor asks the project manager of a hybrid project to show progress toward business goals, not only tasks done. Which tool fits BEST?",
+   "options": [
+    "A burndown chart of story points",
+    "A Gantt chart with percent complete",
+    "Objectives and key results (OKRs)",
+    "A RACI chart of team roles"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. A burndown shows remaining work, not business results.",
+    "Wrong. A Gantt chart shows task progress, not business goals.",
+    "Right. OKRs link the work to measurable business outcomes, so the sponsor sees progress toward goals.",
+    "Wrong. A RACI chart shows who does what, not progress toward goals."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.3-v07",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "What is a minimum marketable feature (MMF)?",
+   "options": [
+    "The first prototype used only inside the team",
+    "The smallest feature that gives users real value",
+    "A feature the marketing team asks for",
+    "The lowest-cost version of the whole product"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. An MMF is released to users, not kept inside the team.",
+    "Right. An MMF is the smallest piece of function that has value to users when released.",
+    "Wrong. \"Marketable\" means it has value in the market, not that marketing asked for it.",
+    "Wrong. An MMF is one feature, not a cheap version of the whole product."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "2.3-v08",
+   "obj": "2.3",
+   "set": "vault",
+   "q": "Two features have the same cost of delay. Feature A takes 2 weeks to build, and Feature B takes 8 weeks. Using weighted shortest job first (WSJF), which should the team build first?",
+   "options": [
+    "Feature A, because it delivers value sooner",
+    "Feature B, because large features carry more risk",
+    "Either one, because their value is the same",
+    "Both at once, to finish them sooner"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. WSJF = cost of delay / job size. With the same cost of delay, the shorter job has the higher score.",
+    "Wrong. WSJF favors the shorter job when cost of delay is the same.",
+    "Wrong. Job size matters in WSJF. The shorter job delivers value sooner.",
+    "Wrong. Working on both at once delays the value of each one."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain II, Task 3 (Help ensure value-based delivery)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  },
+  {
+   "id": "3.5-p01",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "A project has two risks. A threat has a 40% chance of costing $25,000. An opportunity has a 20% chance of saving $30,000. What is the combined expected monetary value (EMV)?",
+   "options": [
+    "-$4,000",
+    "-$16,000",
+    "$4,000",
+    "-$55,000"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. Threat EMV = 0.4 x -25,000 = -10,000. Opportunity EMV = 0.2 x +30,000 = +6,000. Total = -10,000 + 6,000 = -$4,000.",
+    "Wrong. This treats the opportunity as a cost. Opportunities have positive EMV.",
+    "Wrong. The sign is wrong. The threat EMV is larger, so the total is negative.",
+    "Wrong. This adds the impacts without using probability, and treats the opportunity as a cost."
+   ],
+   "source": {
+    "title": "PMI Lexicon: expected monetary value (EMV) analysis",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-p02",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "In a predictive project, a key supplier announces a late delivery. This risk is in the risk register with an owner and a contingency plan. What should the project manager do FIRST?",
+   "options": [
+    "Escalate the delay to the sponsor",
+    "Have the risk owner carry out the contingency plan",
+    "Hold a workshop to identify new risks",
+    "Create a workaround with the team"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. A planned response exists and is within the project's authority. Escalation is not needed first.",
+    "Right. The risk was planned for. The risk owner now runs the agreed response.",
+    "Wrong. This can be useful later, but the known risk needs its response now.",
+    "Wrong. Workarounds are for risks that were not planned for. Here a plan already exists."
+   ],
+   "source": {
+    "title": "PMI Lexicon: contingency plan",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-p03",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "A project team buys insurance to cover damage to expensive test equipment. Which risk response strategy is this?",
+   "options": [
+    "Mitigate",
+    "Avoid",
+    "Transfer",
+    "Accept"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. Mitigate lowers the chance or impact. Insurance does not lower the chance of damage.",
+    "Wrong. Avoid removes the threat fully. The equipment can still be damaged.",
+    "Right. Insurance moves the financial impact of the threat to a third party.",
+    "Wrong. Accept means taking no action in advance. Buying insurance is an action."
+   ],
+   "source": {
+    "title": "PMI Lexicon: risk transference",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-p04",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "Early in an agile project, the team is not sure a new payment service can handle the expected traffic. If it cannot, the product design must change. What should the team do?",
+   "options": [
+    "Log it in the risk register and check it near release",
+    "Ask the product owner to remove the payment feature",
+    "Buy extra servers now just in case",
+    "Run a spike early to test the service under load"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. Waiting lets a high risk grow. Agile deals with big risks early.",
+    "Wrong. This gives up value without learning if the risk is real.",
+    "Wrong. This spends money before the team knows the real problem.",
+    "Right. A spike is a short experiment. It reduces uncertainty early, before much work depends on it."
+   ],
+   "source": {
+    "title": "Agile Alliance Agile Glossary: spike",
+    "url": "https://www.agilealliance.org/agile101/agile-glossary/"
+   }
+  },
+  {
+   "id": "3.5-p05",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "A vendor offers a 15% discount if the project orders all hardware this month. The project manager assigns a buyer to make sure the order is placed in time so the discount is certain. Which response strategy is this?",
+   "options": [
+    "Enhance",
+    "Share",
+    "Accept",
+    "Exploit"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. Enhance raises the chance of an opportunity. Here the PM makes it certain.",
+    "Wrong. Share gives part of the opportunity to a third party.",
+    "Wrong. Accept means taking no action in advance. Here the PM acts.",
+    "Right. Exploit makes sure the opportunity happens, so the chance becomes 100%."
+   ],
+   "source": {
+    "title": "PMI Lexicon: exploit strategy",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-p06",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "In a hybrid project inside a program, the project manager finds a risk that would affect several projects. Responding to it is outside the project manager's authority. What should the project manager do?",
+   "options": [
+    "Accept the risk and record it in the register",
+    "Mitigate it using the project's contingency reserve",
+    "Escalate it to the program manager to take ownership",
+    "Transfer it to a vendor through a contract change request"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. Accepting a risk you have no authority over leaves it without a real owner.",
+    "Wrong. The risk is beyond the project, so project funds are not the right tool.",
+    "Right. Escalate is the response when the risk is outside the PM's authority. The program manager owns it once they accept it.",
+    "Wrong. A vendor contract does not fit a risk that affects the whole program."
+   ],
+   "source": {
+    "title": "PMI Lexicon: escalate strategy",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-p07",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "After a risk workshop, a team has 60 identified risks. The project manager rates each one for probability and impact to decide which need attention first. What is this activity?",
+   "options": [
+    "Quantitative risk analysis",
+    "Qualitative risk analysis",
+    "Monte Carlo simulation",
+    "Risk identification"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. Quantitative analysis uses numbers, like EMV or simulation, for the top risks.",
+    "Right. Rating probability and impact to rank risks is qualitative risk analysis.",
+    "Wrong. Monte Carlo is a quantitative method that models many possible outcomes.",
+    "Wrong. The risks are already identified. Now they are being ranked."
+   ],
+   "source": {
+    "title": "PMI Lexicon: qualitative risk analysis",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-p08",
+   "obj": "3.5",
+   "set": "practice",
+   "q": "During testing, an event that was not in the risk register stops the work. The team agrees on a quick fix to keep work moving. What is this unplanned response called?",
+   "options": [
+    "Workaround",
+    "Contingency plan",
+    "Fallback plan",
+    "Risk mitigation"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A workaround is an unplanned response to a risk that was not identified or not planned for.",
+    "Wrong. A contingency plan is prepared in advance for an identified risk.",
+    "Wrong. A fallback plan is also planned in advance. It is used if the main response fails.",
+    "Wrong. Mitigation is a planned action before a risk happens."
+   ],
+   "source": {
+    "title": "PMI Lexicon: workaround",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-v01",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "A project manager must choose a vendor. Vendor A costs $100,000, with a 20% chance of $50,000 extra rework. Vendor B costs $110,000, with a 10% chance of $20,000 extra rework. Which choice has the lower expected cost?",
+   "options": [
+    "Vendor B, expected cost $112,000",
+    "Vendor A, expected cost $110,000",
+    "Vendor A, expected cost $150,000",
+    "Vendor B, expected cost $110,000"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. $112,000 is Vendor B's expected cost, but it is higher than Vendor A's.",
+    "Right. A = 100,000 + (0.2 x 50,000) = 110,000. B = 110,000 + (0.1 x 20,000) = 112,000. A is lower.",
+    "Wrong. This adds the full rework cost without using the 20% probability.",
+    "Wrong. This ignores Vendor B's rework risk of 0.1 x 20,000 = 2,000."
+   ],
+   "source": {
+    "title": "PMI Lexicon: decision tree analysis",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-v02",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "During the daily standup, a developer says a key software library may lose support next month. The team has not discussed this before. What should the project manager do?",
+   "options": [
+    "Make sure the risk is logged and discussed with the team",
+    "Tell the developer to replace the library before tonight",
+    "Wait until the library actually loses support",
+    "Escalate the risk to the sponsor right away"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. The PM makes the risk visible. The team and product owner can then analyze it and plan a response.",
+    "Wrong. This acts without analysis and tells a self-managing team how to work.",
+    "Wrong. Waiting turns a risk into an issue. Risks should be handled early.",
+    "Wrong. The team can analyze this risk first. Escalation is too early."
+   ],
+   "source": {
+    "title": "The 2020 Scrum Guide: Daily Scrum",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   }
+  },
+  {
+   "id": "3.5-v03",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "What is the difference between risk appetite and risk threshold?",
+   "options": [
+    "Appetite is a set number; threshold is a general feeling",
+    "They mean the same thing in PMI terms",
+    "The team sets thresholds; vendors set appetite",
+    "Appetite is the general level; threshold is the measured limit"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. This is reversed. The threshold is the measurable limit.",
+    "Wrong. PMI uses them as two different terms.",
+    "Wrong. Both come from the organization and its stakeholders, not vendors.",
+    "Right. Risk appetite is how much uncertainty the organization accepts. The threshold is the measurable point where it acts."
+   ],
+   "source": {
+    "title": "PMI Lexicon: risk threshold",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-v04",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "In a predictive project, the team applies a mitigation plan to a threat. Some of the threat still remains. Also, the mitigation itself creates a new risk. What are these two risks called, in order?",
+   "options": [
+    "Secondary risk, then residual risk",
+    "Trigger, then workaround",
+    "Residual risk, then secondary risk",
+    "Contingency risk, then fallback risk"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. The order is reversed. The risk that remains is residual.",
+    "Wrong. A trigger is a warning sign. A workaround is an unplanned response.",
+    "Right. The part that remains is the residual risk. A new risk caused by the response is a secondary risk.",
+    "Wrong. Contingency and fallback are names of plans, not types of risk."
+   ],
+   "source": {
+    "title": "PMI Lexicon: residual risk",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-v05",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "A risk happened, and the risk owner put the contingency plan into action. The plan did not work. What should the risk owner use next?",
+   "options": [
+    "The fallback plan",
+    "A new workaround",
+    "A risk transfer to a vendor",
+    "The management reserve"
+   ],
+   "answer": 0,
+   "why": [
+    "Right. A fallback plan is the backup response for when the main response does not work.",
+    "Wrong. A workaround is for unplanned risks. A fallback plan already exists for this risk.",
+    "Wrong. Transfer must be set up before the risk happens. It is too late now.",
+    "Wrong. Management reserve is money for unknown risks. It is not the next planned response."
+   ],
+   "source": {
+    "title": "PMI Lexicon: fallback plan",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-v06",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "A team plans to use an untested technology in a safety system. To remove this threat fully, the project manager changes the plan to use proven technology. Which response strategy is this?",
+   "options": [
+    "Mitigate",
+    "Avoid",
+    "Accept",
+    "Transfer"
+   ],
+   "answer": 1,
+   "why": [
+    "Wrong. Mitigate only lowers the chance or impact. Here the threat is removed.",
+    "Right. Changing the plan to remove the threat fully is avoidance.",
+    "Wrong. Accept means no advance action. The PM changed the plan.",
+    "Wrong. Transfer moves the impact to a third party. Nothing was moved here."
+   ],
+   "source": {
+    "title": "PMI Lexicon: risk avoidance",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-v07",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "A project has an opportunity with a 60% chance of saving $40,000. It also has a threat with a 25% chance of costing $80,000. What is the net expected monetary value (EMV) of the two risks?",
+   "options": [
+    "-$4,000",
+    "$44,000",
+    "$4,000",
+    "-$40,000"
+   ],
+   "answer": 2,
+   "why": [
+    "Wrong. The sign is wrong. The opportunity EMV (+24,000) is larger than the threat EMV (-20,000).",
+    "Wrong. This treats the threat as a gain and adds both values.",
+    "Right. Opportunity = 0.6 x 40,000 = +24,000. Threat = 0.25 x -80,000 = -20,000. Net = +$4,000.",
+    "Wrong. This subtracts the impacts without using probability (40,000 - 80,000)."
+   ],
+   "source": {
+    "title": "PMI Lexicon: expected monetary value (EMV) analysis",
+    "url": "https://www.pmi.org/pmbok-guide-standards/lexicon"
+   }
+  },
+  {
+   "id": "3.5-v08",
+   "obj": "3.5",
+   "set": "vault",
+   "q": "In a hybrid project, the risk register has not been updated for two months. Several new risks came up in recent retrospectives. What should the project manager do?",
+   "options": [
+    "Wait for the next phase gate to update it",
+    "Ask the sponsor to review the register",
+    "Start a separate register for the agile team",
+    "Update it with the team and review risks each iteration"
+   ],
+   "answer": 3,
+   "why": [
+    "Wrong. Risks change all the time. Waiting lets new risks go unmanaged.",
+    "Wrong. Keeping the register current is the PM's and team's job, not the sponsor's.",
+    "Wrong. Two registers split the risk view. One shared register is better.",
+    "Right. Risk management is ongoing. Reviewing risks each iteration keeps the register current."
+   ],
+   "source": {
+    "title": "PMP Exam Content Outline 2026: Domain III, Task 5 (Plan and manage risk)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf"
+   }
+  }
+ ]
+}
